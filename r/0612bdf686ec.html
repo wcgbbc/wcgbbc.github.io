@@ -1,0 +1,109 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>《看懂智谱AI》系列说明（2026-07-14 版） · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/0612bdf686ec.html" data-title="《看懂智谱AI》系列说明（2026-07-14 版）"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../companies/智谱/index.html">智谱</a></div><div class="layout"><div><h1>《看懂智谱AI》系列说明（2026-07-14 版）</h1><div class="meta"><a href="../companies/智谱/index.html">智谱</a> ｜ 2026-07-14 · 导读 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E6%99%BA%E8%B0%B1/%E3%80%8A%E7%9C%8B%E6%87%82%E6%99%BA%E8%B0%B1AI%E3%80%8B-20260714/00-%E7%B3%BB%E5%88%97%E8%AF%B4%E6%98%8E.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#_1">篇目</a></li>
+<li><a href="#_2">数据基准（全系列统一口径）</a></li>
+<li><a href="#_3">主要信息来源</a></li>
+<li><a href="#_4">已知待确认项（发表前如有更新需替换）</a></li>
+</ul>
+</div>
+</details><article><blockquote>
+<p>本文件为目录索引，不对外发表。
+本系列为 2026 年 7 月 14 日重写版；旧版（2026-05-22，数据截至 5 月中旬）保留于 <code>../《看懂智谱AI》/</code>，其市值（~4,500 亿港元）、模型版本（GLM-5.1）、解禁信息均已过时。</p>
+</blockquote>
+<h2 id="_1">篇目</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>文件</th>
+<th>主轴</th>
+<th>一句话结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td>01-开篇-半年二十倍的公司,你以为你看懂了.md</td>
+<td>认知重置</td>
+<td>万亿市值是结构定价（流通盘+指数+叙事），不是共识定价</td>
+</tr>
+<tr>
+<td>02</td>
+<td>02-技术与护城河-全球第六的模型和租来的定价权.md</td>
+<td>技术与护城河</td>
+<td>GLM-5.2 全球第六/开源第一，但定价权"租"自榜单；真护城河是四层信创身份</td>
+</tr>
+<tr>
+<td>03</td>
+<td>03-商业模式与账本-收1元烧4元的生意怎么读.md</td>
+<td>商业模式与财务</td>
+<td>项目制是跑步机、API 待爬坡；314 亿配售改写现金生死线</td>
+</tr>
+<tr>
+<td>04</td>
+<td>04-终章-930倍市销率与2027年1月的大考.md</td>
+<td>估值与决策</td>
+<td>930 倍 PS 需"比乐观更乐观"；筹码逻辑到期日 2027-01；回避+观察名单</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_2">数据基准（全系列统一口径）</h2>
+<ul>
+<li>时点：2026-07-14 收盘，股价 1,600 港元，市值约 7,334 亿港元（约 4.58 亿股）</li>
+<li>财务：2025 年报——收入 7.24 亿元（+131.9%）、经调整净亏损 31.82 亿元、毛利率 41.0%、API 毛利率 18.9%</li>
+<li>事件：7/8 基石解禁 5.76%（+13.35%）；7/9 配售 1,978 万股 @1,588 港元募 314.11 亿港元；2027-01 约 40% 解禁</li>
+<li>模型：GLM-5.2（2026-06 发布，MIT 开源），Artificial Analysis v4.1 得分 51（约全球第六）</li>
+</ul>
+<h2 id="_3">主要信息来源</h2>
+<p>智谱招股书与 2025 年报、港交所公告、每经/证券时报/Bloomberg（解禁与配售）、Artificial Analysis、量子位/36氪（模型与经营）、仓库内研究底稿（智谱投资研究报告 2026-07-04、MiniMax-智谱深度对比 2026-07-06）。</p>
+<h2 id="_4">已知待确认项（发表前如有更新需替换）</h2>
+<ul>
+<li>MaaS ARR 17 亿元：公司口径、准单一来源，8 月中报验证</li>
+<li>提价后调用量 +400%：单一来源</li>
+<li>52 周高点 2,980 港元的确切日期</li>
+<li>"沙特 4 亿美元投资"：单一来源，正文未采用</li>
+</ul></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20%E3%80%8A%E7%9C%8B%E6%87%82%E6%99%BA%E8%B0%B1AI%E3%80%8B%E7%B3%BB%E5%88%97%E8%AF%B4%E6%98%8E%EF%BC%882026-07-14%20%E7%89%88%EF%BC%89&amp;ticker=%E6%99%BA%E8%B0%B1&amp;source=reports%2F%E6%99%BA%E8%B0%B1%2F%E3%80%8A%E7%9C%8B%E6%87%82%E6%99%BA%E8%B0%B1AI%E3%80%8B-20260714%2F00-%E7%B3%BB%E5%88%97%E8%AF%B4%E6%98%8E.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2F0612bdf686ec.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/86d8914f6111.html">智谱（02513.HK）三大报表解析 · 2026年中期</a><div class="meta">2026-09-01 · 研究</div></li><li><a href="../r/6e815cdd4f12.html">智谱（Zhipu AI / 北京智谱华章，02513.HK）深度研究报告</a><div class="meta">2026-07-21 · 研究</div></li><li><a href="../r/3b7460fa6dbd.html">930 倍市销率，与 2027 年 1 月的大考</a><div class="meta">2026-07-14 · 深度系列</div></li><li><a href="../r/230778d43384.html">收 1 元烧 4 元的生意怎么读</a><div class="meta">2026-07-14 · 深度系列</div></li><li><a href="../r/70b80cfcae88.html">全球第六的模型，和一份&quot;租来的&quot;定价权</a><div class="meta">2026-07-14 · 深度系列</div></li><li><a href="../r/da809ec85068.html">半年二十倍的公司，你以为你看懂了智谱，其实没有</a><div class="meta">2026-07-14 · 深度系列</div></li><li><a href="../r/50be50f38aac.html">烧钱机器的终局推演</a><div class="meta">2026-07-06 · 深度系列</div></li><li><a href="../r/a612f69dc5e2.html">五强争霸与大厂围猎</a><div class="meta">2026-07-06 · 深度系列</div></li><li><a href="../r/21a36274b78d.html">智谱（Z.ai，02513.HK）投资研究报告</a><div class="meta">2026-07-04 · 研究</div></li><li><a href="../r/68025819dc91.html">智谱AI（Zhipu AI）深度研究报告</a><div class="meta">2026-04-10 · 研究</div></li><li><a href="../r/3ca2f60012de.html">GLM大模型的真实水位</a><div class="meta">2026-04-08 · 深度系列</div></li><li><a href="../r/d34b0bbfeac7.html">清华实验室走出的大模型独角兽</a><div class="meta">2026-01-08 · 深度系列</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#_1">篇目</a></li>
+<li><a href="#_2">数据基准（全系列统一口径）</a></li>
+<li><a href="#_3">主要信息来源</a></li>
+<li><a href="#_4">已知待确认项（发表前如有更新需替换）</a></li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-11-16 04:48 UTC</footer></body></html>

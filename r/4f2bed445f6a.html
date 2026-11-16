@@ -1,0 +1,330 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>你以为你看懂了英伟达，其实没有 · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/4f2bed445f6a.html" data-title="你以为你看懂了英伟达，其实没有"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../companies/英伟达/index.html">英伟达</a></div><div class="layout"><div><h1>你以为你看懂了英伟达，其实没有</h1><div class="meta"><a href="../companies/英伟达/index.html">英伟达</a> ｜ 2026-07-14 · 深度系列 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E8%8B%B1%E4%BC%9F%E8%BE%BE/%E3%80%8A%E7%9C%8B%E6%87%82%E8%8B%B1%E4%BC%9F%E8%BE%BE%E3%80%8B-20260714/01-%E5%BC%80%E7%AF%87-%E4%BD%A0%E4%BB%A5%E4%B8%BA%E4%BD%A0%E7%9C%8B%E6%87%82%E4%BA%86%E8%8B%B1%E4%BC%9F%E8%BE%BE.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#_1">一、一家被市场反复"重新定性"的公司</a></li>
+<li><a href="#_2">二、错觉一：「英伟达是一家卖芯片的硬件公司」</a></li>
+<li><a href="#_3">三、错觉二：「客户排队抢卡，需求根本不用担心」</a></li>
+<li><a href="#_4">四、错觉三：「涨了这么多，估值早就贵上天了」</a></li>
+<li><a href="#_5">五、看懂英伟达需要同时戴上七副眼镜</a></li>
+<li><a href="#_6">六、结尾：先记住这组数字的量级</a></li>
+<li><a href="#_7">本篇要点回顾</a></li>
+<li><a href="#_8">下期预告</a></li>
+</ul>
+</div>
+</details><article><blockquote>
+<p>《看懂英伟达》系列 · 第 01 篇 · 开篇
+阅读时间约 12 分钟</p>
+</blockquote>
+<hr />
+<h2 id="_1">一、一家被市场反复"重新定性"的公司</h2>
+<p>先看一份清单。过去八年里，市场对英伟达的定性至少推翻了七次：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>时间</th>
+<th>市场当时的定性</th>
+<th>随后发生了什么</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2018 年 10 月</td>
+<td>"挖矿需求消失，成长故事结束"</td>
+<td>三个月股价跌去一半；随后数据中心业务接棒，四年涨了十倍</td>
+</tr>
+<tr>
+<td>2021 年 11 月</td>
+<td>"元宇宙+游戏双引擎，给多高估值都不过分"</td>
+<td>一年内最大回撤约 66%，游戏库存大减记</td>
+</tr>
+<tr>
+<td>2022 年 10 月</td>
+<td>"PC 衰退拖累，周期股见顶"</td>
+<td>一个月后 ChatGPT 发布；2023 年全年股价上涨约 239%</td>
+</tr>
+<tr>
+<td>2025 年 1 月 27 日</td>
+<td>"DeepSeek 证明不需要那么多算力"</td>
+<td>单日下跌 17%，市值蒸发约 5,890 亿美元，创美股史上最大单日市值损失；十二个月后，算力反而更紧缺</td>
+</tr>
+<tr>
+<td>2025 年 4 月</td>
+<td>"失去中国市场，增长逻辑受损"</td>
+<td>H20 计提 45 亿美元；随后四个季度营收增速不降反升</td>
+</tr>
+<tr>
+<td>2025 年 10 月</td>
+<td>"市值突破 5 万亿，人类历史第一公司"</td>
+<td>—</td>
+</tr>
+<tr>
+<td>2026 年 5 月至今</td>
+<td>"AI 资本开支是泡沫，循环交易撑起来的收入"</td>
+<td>股价从峰值回撤约 13%，而同期营收增速 85%</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>数据来源：历史股价与市值为公开行情数据；H20 计提、营收增速见 FY2026 10-K 与 FY2027 Q1 财报。</p>
+</blockquote>
+<p>每一次，市场都言之凿凿；每一次，事后看几乎都错了——多头和空头轮流错。</p>
+<p>看研究报告的数量，英伟达可能是全世界被研究得最多的公司。但研究多不等于看懂。这个系列要做的，是把英伟达一层一层拆开，让你看见它真正的结构——不是给你一个"买"或"卖"的结论，而是让你在下一次市场"重新定性"它的时候，有自己的判断依据。</p>
+<p>进入正题前，先拆三个最常见的错觉。</p>
+<h2 id="_2">二、错觉一：「英伟达是一家卖芯片的硬件公司」</h2>
+<p>这是最普遍、也是代价最高的误解。看三组数字：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>数据</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>开发者生态</td>
+<td>CUDA 开发者约 500 万，软件工程师约 4,000 人</td>
+<td>2006 年推出，积累 20 年</td>
+</tr>
+<tr>
+<td>销售单元</td>
+<td>GB200 NVL72 整机柜约 300-350 万美元/台</td>
+<td>卖的不是芯片，是含 72 颗 GPU、交换机、软件栈的整套系统</td>
+</tr>
+<tr>
+<td>网络业务</td>
+<td>FY2027 Q1 单季约 148 亿美元，同比 +199%</td>
+<td>这块"顺带"的业务，单独拿出来已是全球最大网络设备公司之一的体量</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>数据来源：NVIDIA FY2027 Q1 财报、GTC 2026 公开资料。机柜价格为渠道调研估计值。</p>
+</blockquote>
+<p>芯片性能每两年就会被追平一次——这是半导体行业的铁律。真正让竞争对手 20 年追不上的，是硬件之上那套软件：写 AI 程序的人默认用 CUDA，就像办公室白领默认用 Windows。同样一块硬件，配上英伟达的推理软件栈，每秒处理的请求量能提升一倍以上——性能不只长在芯片里，还长在软件里。</p>
+<p>所以评估英伟达的竞争力，问"AMD 的芯片追上了没有"是问错了问题。正确的问题是：<strong>围绕 CUDA 的软件生态和整套系统，护城河还剩多深、正在以什么速度变浅</strong>。这是第 02 篇要回答的。</p>
+<h2 id="_3">三、错觉二：「客户排队抢卡，需求根本不用担心」</h2>
+<p>需求确实真实——订单可见度 1 万亿美元不是编出来的。但"需求旺盛"和"需求安全"是两回事。看两个被大多数人忽略的数字：</p>
+<p><strong>第一个数字：54%。</strong> FY2027 Q1，前三大直接客户分别占英伟达营收的 21%、17%、16%，合计 54%——一年前这个数字是 34%。应收账款的 64% 集中在这三家手里。买家越来越集中，议价力的天平在悄悄移动。</p>
+<p><strong>第二个数字：四家，全部在自研。</strong> 英伟达最大的几个客户，每一家都在造自己的 AI 芯片，而且已经不是"尝试"阶段：</p>
+<ul>
+<li>谷歌的 Gemini 3 从头到尾用自家 TPU 训练，没有用一颗英伟达 GPU，且 TPU 已开始外售；</li>
+<li>亚马逊为 Anthropic 部署了上百万颗自研训练芯片；</li>
+<li>微软的自研推理芯片已在数据中心服役；</li>
+<li>Meta 的自研推理芯片以六个月一代的速度迭代，同时在谈租用谷歌 TPU。</li>
+</ul>
+<p>最大的风险从来不是"出现另一个英伟达"，而是<strong>每个大客户都造一个自己的英伟达</strong>。占营收一半以上的那几家公司，正在给自己打造替代品。</p>
+<p>还有一块已经塌掉的需求：中国。中国区收入占比从巅峰期的约 20% 降到 FY2027 Q1 的 5.6%，10-K 里公司自己的原话是"实际上已被排除在中国数据中心市场之外"。这不是风险预警，是已经发生的损失。</p>
+<p>需求的"质"和"量"是两个问题——量在创纪录，质的结构在变化。第 02、03 篇分别拆这两件事。</p>
+<h2 id="_4">四、错觉三：「涨了这么多，估值早就贵上天了」</h2>
+<p>反直觉的事实是：<strong>按市盈率衡量，现在是英伟达五年来"最便宜"的时候</strong>。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>估值指标</th>
+<th>当前值（2026-07-13）</th>
+<th>参照</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>滚动市盈率</td>
+<td>约 31 倍</td>
+<td>处于自身 5 年最低分位</td>
+</tr>
+<tr>
+<td>前瞻市盈率</td>
+<td>约 20-23 倍</td>
+<td>低于多数大型科技股</td>
+</tr>
+<tr>
+<td>PEG（市盈率/增速）</td>
+<td>约 0.34</td>
+<td>美股七大科技巨头中最低</td>
+</tr>
+<tr>
+<td>市销率（滚动）</td>
+<td>约 23 倍</td>
+<td>仍显著高于一般硬件公司</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>数据来源：以 2026-07-13 收盘价 203.53 美元、市值约 4.93 万亿美元计算；PE 口径详见第 04、05 篇。</p>
+</blockquote>
+<p>营收增长 85%、市盈率 31 倍、PEG 全巨头最低——按教材公式，这是"成长股捡便宜"的标准画面。那为什么股价反而从 5 月峰值回撤了 13%？</p>
+<p>因为市场真正的分歧已经不在"增长有多快"，而在<strong>这些利润是什么成色</strong>：</p>
+<ul>
+<li>最新单季 GAAP（美国会计准则）净利润里，有 159 亿美元来自投资组合的账面重估，占税前利润约 23%——英伟达投资了自己的客户，客户估值上涨又变成英伟达的利润；</li>
+<li>支撑订单的资本开支，正从云厂商的经营现金流转向发债融资；</li>
+<li>增长最快的边际买家（OpenAI、新兴算力云），自身还在大额亏损。</li>
+</ul>
+<p>换句话说：<strong>市盈率低不等于便宜，因为分母里的 E（利润）本身就是争议的核心</strong>。低分位的 PE 可能是机会，也可能是价值陷阱的入口——思科 2001 年跌到 30 倍 PE 时看起来也"便宜"，后面还有 70% 的跌幅。这个问题贯穿第 03、04 篇，最终在第 05 篇给出估值框架。</p>
+<h2 id="_5">五、看懂英伟达需要同时戴上七副眼镜</h2>
+<blockquote>
+<p><strong>一句话定义：英伟达是一家用 20 年软件生态锁定客户、按整套系统卖 AI 算力、同时正在变成 AI 产业最大投资方的公司——它的利润表是三重身份的叠加。</strong></p>
+</blockquote>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>眼镜</th>
+<th>戴上后看到什么</th>
+<th>哪一篇展开</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>软件公司</td>
+<td>CUDA 生态、迁移成本、AI 编程对锁定的侵蚀</td>
+<td>02</td>
+</tr>
+<tr>
+<td>系统与销售结构</td>
+<td>整机柜销售、客户集中度、失去的中国</td>
+<td>02</td>
+</tr>
+<tr>
+<td>投资机构</td>
+<td>423 亿美元私有股权、循环交易网络</td>
+<td>03</td>
+</tr>
+<tr>
+<td>周期股</td>
+<td>资本开支周期、债务融资化、思科对照</td>
+<td>03</td>
+</tr>
+<tr>
+<td>财务侦探</td>
+<td>利润口径、库存与应收的周期信号</td>
+<td>04</td>
+</tr>
+<tr>
+<td>创始人企业</td>
+<td>三次赌上公司的决策史、继任空白</td>
+<td>04</td>
+</tr>
+<tr>
+<td>出价者</td>
+<td>估值方法、三情景、红线清单</td>
+<td>05</td>
+</tr>
+</tbody>
+</table></div>
+<p>任何单独一副眼镜看到的英伟达都是残缺的。多头往往只戴第一副，空头往往只戴第四、五副——本系列的目标是让你七副都戴一遍。</p>
+<h2 id="_6">六、结尾：先记住这组数字的量级</h2>
+<p>这些数字会在后续各篇里反复出现和解释，先记住量级：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>数值</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>市值</td>
+<td>约 4.93 万亿美元（2026-07-13）</td>
+</tr>
+<tr>
+<td>FY2026 全年营收 / 净利润</td>
+<td>2,159 亿 / 1,201 亿美元</td>
+</tr>
+<tr>
+<td>FY2027 Q1 单季营收</td>
+<td>816 亿美元（同比 +85%）</td>
+</tr>
+<tr>
+<td>管理层披露的订单可见度</td>
+<td>到 2027 年至少 1 万亿美元</td>
+</tr>
+<tr>
+<td>自由现金流（FY2026）</td>
+<td>967 亿美元</td>
+</tr>
+<tr>
+<td>前三大客户营收占比</td>
+<td>54%</td>
+</tr>
+<tr>
+<td>中国区收入占比</td>
+<td>5.6%（两年前约 20%）</td>
+</tr>
+<tr>
+<td>对外投资承诺（未出资部分）</td>
+<td>270 亿美元（2026-04-26）</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>数据来源：NVIDIA FY2026 10-K、FY2027 Q1 10-Q、GTC 2026。</p>
+</blockquote>
+<p>同一组事实，戴不同的眼镜会读出完全不同的结论——这正是这家公司值得花八篇文章拆开的原因。</p>
+<h2 id="_7">本篇要点回顾</h2>
+<ul>
+<li>八年里市场对英伟达的定性至少推翻七次，多头空头轮流出错——研究多不等于看懂；</li>
+<li>错觉一：它不是芯片公司，是软件+系统公司，网络业务单季 148 亿美元常被忽略；</li>
+<li>错觉二：需求创纪录，但前三大客户占营收 54%（一年前 34%），且大客户全部在自研芯片，中国市场已实质归零（5.6%）；</li>
+<li>错觉三：滚动 PE 约 31 倍处 5 年最低分位、PEG 约 0.34 为七巨头最低——但"便宜"的前提是利润成色经得起检验，而这正是当前市场分歧的核心；</li>
+<li>最新单季 GAAP 净利中约 23% 的税前利润来自投资重估——英伟达的利润表已经是"经营+投资"的叠加；</li>
+<li>看懂英伟达需要七副眼镜：软件公司、系统销售、投资机构、周期股、财务侦探、创始人企业、出价者。</li>
+</ul>
+<h2 id="_8">下期预告</h2>
+<p>下一篇，我们拆英伟达的生意本身——<strong>CUDA 护城河，和它养出的那台占营收 92% 的利润引擎</strong>。</p>
+<p>不是讲"生态很强大、需求很旺盛"这种听了一万遍的话，而是回答几个更尖锐的问题：</p>
+<ul>
+<li>20 年建成的软件城堡，为什么 AI 编程工具用 30 分钟就翻过了第一道墙？</li>
+<li>谷歌已经证明可以完全不用英伟达训练顶级模型——为什么其他人还做不到？</li>
+<li>前三大客户占营收 54% 意味着什么？"订单可见度 1 万亿美元"怎么读才不被误导？</li>
+<li>从"唯一的收费桥"变成"最好的桥"，租金会掉多少？</li>
+</ul>
+<p>下周见。</p>
+<hr />
+<p><em>本文是《看懂英伟达》系列第 01 篇。后续 4 篇将陆续推出。</em>
+<em>本系列基于公开信息和价值投资框架研究，不构成任何投资建议。</em></p></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20%E4%BD%A0%E4%BB%A5%E4%B8%BA%E4%BD%A0%E7%9C%8B%E6%87%82%E4%BA%86%E8%8B%B1%E4%BC%9F%E8%BE%BE%EF%BC%8C%E5%85%B6%E5%AE%9E%E6%B2%A1%E6%9C%89&amp;ticker=%E8%8B%B1%E4%BC%9F%E8%BE%BE&amp;source=reports%2F%E8%8B%B1%E4%BC%9F%E8%BE%BE%2F%E3%80%8A%E7%9C%8B%E6%87%82%E8%8B%B1%E4%BC%9F%E8%BE%BE%E3%80%8B-20260714%2F01-%E5%BC%80%E7%AF%87-%E4%BD%A0%E4%BB%A5%E4%B8%BA%E4%BD%A0%E7%9C%8B%E6%87%82%E4%BA%86%E8%8B%B1%E4%BC%9F%E8%BE%BE.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2F4f2bed445f6a.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>底稿与核验（GitHub）</h2><div class="meta">这些文件不在阅读站上展示，点开为 GitHub 原文。</div><ul class="list work"><li><a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E8%8B%B1%E4%BC%9F%E8%BE%BE/%E3%80%8A%E7%9C%8B%E6%87%82%E8%8B%B1%E4%BC%9F%E8%BE%BE%E3%80%8B-20260714/research/01-%E4%BB%93%E5%BA%93%E5%B7%B2%E6%9C%89%E7%A0%94%E7%A9%B6%E6%8F%90%E7%82%BC.md">仓库已有英伟达研究提炼（新系列研究底稿 01）</a><div class="meta">证据/审计/调研目录 · research/01-仓库已有研究提炼.md</div></li><li><a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E8%8B%B1%E4%BC%9F%E8%BE%BE/%E3%80%8A%E7%9C%8B%E6%87%82%E8%8B%B1%E4%BC%9F%E8%BE%BE%E3%80%8B-20260714/research/02-%E6%9C%80%E6%96%B0%E8%B4%A2%E5%8A%A1%E6%95%B0%E6%8D%AE.md">英伟达最新财务数据底稿（FY2024–FY2027 Q1）</a><div class="meta">证据/审计/调研目录 · research/02-最新财务数据.md</div></li><li><a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E8%8B%B1%E4%BC%9F%E8%BE%BE/%E3%80%8A%E7%9C%8B%E6%87%82%E8%8B%B1%E4%BC%9F%E8%BE%BE%E3%80%8B-20260714/research/03-%E6%8A%95%E8%B5%84%E7%89%88%E5%9B%BE%E4%B8%8E%E5%BE%AA%E7%8E%AF%E4%BA%A4%E6%98%93.md">底稿 03:英伟达的对外投资版图与&quot;循环交易&quot;争议</a><div class="meta">证据/审计/调研目录 · research/03-投资版图与循环交易.md</div></li><li><a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E8%8B%B1%E4%BC%9F%E8%BE%BE/%E3%80%8A%E7%9C%8B%E6%87%82%E8%8B%B1%E4%BC%9F%E8%BE%BE%E3%80%8B-20260714/research/04-%E7%AB%9E%E4%BA%89%E6%A0%BC%E5%B1%80%E4%B8%8E%E5%87%BA%E5%8F%A3%E7%AE%A1%E5%88%B6.md">04 竞争格局与出口管制（截至2026年7月14日）</a><div class="meta">证据/审计/调研目录 · research/04-竞争格局与出口管制.md</div></li><li><a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E8%8B%B1%E4%BC%9F%E8%BE%BE/%E3%80%8A%E7%9C%8B%E6%87%82%E8%8B%B1%E4%BC%9F%E8%BE%BE%E3%80%8B-20260714/research/05-AI%E8%B5%84%E6%9C%AC%E5%BC%80%E6%94%AF%E5%91%A8%E6%9C%9F.md">05 - AI资本开支周期的可持续性：这次是不是2000年的思科？</a><div class="meta">证据/审计/调研目录 · research/05-AI资本开支周期.md</div></li><li><a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E8%8B%B1%E4%BC%9F%E8%BE%BE/%E3%80%8A%E7%9C%8B%E6%87%82%E8%8B%B1%E4%BC%9F%E8%BE%BE%E3%80%8B-20260714/research/06-%E7%AE%A1%E7%90%86%E5%B1%82%E4%B8%8E%E4%BC%B0%E5%80%BC.md">06 管理层评估 + 当前估值与卖方观点（研究底稿）</a><div class="meta">证据/审计/调研目录 · research/06-管理层与估值.md</div></li></ul><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/c0bbc62025d3.html">英伟达：黄仁勋事件、换帅风险与买入价格</a><div class="meta">2026-11-12 · 研究</div></li><li><a href="../r/5f2ae49af9a0.html">英伟达（NVDA）独立投资研究：英伟达仍拥有最强的AI计算系统优势之一，但不能再按完全不承担客户资本风险的供应商估值</a><div class="meta">2026-10-19 · 研究</div></li><li><a href="../r/ca12b2c8a684.html">英伟达（NVIDIA / NASDAQ: NVDA）独立投资研究报告</a><div class="meta">2026-10-19 · 研究</div></li><li><a href="../r/c01444c73652.html">英伟达（NVDA）商业模式与十年利润研究</a><div class="meta">2026-09-07 · 研究</div></li><li><a href="../r/916420ef6d36.html">英伟达这个季度扩张的资产，86.8% 没花在自己身上</a><div class="meta">2026-08-28 · 公众号</div></li><li><a href="../r/fc0dae7fdd42.html">英伟达 FY2027 Q2 三大报表解析：从 SEC 原件到逐项含义</a><div class="meta">2026-08-28 · 财报</div></li><li><a href="../r/40df7ec6911f.html">多少钱值得买，什么信号必须卖</a><div class="meta">2026-08-01 · 深度系列</div></li><li><a href="../r/ed43f9473e6b.html">财报与掌舵人——数字的成色和唯一的钥匙</a><div class="meta">2026-08-01 · 财报</div></li><li><a href="../r/dd1381dcbb5a.html">中央银行与思科之问——循环交易与资本开支周期</a><div class="meta">2026-08-01 · 深度系列</div></li><li><a href="../r/4eb1ab937793.html">从收费桥到最好的桥——CUDA 城堡与它养出的利润引擎</a><div class="meta">2026-08-01 · 深度系列</div></li><li><a href="../r/99a79f07565f.html">你以为你看懂了英伟达，其实没有</a><div class="meta">2026-08-01 · 深度系列</div></li><li><a href="../r/6e56cabdf58e.html">《看懂英伟达》系列说明（2026-08 版）</a><div class="meta">2026-08-01 · 导读</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#_1">一、一家被市场反复"重新定性"的公司</a></li>
+<li><a href="#_2">二、错觉一：「英伟达是一家卖芯片的硬件公司」</a></li>
+<li><a href="#_3">三、错觉二：「客户排队抢卡，需求根本不用担心」</a></li>
+<li><a href="#_4">四、错觉三：「涨了这么多，估值早就贵上天了」</a></li>
+<li><a href="#_5">五、看懂英伟达需要同时戴上七副眼镜</a></li>
+<li><a href="#_6">六、结尾：先记住这组数字的量级</a></li>
+<li><a href="#_7">本篇要点回顾</a></li>
+<li><a href="#_8">下期预告</a></li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-11-16 04:48 UTC</footer></body></html>

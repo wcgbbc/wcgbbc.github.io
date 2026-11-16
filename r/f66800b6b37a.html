@@ -1,0 +1,121 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>《看懂耳朵时间》系列说明 · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/f66800b6b37a.html" data-title="《看懂耳朵时间》系列说明"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../companies/耳朵时间/index.html">耳朵时间</a></div><div class="layout"><div><h1>《看懂耳朵时间》系列说明</h1><div class="meta"><a href="../companies/耳朵时间/index.html">耳朵时间</a> ｜ 2026-05-21 · 导读 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E8%80%B3%E6%9C%B5%E6%97%B6%E9%97%B4-team-20260424/%E3%80%8A%E7%9C%8B%E6%87%82%E8%80%B3%E6%9C%B5%E6%97%B6%E9%97%B4%E3%80%8B/00-%E7%B3%BB%E5%88%97%E8%AF%B4%E6%98%8E.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#_1">系列定位</a></li>
+<li><a href="#_2">系列结构</a></li>
+<li><a href="#_3">系列写作原则</a></li>
+<li><a href="#_4">数据来源</a></li>
+</ul>
+</div>
+</details><article><blockquote>
+<p>4 篇正文，把"耳朵时间"从一个模糊概念拆到底——它到底是什么，背后的播客赛道值不值得关注。</p>
+<p>系列阅读时间约 40 分钟；建议按顺序阅读。</p>
+</blockquote>
+<hr />
+<h2 id="_1">系列定位</h2>
+<p>"耳朵时间"这四个字，在中文互联网上有一种微妙的存在感——听说过，但说不清它到底是什么。</p>
+<ul>
+<li>有人以为它是一家音频内容公司</li>
+<li>有人以为它是一个播客平台</li>
+<li>有人只是在某篇文章里看到过这个名字</li>
+</ul>
+<p><strong>这个系列要做的第一件事，就是把"耳朵时间"的真实身份搞清楚</strong>——它不是一家公司，而是一份行业报告的标题。然后，我们顺着这条线，拆开中文播客行业的真实面貌。</p>
+<hr />
+<h2 id="_2">系列结构</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>篇名</th>
+<th>核心问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td>开篇——耳朵时间到底是什么</td>
+<td>"耳朵时间"的真实身份 + 中文播客赛道全景</td>
+</tr>
+<tr>
+<td>02</td>
+<td>商业模式——谁在赚播客的钱</td>
+<td>日谈公园拆解 + 播客变现路径 + 用户画像</td>
+</tr>
+<tr>
+<td>03</td>
+<td>竞争与变局——巨头夹击下的生存战</td>
+<td>喜马拉雅被收购 + 小宇宙崛起 + 视频播客 + AI冲击</td>
+</tr>
+<tr>
+<td>04</td>
+<td>风险与判断——耳朵经济的天花板在哪</td>
+<td>行业病 + 历史前车之鉴 + 投资价值判断</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="_3">系列写作原则</h2>
+<ol>
+<li><strong>先搞清楚"是什么"，再讨论"值不值得"</strong>——不预设看多看空</li>
+<li><strong>每个核心判断都附反方观点</strong>——让读者自己权衡</li>
+<li><strong>数据标来源</strong>——不可靠的数据宁可留白，不强行填充</li>
+<li><strong>不编造数据</strong>——播客行业很多关键数据未公开披露，遇到估算明确标注</li>
+<li><strong>不构成投资建议</strong>——所有篇章末尾免责声明</li>
+</ol>
+<hr />
+<h2 id="_4">数据来源</h2>
+<p>本系列基于：
+- 日谈公园 x 喜马拉雅 x 益普索《2024年播客行业报告：耳朵时间就是现在》
+- 日谈公园 x 喜马拉雅《2025年播客行业报告》
+- CPA《中文播客新观察》、PodFest China 2025
+- 喜马拉雅招股书（2024.04）
+- 腾讯音乐收购喜马拉雅公告（2026.05）
+- 小宇宙 2025 年度数据报告
+- 36氪、晚点LatePost、虎嗅、SocialBeta 等媒体报道
+- ai-berkshire 项目内部研究底稿（4份独立分析交叉验证）</p>
+<p>所有第三方数据明确标注来源；估算与推算均标注"估"或"非官方口径"。</p>
+<hr />
+<p><em>本系列不构成任何投资建议。</em></p></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20%E3%80%8A%E7%9C%8B%E6%87%82%E8%80%B3%E6%9C%B5%E6%97%B6%E9%97%B4%E3%80%8B%E7%B3%BB%E5%88%97%E8%AF%B4%E6%98%8E&amp;ticker=%E8%80%B3%E6%9C%B5%E6%97%B6%E9%97%B4&amp;source=reports%2F%E8%80%B3%E6%9C%B5%E6%97%B6%E9%97%B4-team-20260424%2F%E3%80%8A%E7%9C%8B%E6%87%82%E8%80%B3%E6%9C%B5%E6%97%B6%E9%97%B4%E3%80%8B%2F00-%E7%B3%BB%E5%88%97%E8%AF%B4%E6%98%8E.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2Ff66800b6b37a.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/f209dd27a4b7.html">耳朵经济的天花板在哪</a><div class="meta">2026-05-22 · 深度系列</div></li><li><a href="../r/218806a762ef.html">谁在赚播客的钱</a><div class="meta">2026-05-22 · 深度系列</div></li><li><a href="../r/3a693e9440f5.html">耳朵时间到底是什么</a><div class="meta">2026-05-22 · 深度系列</div></li><li><a href="../r/255aac127f96.html">巨头夹击下的生存战</a><div class="meta">2026-05-21 · 深度系列</div></li><li><a href="../r/8f4a0698bbf9.html">耳朵时间深度研究：辨析+中文播客行业+日谈公园主体</a><div class="meta">2026-04-24 · 研究</div></li><li><a href="../r/1e8a86c99482.html">耳朵时间 风险与治理评估报告</a><div class="meta">2026-04-24 · 研究</div></li><li><a href="../r/1265c893ef8d.html">耳朵时间 行业格局与竞争态势分析</a><div class="meta">2026-04-24 · 研究</div></li><li><a href="../r/d3fefbfc164a.html">耳朵时间 财务侦探报告</a><div class="meta">2026-04-24 · 估值仓位</div></li><li><a href="../r/d50fec689ebb.html">耳朵时间 商业模式与产品用户分析</a><div class="meta">2026-04-24 · 研究</div></li><li><a href="../r/ac7738e6354e.html">耳朵时间研究：核心辨析 + 中文播客行业 + 日谈公园主体分析</a><div class="meta">2026-04-24 · 导读</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#_1">系列定位</a></li>
+<li><a href="#_2">系列结构</a></li>
+<li><a href="#_3">系列写作原则</a></li>
+<li><a href="#_4">数据来源</a></li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-11-16 04:48 UTC</footer></body></html>

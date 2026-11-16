@@ -1,0 +1,156 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>《看懂快手》系列说明（2026-08-22 版 · 4 篇） · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/ed5dd46027cc.html" data-title="《看懂快手》系列说明（2026-08-22 版 · 4 篇）"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../companies/快手/index.html">快手</a></div><div class="layout"><div><h1>《看懂快手》系列说明（2026-08-22 版 · 4 篇）</h1><div class="meta"><a href="../companies/快手/index.html">快手</a> ｜ 2026-08-22 · 导读 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E5%BF%AB%E6%89%8B/%E3%80%8A%E7%9C%8B%E6%87%82%E5%BF%AB%E6%89%8B%E3%80%8B-20260822/00-%E7%B3%BB%E5%88%97%E8%AF%B4%E6%98%8E.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#4">为什么是 4 篇</a></li>
+<li><a href="#_1">与旧版系列的关系</a></li>
+<li><a href="#_2">数据来源与方法</a></li>
+<li><a href="#_3">免责声明</a></li>
+</ul>
+</div>
+</details><article><blockquote>
+<p>一个写给微信公众号读者的快手长文系列。
+数据基准日：2026-08-22（股价截至 8 月 21 日收盘 34.42 港元，市值约 1,489 亿港元）；财务数据截至 2026Q2（2026-08-19 公告）
+汇率假设：1 人民币 ≈ 1.09 港元，1 美元 ≈ 7.8 港元
+本文件为目录索引，不发表。</p>
+</blockquote>
+<hr />
+<h2 id="4">为什么是 4 篇</h2>
+<p>此前的 2026-08-19 版按"简单公司 2 篇"处理。本版应作者要求扩为 4 篇，把可灵、游戏、StreamLake 三块各自拆开深研——理由是 Q2 财报（8-19）与《诡秘之主》公测（8-21）之后，这三块恰好各有一个能独立成文的尖锐问题：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>篇名</th>
+<th>回答的问题</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td>你以为你看懂了快手，其实没有</td>
+<td>主业：被抖音碾压 8 年凭什么活着；Q2 利润掉三成、股价 −11% 之后，剪刀差怎么读</td>
+</tr>
+<tr>
+<td>02</td>
+<td>藏在快手账上的另一家公司</td>
+<td>可灵：收入榜第一、技术榜第九，180 亿美元与 2031 对赌，买的是哪个排名</td>
+</tr>
+<tr>
+<td>03</td>
+<td>快手的游戏生意——三层账本，和一场 12 亿的豪赌</td>
+<td>游戏：藏在三个科目里的生意；八年六败后全押《诡秘之主》</td>
+</tr>
+<tr>
+<td>04</td>
+<td>StreamLake 与最终账本（终章）</td>
+<td>StreamLake：260 亿 capex 的对外出口值几个钱；SOTP、三情景、红线清单</td>
+</tr>
+</tbody>
+</table></div>
+<p>贯穿四篇的一条暗线：<strong>快手的组织擅长经营自己流量池内的生意，出圈作战（小游戏买量、视频云、自研游戏）胜率截至目前为零——可灵是唯一候补例外，这也是它对估值如此重要的深层原因。</strong></p>
+<h2 id="_1">与旧版系列的关系</h2>
+<p>旧文件夹（《看懂快手》、-20260711、-20260802、-20260819）原样保留。较 08-19 版（2 篇，数据基准 08-18）的主要增量：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>维度</th>
+<th>08-19 版</th>
+<th>本版</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>股价/市值</td>
+<td>39.38 港元 / 约 1,704 亿港元</td>
+<td>Q2 后暴跌：8/20 −11.0% 收 33.64（盘中 33.20 新低）、8/21 收 34.42 / 约 1,489 亿港元</td>
+</tr>
+<tr>
+<td>财务基准</td>
+<td>2026Q1</td>
+<td>2026Q2（收入 +1.4%、经调整净利 −30.3%、毛利率 51.6%、黏性 51.7%）</td>
+</tr>
+<tr>
+<td>卖方</td>
+<td>31 买入/平均目标价 70.28</td>
+<td>绩后大和连降两级 72→40、里昂 42、富瑞 63；平均目标价约 50</td>
+</tr>
+<tr>
+<td>主业隐含 PE（扣可灵）</td>
+<td>约 3.5-4 倍</td>
+<td>约 2.7 倍（150 亿美元口径约 3.6 倍）</td>
+</tr>
+<tr>
+<td>可灵交割</td>
+<td>"8 月底窗口"</td>
+<td>修正：8/31 只是额外投资者窗口；最迟付款日 ≈10/30、最迟完成日 ≈12/29；Q2 公告确认截至 8/19 未交割</td>
+</tr>
+<tr>
+<td>可灵技术榜</td>
+<td>第八（8 月中）</td>
+<td>第九（8 月下旬）；榜首换成阿里万相 3.0（8-6 公测）；Q2 公告措辞从"收入第一"退为"引领商业化进程"</td>
+</tr>
+<tr>
+<td>新增覆盖</td>
+<td>—</td>
+<td>游戏全景（03 篇）、StreamLake 全景与凌川科技（04 篇上半）；电话会问答（电商 H2 被明示承压、直播无企稳时间表）；海外由盈转亏；不派中期息</td>
+</tr>
+<tr>
+<td>2026 利润基点</td>
+<td>公司展望 170-180 亿</td>
+<td>自算区间 152-167 亿（Q2 后公司未重申展望、卖方大幅下修）</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_2">数据来源与方法</h2>
+<ul>
+<li>一手：快手 2026Q2 业绩公告（2026-08-19）、2026Q1 公告、2025 年报、港交所 2026-07-02 可灵增资公告 PDF 全文、7-06 腾讯减持公告、股份月报表；OpenAI 帮助中心；游戏工委产业报告；网信办/市监总局政策原文</li>
+<li>电话会：Investing.com 与 BigGo 两份实录交叉（二手转述已逐处标注）</li>
+<li>第三方：Artificial Analysis 盲测榜、QuestMobile、IDC（经媒体转述）、星图、热力引擎×Insightrackr、DataEye、触乐/游戏新知/36 氪深氪</li>
+<li>增量调研底稿见 <code>research/</code>（五份：数字锚点、主业 Q2 后、可灵、游戏、StreamLake）</li>
+<li>关键数据两源交叉；第三方估算逐条标注口径；已被对抗验证否决的数字（Seedance ARR 20 亿美元等）不引用</li>
+</ul>
+<h2 id="_3">免责声明</h2>
+<p>本系列基于公开信息和价值投资框架研究，<strong>不构成任何投资建议</strong>。投资有风险，决策请独立判断。</p></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20%E3%80%8A%E7%9C%8B%E6%87%82%E5%BF%AB%E6%89%8B%E3%80%8B%E7%B3%BB%E5%88%97%E8%AF%B4%E6%98%8E%EF%BC%882026-08-22%20%E7%89%88%20%C2%B7%204%20%E7%AF%87%EF%BC%89&amp;ticker=%E5%BF%AB%E6%89%8B&amp;source=reports%2F%E5%BF%AB%E6%89%8B%2F%E3%80%8A%E7%9C%8B%E6%87%82%E5%BF%AB%E6%89%8B%E3%80%8B-20260822%2F00-%E7%B3%BB%E5%88%97%E8%AF%B4%E6%98%8E.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2Fed5dd46027cc.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>底稿与核验（GitHub）</h2><div class="meta">这些文件不在阅读站上展示，点开为 GitHub 原文。</div><ul class="list work"><li><a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E5%BF%AB%E6%89%8B/%E3%80%8A%E7%9C%8B%E6%87%82%E5%BF%AB%E6%89%8B%E3%80%8B-20260822/research/StreamLake-%E8%B0%83%E7%A0%94-20260822.md">StreamLake 调研笔记（2026-08-22，Agent 产出）</a><div class="meta">证据/审计/调研目录 · research/StreamLake-调研-20260822.md</div></li><li><a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E5%BF%AB%E6%89%8B/%E3%80%8A%E7%9C%8B%E6%87%82%E5%BF%AB%E6%89%8B%E3%80%8B-20260822/research/%E4%B8%BB%E4%B8%9AQ2%E5%90%8E-%E8%B0%83%E7%A0%94-20260822.md">主业 Q2 后增量调研（2026-08-22，Agent 产出）</a><div class="meta">证据/审计/调研目录 · research/主业Q2后-调研-20260822.md</div></li><li><a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E5%BF%AB%E6%89%8B/%E3%80%8A%E7%9C%8B%E6%87%82%E5%BF%AB%E6%89%8B%E3%80%8B-20260822/research/%E5%87%8C%E5%B7%9D%E7%A7%91%E6%8A%80-%E8%B0%83%E7%A0%94-20260822.md">凌川科技专项调研（2026-08-22，Agent 产出）</a><div class="meta">证据/审计/调研目录 · research/凌川科技-调研-20260822.md</div></li><li><a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E5%BF%AB%E6%89%8B/%E3%80%8A%E7%9C%8B%E6%87%82%E5%BF%AB%E6%89%8B%E3%80%8B-20260822/research/%E5%8F%AF%E7%81%B5-%E8%B0%83%E7%A0%94-20260822.md">可灵增量调研（2026-08-22，Agent 产出；港交所公告与业绩公告为一手 PDF 核查）</a><div class="meta">证据/审计/调研目录 · research/可灵-调研-20260822.md</div></li><li><a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E5%BF%AB%E6%89%8B/%E3%80%8A%E7%9C%8B%E6%87%82%E5%BF%AB%E6%89%8B%E3%80%8B-20260822/research/%E5%AE%A1%E8%AE%A1%E8%AE%B0%E5%BD%95-20260822.md">数据准确性审计记录（2026-08-22）</a><div class="meta">证据/审计/调研目录 · research/审计记录-20260822.md</div></li><li><a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E5%BF%AB%E6%89%8B/%E3%80%8A%E7%9C%8B%E6%87%82%E5%BF%AB%E6%89%8B%E3%80%8B-20260822/research/%E6%95%B0%E5%AD%97%E9%94%9A%E7%82%B9-%E5%85%A8%E7%B3%BB%E5%88%97%E5%85%B1%E7%94%A8-20260822.md">全系列数字锚点（4 篇共用，跨篇一致性基准）</a><div class="meta">证据/审计/调研目录 · research/数字锚点-全系列共用-20260822.md</div></li><li><a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E5%BF%AB%E6%89%8B/%E3%80%8A%E7%9C%8B%E6%87%82%E5%BF%AB%E6%89%8B%E3%80%8B-20260822/research/%E6%B8%B8%E6%88%8F-%E8%B0%83%E7%A0%94-20260822.md">快手游戏业务调研（2026-08-22，Agent 产出）</a><div class="meta">证据/审计/调研目录 · research/游戏-调研-20260822.md</div></li></ul><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/2b7752c7b18b.html">快手科技（01024.HK）研究报告</a><div class="meta">2026-10-20 · 研究</div></li><li><a href="../r/d709ec93e0f6.html">快手研究附件</a><div class="meta">2026-10-20 · 导读</div></li><li><a href="../r/2f73e86f63d4.html">快手与可灵：创始人、技术选型、赛道与十年推演</a><div class="meta">2026-10-17 · 研究</div></li><li><a href="../r/8ab3cb0a66e9.html">快手与可灵深度研究报告</a><div class="meta">2026-10-16 · 深度系列</div></li><li><a href="../r/7661a5d37927.html">快手与可灵深度研究 · 2026-10-16</a><div class="meta">2026-10-16 · 导读</div></li><li><a href="../r/29d256651108.html">快手科技（1024.HK）投资研究报告</a><div class="meta">2026-10-02 · 研究</div></li><li><a href="../r/40d4a3b706db.html">快手（01024.HK）研究报告</a><div class="meta">2026-10-02 · 研究</div></li><li><a href="../r/207317a7a1f4.html">快手十年后：生态还在不在、为什么还去快手、可灵结局、还能赚多少</a><div class="meta">2026-09-26 · 研究</div></li><li><a href="../r/4ac8125172ef.html">快手：AI对未来三年利润的影响与2036年盈利能力</a><div class="meta">2026-09-24 · 研究</div></li><li><a href="../r/10599f815158.html">藏在快手账上的另一家公司——可灵、180 亿美元与一纸对赌</a><div class="meta">2026-09-08 · 公众号</div></li><li><a href="../r/2a50c3bd07f0.html">快手（01024.HK）研究报告</a><div class="meta">2026-09-06 · 研究</div></li><li><a href="../r/26ace3ca9427.html">快手与可灵：差异化与护城河研究</a><div class="meta">2026-09-06 · 研究</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#4">为什么是 4 篇</a></li>
+<li><a href="#_1">与旧版系列的关系</a></li>
+<li><a href="#_2">数据来源与方法</a></li>
+<li><a href="#_3">免责声明</a></li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-11-16 04:48 UTC</footer></body></html>

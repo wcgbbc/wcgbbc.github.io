@@ -1,0 +1,131 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>《看懂英伟达》系列说明（2026-08 版） · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/6e56cabdf58e.html" data-title="《看懂英伟达》系列说明（2026-08 版）"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../companies/英伟达/index.html">英伟达</a></div><div class="layout"><div><h1>《看懂英伟达》系列说明（2026-08 版）</h1><div class="meta"><a href="../companies/英伟达/index.html">英伟达</a> ｜ 2026-08-01 · 导读 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E8%8B%B1%E4%BC%9F%E8%BE%BE/%E3%80%8A%E7%9C%8B%E6%87%82%E8%8B%B1%E4%BC%9F%E8%BE%BE%E3%80%8B-20260801/00-%E7%B3%BB%E5%88%97%E8%AF%B4%E6%98%8E.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#_1">一、系列定位</a></li>
+<li><a href="#5">二、篇目结构（5 篇）</a></li>
+<li><a href="#_2">三、写作硬规则（全系列适用）</a></li>
+<li><a href="#_3">四、数据基准与来源</a></li>
+</ul>
+</div>
+</details><article><blockquote>
+<p>本文件为系列目录索引与写作规范，不对外发表。
+撰写日期：2026-08-01 | 全系列价格基准：股价 <strong>197.71 美元</strong>、市值约 <strong>4.80 万亿美元</strong>（2026-07-31 收盘，较 2026-05-14 收盘峰值 235.47 美元回撤约 16%）</p>
+</blockquote>
+<hr />
+<h2 id="_1">一、系列定位</h2>
+<p>为"愿意花 90 分钟读懂一家公司"的读者，把英伟达一层一层拆开。2026 年 8 月初的英伟达有四件事同时为真：</p>
+<ol>
+<li><strong>增长仍在加速</strong>——FY2027 Q1 营收 816 亿美元（+85%）、下季指引 910 亿；订单可见度 1 万亿美元；</li>
+<li><strong>需求侧刚被再确认</strong>——7 月底财报季，四大云厂商 2026 年资本开支指引全部上调或维持，合计约 7400-7600 亿美元；</li>
+<li><strong>资金侧在变脆</strong>——CoreWeave 7 月发债利差被迫上调、Meta/亚马逊单季自由现金流转负、英伟达被曝洽谈为 OpenAI 提供约 2500 亿美元担保；</li>
+<li><strong>市场在两头下注</strong>——卖方共识目标价 304 美元（较现价 +54%），同时空头仓位 3.24 亿股创 2023 年 4 月以来新高。</li>
+</ol>
+<p>这四件事的张力，就是本系列要解开的东西。</p>
+<p><strong>与旧版的关系</strong>：2026 年 5 月版（《看懂英伟达》文件夹）与 2026 年 7 月 14 日版（-20260714 文件夹）均保留存档。本版为 20260714 版的<strong>全面刷新版</strong>：五篇架构与核心框架（七副眼镜、五层乘积护城河、五种循环结构、九盏信号灯、三情景估值、红线清单）继承，全部价格锚点与事实刷新至 2026-08-01，并纳入三组新事实——①7 月底云厂商财报季资本开支指引；②AMD Advancing AI 大会（7-22/23）后的竞争格局；③OpenAI 2500 亿美元担保谈判与 SK 集团 5000 亿美元意向书。</p>
+<h2 id="5">二、篇目结构（5 篇）</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>篇名</th>
+<th>核心问题</th>
+<th>折入的主轴</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01</td>
+<td>你以为你看懂了英伟达，其实没有</td>
+<td>认知重置：三个常见错觉</td>
+<td>开篇 + 阅读地图</td>
+</tr>
+<tr>
+<td>02</td>
+<td>从收费桥到最好的桥——CUDA 城堡与它养出的利润引擎</td>
+<td>护城河还剩多深；钱从哪来、能否持续</td>
+<td>护城河 + 数据中心利润引擎</td>
+</tr>
+<tr>
+<td>03</td>
+<td>中央银行与思科之问——循环交易与资本开支周期</td>
+<td>宣布 vs 实投；周期什么时候见顶、看什么信号</td>
+<td>投资版图/循环交易 + capex 周期</td>
+</tr>
+<tr>
+<td>04</td>
+<td>财报与掌舵人——数字的成色和唯一的钥匙</td>
+<td>利润是什么成色；管理层值不值得托付</td>
+<td>财务深度 + 管理层（黄仁勋）</td>
+</tr>
+<tr>
+<td>05</td>
+<td>多少钱值得买，什么信号必须卖（终章）</td>
+<td>估值方法、三情景、红线清单</td>
+<td>估值决策</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_2">三、写作硬规则（全系列适用）</h2>
+<ol>
+<li>先数据后结论，每个核心判断附反方论据；</li>
+<li>只列情景 + 触发条件 + 方向，<strong>不算概率加权期望值</strong>；</li>
+<li>宣布金额与实投金额严格区分（本系列最重要的口径纪律）；SK 5000 亿是<strong>意向书</strong>、OpenAI 2500 亿担保是<strong>谈判中</strong>，均非合同；</li>
+<li>市场份额只用三个锚点数：商用 GPU 约 90%+ / 含自研按价值约 75-80% / JPMorgan 预计 2027 年定制芯片颗数首超 GPU；</li>
+<li>不可靠的第三方测算宁删不用；未披露数据标"未披露"；</li>
+<li>段永平持仓引用必须交代其建仓价格背景（92-130 美元区间），避免"大佬也买了"式误导；</li>
+<li>财年口径全系列统一注明：英伟达财年止于 1 月底，FY2026 ≈ 自然年 2025；</li>
+<li>GAAP 与 Non-GAAP：利润分析默认用 Non-GAAP（剔除投资重估损益），首次出现时解释原因；</li>
+<li>每篇末尾：本篇要点回顾 + 下期预告（终章除外）+ 双行斜体声明；</li>
+<li>纯中文表达，术语首次出现给中文解释；标题不挂投资人名字。</li>
+</ol>
+<h2 id="_3">四、数据基准与来源</h2>
+<ul>
+<li>存量事实：20260714 版 research/01-06 六份底稿（财务、投资版图、竞争、capex 周期、管理层估值）</li>
+<li>增量事实：本版 research/07-增量更新-20260801.md（价格基准、7 月云厂商财报季、AMD 大会、OpenAI 担保、H200 首批交付）</li>
+<li>已知的下一个数据节点：Q2 FY2027 财报预计 2026 年 8 月下旬发布——本系列发表前若财报已出，01/04/05 篇的哨兵科目读数需再刷新一次。</li>
+</ul>
+<hr />
+<p><em>本系列基于公开信息和价值投资框架研究，不构成任何投资建议。</em></p></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20%E3%80%8A%E7%9C%8B%E6%87%82%E8%8B%B1%E4%BC%9F%E8%BE%BE%E3%80%8B%E7%B3%BB%E5%88%97%E8%AF%B4%E6%98%8E%EF%BC%882026-08%20%E7%89%88%EF%BC%89&amp;ticker=%E8%8B%B1%E4%BC%9F%E8%BE%BE&amp;source=reports%2F%E8%8B%B1%E4%BC%9F%E8%BE%BE%2F%E3%80%8A%E7%9C%8B%E6%87%82%E8%8B%B1%E4%BC%9F%E8%BE%BE%E3%80%8B-20260801%2F00-%E7%B3%BB%E5%88%97%E8%AF%B4%E6%98%8E.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2F6e56cabdf58e.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>底稿与核验（GitHub）</h2><div class="meta">这些文件不在阅读站上展示，点开为 GitHub 原文。</div><ul class="list work"><li><a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E8%8B%B1%E4%BC%9F%E8%BE%BE/%E3%80%8A%E7%9C%8B%E6%87%82%E8%8B%B1%E4%BC%9F%E8%BE%BE%E3%80%8B-20260801/research/07-%E5%A2%9E%E9%87%8F%E6%9B%B4%E6%96%B0-20260801.md">07 增量更新底稿（2026-07-14 → 2026-08-01）</a><div class="meta">证据/审计/调研目录 · research/07-增量更新-20260801.md</div></li></ul><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/c0bbc62025d3.html">英伟达：黄仁勋事件、换帅风险与买入价格</a><div class="meta">2026-11-12 · 研究</div></li><li><a href="../r/5f2ae49af9a0.html">英伟达（NVDA）独立投资研究：英伟达仍拥有最强的AI计算系统优势之一，但不能再按完全不承担客户资本风险的供应商估值</a><div class="meta">2026-10-19 · 研究</div></li><li><a href="../r/ca12b2c8a684.html">英伟达（NVIDIA / NASDAQ: NVDA）独立投资研究报告</a><div class="meta">2026-10-19 · 研究</div></li><li><a href="../r/c01444c73652.html">英伟达（NVDA）商业模式与十年利润研究</a><div class="meta">2026-09-07 · 研究</div></li><li><a href="../r/916420ef6d36.html">英伟达这个季度扩张的资产，86.8% 没花在自己身上</a><div class="meta">2026-08-28 · 公众号</div></li><li><a href="../r/fc0dae7fdd42.html">英伟达 FY2027 Q2 三大报表解析：从 SEC 原件到逐项含义</a><div class="meta">2026-08-28 · 财报</div></li><li><a href="../r/40df7ec6911f.html">多少钱值得买，什么信号必须卖</a><div class="meta">2026-08-01 · 深度系列</div></li><li><a href="../r/ed43f9473e6b.html">财报与掌舵人——数字的成色和唯一的钥匙</a><div class="meta">2026-08-01 · 财报</div></li><li><a href="../r/dd1381dcbb5a.html">中央银行与思科之问——循环交易与资本开支周期</a><div class="meta">2026-08-01 · 深度系列</div></li><li><a href="../r/4eb1ab937793.html">从收费桥到最好的桥——CUDA 城堡与它养出的利润引擎</a><div class="meta">2026-08-01 · 深度系列</div></li><li><a href="../r/99a79f07565f.html">你以为你看懂了英伟达，其实没有</a><div class="meta">2026-08-01 · 深度系列</div></li><li><a href="../r/876768f83b1f.html">多少钱值得买，什么信号必须卖（系列终章）</a><div class="meta">2026-07-14 · 深度系列</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#_1">一、系列定位</a></li>
+<li><a href="#5">二、篇目结构（5 篇）</a></li>
+<li><a href="#_2">三、写作硬规则（全系列适用）</a></li>
+<li><a href="#_3">四、数据基准与来源</a></li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-11-16 04:48 UTC</footer></body></html>

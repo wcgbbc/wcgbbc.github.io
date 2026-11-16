@@ -1,0 +1,146 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>Booking Holdings (BKNG) 商业模式分析 · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/c792aa7660b1.html" data-title="Booking Holdings (BKNG) 商业模式分析"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../companies/Booking/index.html">Booking</a></div><div class="layout"><div><h1>Booking Holdings (BKNG) 商业模式分析</h1><div class="meta"><a href="../companies/Booking/index.html">Booking</a> ｜ 2026-05-16 · 研究 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/Booking/01-%E5%95%86%E4%B8%9A%E6%A8%A1%E5%BC%8F%E5%88%86%E6%9E%90-%E6%AE%B5%E6%B0%B8%E5%B9%B3%E8%A7%86%E8%A7%92.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#_1">一句话定义生意本质</a></li>
+<li><a href="#_2">收入结构</a></li>
+<li><a href="#_3">网络效应与平台粘性</a><ul>
+<li><a href="#_4">供给侧壁垒</a></li>
+<li><a href="#_5">需求侧飞轮</a></li>
+<li><a href="#_6">数据飞轮</a></li>
+</ul>
+</li>
+<li><a href="#connected-trip">Connected Trip 战略：从「订房工具」到「旅行操作系统」</a></li>
+<li><a href="#_7">这门生意好在哪？</a></li>
+</ul>
+</div>
+</details><article><blockquote>
+<p>分析视角：商业本质与用户价值
+日期：2026-05-16</p>
+</blockquote>
+<hr />
+<h2 id="_1">一句话定义生意本质</h2>
+<p><strong>Booking 是全球旅行者和住宿供应商之间的「交易撮合平台」——用户越多、供给越丰富；供给越丰富、用户越多。它不拥有一间酒店房间，却从每笔交易中抽取佣金。</strong></p>
+<p>这门生意的核心是「连接」。Booking.com 把全球数百万酒店、民宿、航班、租车供应商与数亿旅行者连接在一起，每促成一笔交易就收取 15-18% 的佣金。平台本身不承担库存风险，是典型的轻资产、高杠杆模式。</p>
+<hr />
+<h2 id="_2">收入结构</h2>
+<p>根据 Booking Holdings 2025 年年报（10-K），全年收入 269 亿美元，三大收入来源：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>收入类型</th>
+<th>2025 年金额</th>
+<th>占比</th>
+<th>同比增长</th>
+<th>说明</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>商户收入（Merchant）</td>
+<td>177.6 亿美元</td>
+<td>66%</td>
+<td>+25.5%</td>
+<td>平台作为支付中间商处理交易，从中抽取佣金和支付服务费</td>
+</tr>
+<tr>
+<td>代理收入（Agency）</td>
+<td>79.7 亿美元</td>
+<td>30%</td>
+<td>-6.5%</td>
+<td>传统佣金模式：用户在酒店前台付款，Booking 从酒店收取佣金</td>
+</tr>
+<tr>
+<td>广告及其他</td>
+<td>11.9 亿美元</td>
+<td>4%</td>
+<td>+11.3%</td>
+<td>来自 KAYAK/OpenTable 的广告收入及餐厅预订服务</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>关键趋势：</strong> 商户收入占比从 2024 年的 60% 提升至 2025 年的 66%，表明 Booking 正加速将交易纳入自有支付体系。这不仅提升了用户体验（预付锁价、灵活取消），也增加了平台对交易数据的掌控力，为交叉销售和「Connected Trip」战略奠定基础。</p>
+<p>数据来源：<a href="https://s201.q4cdn.com/865305287/files/doc_financials/2025/q4/0d3bb1a3-6006-40de-bd01-f708d0d12322.pdf">Booking Holdings 10-K 年报</a>；<a href="https://bullfincher.io/companies/booking-holdings/revenue-by-segment">Bullfincher 收入分拆</a></p>
+<hr />
+<h2 id="_3">网络效应与平台粘性</h2>
+<h3 id="_4">供给侧壁垒</h3>
+<ul>
+<li><strong>全球最大住宿库存：</strong> Booking.com 覆盖全球超过 220 个国家和地区的住宿供应商，包含酒店、公寓、民宿等多种业态</li>
+<li><strong>长尾供给优势：</strong> 欧洲中小型独立酒店严重依赖 Booking.com 获客，许多酒店 30-50% 的订单来自该平台，转换成本极高</li>
+<li><strong>Agoda 覆盖亚太：</strong> 子品牌 Agoda 在东南亚和东亚拥有深厚的供应商关系网络</li>
+</ul>
+<h3 id="_5">需求侧飞轮</h3>
+<ul>
+<li><strong>2025 年促成 12.35 亿间夜预订</strong>（来源：FY2025 年报），这一规模产生了海量用户评价和行为数据</li>
+<li><strong>评价体系的护城河：</strong> 数十年积累的数亿条用户评价是后来者几乎不可能复制的信任资产</li>
+<li><strong>品牌认知度：</strong> 在欧洲市场，Booking.com 几乎等同于「在线订酒店」的代名词</li>
+</ul>
+<h3 id="_6">数据飞轮</h3>
+<p>每一笔交易都积累用户偏好数据（价格敏感度、目的地偏好、提前预订天数），反馈到搜索排序算法中，进一步提升匹配效率和转化率。商户收入占比的提升意味着 Booking 掌握了更完整的支付和行为数据，这为个性化推荐和动态定价提供了基础。</p>
+<hr />
+<h2 id="connected-trip">Connected Trip 战略：从「订房工具」到「旅行操作系统」</h2>
+<p>CEO Glenn Fogel 推动的 Connected Trip 战略是 Booking 从单一住宿预订向全旅程服务扩展的关键举措：</p>
+<ul>
+<li><strong>2025 年成果：</strong> 多品类交叉预订（如同一行程预订酒店+机票）交易量同比增长超过 20%；机票业务增长 37%，总预订额达 168 亿美元；景点门票业务同比增长约 80%</li>
+<li><strong>AI 赋能：</strong> 生成式 AI 旅行规划工具已在超过 10 个国家的移动端上线，2025 年第二季度 Connected Trip 交易量因 AI 集成同比增长 30%</li>
+<li><strong>战略意义：</strong> 提升用户在单一平台的消费额和使用频次，增加用户切换成本</li>
+</ul>
+<p>数据来源：<a href="https://www.ainvest.com/news/booking-holdings-ai-driven-connected-trip-execution-sparks-moat-widening-catalyst-2604/">Booking Connected Trip 战略分析</a>；<a href="https://www.travelweekly.com/Travel-News/Travel-Technology/Booking-Holdings-q4-call-connected-trip">Travel Weekly</a></p>
+<hr />
+<h2 id="_7">这门生意好在哪？</h2>
+<p><strong>第一，轻资产、高利润。</strong> 2025 年毛利率 87.4%，营业利润率约 32.8%，自由现金流 91 亿美元。不需要建酒店、买飞机，只要维护平台和算法。</p>
+<p><strong>第二，双边网络效应形成天然护城河。</strong> 供给越多、用户越多；用户越多、供给越多。这个飞轮一旦转起来，后来者极难追赶。评价体系的积累更是不可逆的时间壁垒。</p>
+<p><strong>第三，需求端具有天然增长动力。</strong> 全球旅游渗透率仍在提升，尤其是亚太地区在线预订率从目前的不到 50% 向 75% 迈进，提供了长达十年的结构性增长空间。</p>
+<p><strong>第四，现金流转化效率极高。</strong> 用户先付款、酒店后结算的商户模式提供了巨大的「浮存金」优势，类似保险公司的商业模式——先拿到钱，再提供服务。</p>
+<p><strong>第五，管理层懂得用回购创造价值。</strong> 2014 年以来，流通股减少超过 40%，2025 年回购 64 亿美元，自由现金流几乎全部返还股东。</p>
+<p><strong>用一句段永平的话总结：这是一个「对」的生意——用户需要它、商家离不开它、竞争对手很难替代它。而且做的时间越长，壁垒越高。</strong></p>
+<hr />
+<p><em>本文数据截至 2026 年 5 月，基于公开财报和第三方分析整理。</em></p></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20Booking%20Holdings%20%28BKNG%29%20%E5%95%86%E4%B8%9A%E6%A8%A1%E5%BC%8F%E5%88%86%E6%9E%90&amp;ticker=Booking&amp;source=reports%2FBooking%2F01-%E5%95%86%E4%B8%9A%E6%A8%A1%E5%BC%8F%E5%88%86%E6%9E%90-%E6%AE%B5%E6%B0%B8%E5%B9%B3%E8%A7%86%E8%A7%92.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2Fc792aa7660b1.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/bcc84bde515b.html">好公司也需要好价格</a><div class="meta">2026-05-22 · 深度系列</div></li><li><a href="../r/09a3ccc7414d.html">一场关于搜索入口的战争</a><div class="meta">2026-05-22 · 深度系列</div></li><li><a href="../r/99c3d32253da.html">一门不拥有酒店的酒店生意</a><div class="meta">2026-05-22 · 深度系列</div></li><li><a href="../r/889147875873.html">全球最大的旅行撮合机器</a><div class="meta">2026-05-22 · 深度系列</div></li><li><a href="../r/feac9c9004da.html">Booking Holdings (BKNG) 投资研究最终报告</a><div class="meta">2026-05-16 · 研究</div></li><li><a href="../r/d540c89d7af5.html">Booking Holdings (BKNG) 风险与管理层评估</a><div class="meta">2026-05-16 · 组织管理</div></li><li><a href="../r/09f41e48fe84.html">Booking Holdings (BKNG) 行业竞争分析</a><div class="meta">2026-05-16 · 研究</div></li><li><a href="../r/05371d5255e0.html">Booking Holdings (BKNG) 财务与估值分析</a><div class="meta">2026-05-16 · 估值仓位</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#_1">一句话定义生意本质</a></li>
+<li><a href="#_2">收入结构</a></li>
+<li><a href="#_3">网络效应与平台粘性</a><ul>
+<li><a href="#_4">供给侧壁垒</a></li>
+<li><a href="#_5">需求侧飞轮</a></li>
+<li><a href="#_6">数据飞轮</a></li>
+</ul>
+</li>
+<li><a href="#connected-trip">Connected Trip 战略：从「订房工具」到「旅行操作系统」</a></li>
+<li><a href="#_7">这门生意好在哪？</a></li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-11-16 04:48 UTC</footer></body></html>

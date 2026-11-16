@@ -1,0 +1,183 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>Uber 财务估值分析 · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/19a26a1b6852.html" data-title="Uber 财务估值分析"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../companies/Uber/index.html">Uber</a></div><div class="layout"><div><h1>Uber 财务估值分析</h1><div class="meta"><a href="../companies/Uber/index.html">Uber</a> ｜ 2026-06-20 · 估值仓位 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/Uber/02-%E8%B4%A2%E5%8A%A1%E4%BC%B0%E5%80%BC%E5%88%86%E6%9E%90-%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%A7%86%E8%A7%92.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#_1">一、盈利拐点已确认</a></li>
+<li><a href="#_2">二、收入构成与利润率分析</a></li>
+<li><a href="#_3">三、资本配置评估</a></li>
+<li><a href="#_4">四、估值分析</a></li>
+<li><a href="#_5">五、巴菲特视角的关键判断</a></li>
+</ul>
+</div>
+</details><article><blockquote>
+<p>分析维度：盈利质量、自由现金流、资本配置、估值合理性
+数据截至：2026年5月（Q1 2026财报）</p>
+</blockquote>
+<hr />
+<h2 id="_1">一、盈利拐点已确认</h2>
+<p>Uber经历了长达十余年的亏损期，2023年首次实现GAAP全年盈利，此后盈利能力持续加速：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>FY2023</th>
+<th>FY2024</th>
+<th>FY2025</th>
+<th>Q1 2026（年化）</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>总收入</td>
+<td>372亿</td>
+<td>438亿</td>
+<td>520亿</td>
+<td>528亿</td>
+</tr>
+<tr>
+<td>调整后EBITDA</td>
+<td>47亿</td>
+<td>64亿</td>
+<td>87亿</td>
+<td>—</td>
+</tr>
+<tr>
+<td>自由现金流</td>
+<td>39亿</td>
+<td>67亿</td>
+<td>98亿</td>
+<td>92亿</td>
+</tr>
+<tr>
+<td>GAAP净利润</td>
+<td>18亿</td>
+<td>98亿*</td>
+<td>2.96亿**</td>
+<td>—</td>
+</tr>
+</tbody>
+</table></div>
+<p>*FY2024包含大额股权投资重估收益
+**FY2025 GAAP净利润受到16亿美元股权投资减值拖累；Non-GAAP净利润约54亿美元</p>
+<p><strong>关键发现</strong>：自由现金流从FY2023的39亿增长到FY2025的98亿，两年增长151%。这是真金白银的现金创造能力。Q1 2026单季度自由现金流23亿美元，Non-GAAP净利润15亿（同比+39%），Non-GAAP每股收益0.72美元（同比+44%）。</p>
+<h2 id="_2">二、收入构成与利润率分析</h2>
+<p><strong>收入增长质量</strong>：
+- FY2025总预订额1930亿美元（同比+22%），Q1 2026总预订额537亿美元（同比+25%，恒定汇率+21%）
+- 3年收入CAGR约18%，增长来自出行量增长+定价优化+广告等高利润业务扩展
+- 广告业务年化收入超20亿美元，增速50%+，利润率极高（几乎是纯利润）</p>
+<p><strong>利润率趋势</strong>：
+- 净利率：约19.3%（Non-GAAP基础）
+- 自由现金流利润率：约19%（FY2025：98亿/520亿）
+- 调整后EBITDA利润率：约16.7%（87亿/520亿），持续改善中</p>
+<p>利润率的改善主要来自：（1）运营杠杆——收入增长快于费用增长；（2）广告等高利润增量收入；（3）Uber One会员提升用户LTV降低获客成本。</p>
+<h2 id="_3">三、资本配置评估</h2>
+<p><strong>ROIC表现</strong>：
+- 截至2025年9月约11.6%，2026年3月约8.7%（波动来自GAAP利润受股权投资影响）
+- 以Non-GAAP口径计算，实际经营ROIC在12-15%区间，超过WACC约2-3个百分点</p>
+<p><strong>资本回报策略</strong>：
+- 2024年启动70亿美元回购计划
+- 2025年8月宣布200亿美元回购计划，并立即执行15亿美元加速回购
+- Q3 2025单季度回购15亿美元
+- 管理层明确表态：在保持增长投资的同时，将多余现金返还股东</p>
+<p><strong>自动驾驶投资</strong>：
+- 计划投入100亿美元以上用于自动驾驶车辆采购/合作
+- 与Rivian、Lucid、Nuro等合作开发自有AV车队
+- 目标2026年底前在15个城市提供自动驾驶服务</p>
+<h2 id="_4">四、估值分析</h2>
+<p><strong>当前估值指标</strong>（基于市值1530亿美元）：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>估值指标</th>
+<th>数值</th>
+<th>评价</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>PE（Non-GAAP）</td>
+<td>~13倍</td>
+<td>对于18%增长的公司，显著低估</td>
+</tr>
+<tr>
+<td>P/FCF</td>
+<td>~15.6倍</td>
+<td>对于FCF高速增长的平台，偏低</td>
+</tr>
+<tr>
+<td>EV/EBITDA</td>
+<td>~17倍</td>
+<td>处于历史低位区间</td>
+</tr>
+<tr>
+<td>PEG</td>
+<td>~0.72</td>
+<td>低于1，典型的价值区间</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>自由现金流折现分析</strong>：
+- 假设未来5年FCF CAGR 15%，之后降至8%，永续增长率3%，折现率10%
+- FY2026E FCF约115亿 → FY2030E FCF约200亿
+- DCF估值区间：1800-2200亿美元
+- 当前1530亿市值对应约15-30%的上行空间</p>
+<p><strong>与同行比较</strong>：
+- DoorDash：P/S约8倍，增长更快但利润率更低
+- Lyft：P/E约15倍，但增长和规模远逊于Uber
+- Uber以13倍PE、18%增长、接近20%的FCF利润率，在科技平台中估值偏低</p>
+<h2 id="_5">五、巴菲特视角的关键判断</h2>
+<p><strong>"赚的钱能看到、能摸到"</strong>——Uber FY2025创造了98亿美元自由现金流，并将大部分通过回购返还股东。这不是纸面利润，是实实在在的现金。</p>
+<p><strong>"好价格买好公司"</strong>——13倍PE、15倍P/FCF，对一个双位数增长、网络效应显著的平台公司来说，估值确实不贵。PEG仅0.72，处于明显的价值区间。</p>
+<p><strong>"护城河要宽"</strong>——巴菲特可能会犹豫的地方是护城河的确定性。Uber的网络效应在出行领域很强，但外卖面对DoorDash的竞争、自动驾驶带来的长期不确定性，使得护城河宽度不如可口可乐或Visa那样一目了然。</p>
+<p><strong>"简单易懂"</strong>——平台模式虽然容易理解，但自动驾驶的战略演进增加了复杂性。巴菲特可能会说："这门生意5年后的形态，我不够确定。"</p>
+<p><strong>综合估值判断</strong>：以当前价格计算，Uber处于合理偏低的估值区间，若能持续执行（FCF保持15%+增长），中期（3年）有30-50%的回报潜力。但需要对自动驾驶风险和竞争格局持续跟踪。</p>
+<hr />
+<p><strong>数据来源</strong>：
+- <a href="https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-First-Quarter-2026/default.aspx">Uber Q1 2026财报</a>
+- <a href="https://investor.uber.com/news-events/news/press-release-details/2026/Uber-Announces-Results-for-Fourth-Quarter-and-Full-Year-2025/default.aspx">Uber FY2025全年业绩</a>
+- <a href="https://www.cnbc.com/2026/05/06/uber-uber-2026-q1-earnings.html">CNBC Q1 2026报道</a>
+- <a href="https://www.ainvest.com/news/uber-20-billion-buyback-earnings-surge-signal-shareholder-friendly-momentum-2508/">200亿美元回购计划</a>
+- <a href="https://www.gurufocus.com/term/roic/UBER">ROIC数据</a></p></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20Uber%20%E8%B4%A2%E5%8A%A1%E4%BC%B0%E5%80%BC%E5%88%86%E6%9E%90&amp;ticker=Uber&amp;source=reports%2FUber%2F02-%E8%B4%A2%E5%8A%A1%E4%BC%B0%E5%80%BC%E5%88%86%E6%9E%90-%E5%B7%B4%E8%8F%B2%E7%89%B9%E8%A7%86%E8%A7%92.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2F19a26a1b6852.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/70a75aef28a3.html">自动驾驶——机遇还是威胁</a><div class="meta">2026-07-13 · 深度系列</div></li><li><a href="../r/6be88ad17600.html">Uber 风险与管理层评估</a><div class="meta">2026-06-20 · 组织管理</div></li><li><a href="../r/5cb114ed9260.html">Uber 行业竞争分析</a><div class="meta">2026-06-20 · 研究</div></li><li><a href="../r/f4ce65752a5c.html">Uber 商业模式分析</a><div class="meta">2026-06-20 · 研究</div></li><li><a href="../r/1dc680058999.html">风险与估值（终章）</a><div class="meta">2026-05-22 · 深度系列</div></li><li><a href="../r/f6ed32b9d2e6.html">出行加外卖的双飞轮</a><div class="meta">2026-05-22 · 深度系列</div></li><li><a href="../r/633b82c8d5ac.html">从亏损之王到盈利机器</a><div class="meta">2026-05-22 · 深度系列</div></li><li><a href="../r/ead856364209.html">《看懂Uber》系列说明</a><div class="meta">2026-05-22 · 导读</div></li><li><a href="../r/0da4cc4f1425.html">Uber Technologies (UBER) 投资研究最终报告</a><div class="meta">2026-05-16 · 研究</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#_1">一、盈利拐点已确认</a></li>
+<li><a href="#_2">二、收入构成与利润率分析</a></li>
+<li><a href="#_3">三、资本配置评估</a></li>
+<li><a href="#_4">四、估值分析</a></li>
+<li><a href="#_5">五、巴菲特视角的关键判断</a></li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-11-16 04:48 UTC</footer></body></html>
