@@ -1,0 +1,212 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>美股主池 12 只 · 预筛闸第零条治理排查 · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/1cd93370a0fa.html" data-title="美股主池 12 只 · 预筛闸第零条治理排查"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../topics/综合与横评/index.html">综合与横评</a></div><div class="layout"><div><h1>美股主池 12 只 · 预筛闸第零条治理排查</h1><div class="meta"><a href="../topics/综合与横评/index.html">综合与横评</a> ｜ 2026-12-08 · 研究 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E7%BE%8E%E8%82%A1%E4%B8%BB%E6%B1%A0%E7%AC%AC%E9%9B%B6%E6%9D%A1%E6%B2%BB%E7%90%86%E6%8E%92%E6%9F%A5-20261208.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#_1">一、结论总表</a></li>
+<li><a href="#_2">二、灰色标的证据与理由</a><ul>
+<li><a href="#meta">META —— 灰色</a></li>
+<li><a href="#mco">MCO —— 灰色</a></li>
+</ul>
+</li>
+<li><a href="#_3">三、干净标的排查说明</a></li>
+<li><a href="#_4">四、对存量持仓的影响</a></li>
+<li><a href="#_5">五、后续</a></li>
+</ul>
+</div>
+</details><article><blockquote>
+<p>日期：2026-12-08
+依据：<code>ai-berkshire/实盘记录/预筛闸规则.md</code> 第零条（2026-12-08 用户裁定新增）。
+口径：管理层诚信问题或损害股东利益前科 → 举证责任在标的；结论分干净 / 灰色 / 不合格三档。
+性质：本次系用户明示要求的全面排查，<strong>不改变池成员资格</strong>（第零条管增量不追溯存量裁决）。</p>
+</blockquote>
+<hr />
+<h2 id="_1">一、结论总表</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>标的</th>
+<th>结论</th>
+<th>要点</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>AAPL</td>
+<td>干净</td>
+<td>无硬伤前科；净回购方</td>
+</tr>
+<tr>
+<td>2</td>
+<td>MSFT</td>
+<td>干净</td>
+<td>无硬伤前科；净回购方</td>
+</tr>
+<tr>
+<td>3</td>
+<td>GOOGL</td>
+<td>干净（观察项）</td>
+<td>无前科；双层股权记为结构性观察项</td>
+</tr>
+<tr>
+<td>4</td>
+<td>META</td>
+<td><strong>灰色</strong></td>
+<td>剑桥分析→FTC $5B 罚款；2026 新墨西哥州 $25B 裁定（上诉中）；股东派生诉讼高管自付 $1.9 亿；双层股权+逆股东意愿巨额投入</td>
+</tr>
+<tr>
+<td>5</td>
+<td>AMZN</td>
+<td>干净（观察项）</td>
+<td>无前科；双层股权记为结构性观察项</td>
+</tr>
+<tr>
+<td>6</td>
+<td>V</td>
+<td>干净</td>
+<td>无硬伤前科；净回购方</td>
+</tr>
+<tr>
+<td>7</td>
+<td>BRK.B</td>
+<td>干净</td>
+<td>无硬伤前科</td>
+</tr>
+<tr>
+<td>8</td>
+<td>COST</td>
+<td>干净</td>
+<td>无硬伤前科；净回购方</td>
+</tr>
+<tr>
+<td>9</td>
+<td>KO</td>
+<td>干净</td>
+<td>无硬伤前科（财务数据源级缺失另行跟踪，与本条无关）</td>
+</tr>
+<tr>
+<td>10</td>
+<td>MCD</td>
+<td>干净</td>
+<td>无硬伤前科；净回购方</td>
+</tr>
+<tr>
+<td>11</td>
+<td>MCO</td>
+<td><strong>灰色</strong></td>
+<td>金融危机评级失败 + 2017 年 DOJ 及 21 州+DC 和解约 $8.64 亿；和解无违法认定、改革后无再犯，属行业性问题（S&amp;P 同类和解 $13.75 亿）</td>
+</tr>
+<tr>
+<td>12</td>
+<td>CME</td>
+<td>干净</td>
+<td>无硬伤前科</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>不合格：0 只。</strong></p>
+<hr />
+<h2 id="_2">二、灰色标的证据与理由</h2>
+<h3 id="meta">META —— 灰色</h3>
+<p>触发第零条排查范围「监管处罚涉及信息披露诚信」及「承诺反复」：</p>
+<ol>
+<li><strong>剑桥分析事件（2018 曝光）</strong>：约 8700 万用户数据被第三方违规获取，用于政治广告定向。</li>
+<li><strong>FTC $5B 罚款（2019-07-24）</strong>：违反 2012 年与 FTC 的和解令，另被 SEC 罚 $1 亿；和解剥夺扎克伯格隐私决策最终决定权、要求设独立隐私委员会。</li>
+<li><strong>新墨西哥州 $25B 民事罚款（2026-10-21 裁定，上诉中）</strong>：陪审团认定 29 项公开陈述中 26 项误导、违反州消费者保护法约 4390 万次；法庭文件指内部邮件显示管理层明知并利用用户隐私认知弱点，丑闻后自查被认定「蓄意无效」。这是 Meta 迄今金额最高的罚单，且系法院对<strong>虚假陈述</strong>的认定（非和解），证据等级高于一般和解。</li>
+<li><strong>股东派生诉讼（2025 和解）</strong>：扎克伯格及高管就违反 2012 FTC 和解令向公司自掏 $1.9 亿——高管个人为治理失职买单的直接证据。</li>
+<li><strong>结构性问题</strong>：双层股权使公众股东无法制约控制人；元宇宙巨额投入与股东意愿相悖（已记池内黄信号）。</li>
+</ol>
+<p><strong>为何不是不合格</strong>：整改有实证——FTC 20 年和解令下隐私合规体系运转多年、独立隐私委员会设立；无财务造假或掏空类硬伤。<strong>为何不是干净</strong>：虚假陈述被法院认定、高管个人担责、且近年仍有新违规（2026 年 8 月多州和解 $171 亿）。按规则，灰色档默认裁决封顶为灰色，任何加仓讨论需显著大于常规的安全边际。</p>
+<h3 id="mco">MCO —— 灰色</h3>
+<p>触发排查范围「监管处罚涉及信息披露诚信」：</p>
+<ol>
+<li><strong>金融危机评级失败</strong>：2007 年为住房抵押贷款支持证券评级时放宽标准未告知公众；2007 年穆迪将一年前评 Aaa 的按揭证券 83% 下调。</li>
+<li><strong>2017-01-13 DOJ 及 21 州+DC 和解</strong>：支付 $4.375 亿联邦民事罚金 + $4.263 亿州分配款（合计约 $8.64 亿）；和解协议<strong>不含违法认定、不含责任承认</strong>。司法部官员指出穆迪「没有遵守它自己制定的评级标准，也没有达到透明度承诺」。</li>
+<li><strong>行业性问题而非孤例</strong>：S&amp;P 2015 年同类和解付出 $13.75 亿（其中联邦罚金 $6.875 亿）；金融危机调查委员会结论指向整个评级行业。</li>
+</ol>
+<p><strong>为何不是不合格</strong>：和解无违法认定；和解承诺的整改（评级方法独立审定、雇员收入与评级业务脱钩等）已执行多年，此后无同类再犯；问题集中于金融危机时期的历史业务。<strong>为何不是干净</strong>：放宽标准未告知公众属信息披露诚信问题，且穆迪是存量持仓——灰色结论<strong>影响未来加仓判断（默认裁决封顶灰色、需更大安全边际），不影响存量仓位</strong>。</p>
+<hr />
+<h2 id="_3">三、干净标的排查说明</h2>
+<ul>
+<li><strong>AAPL / MSFT / V / COST / MCD / CME / BRK.B</strong>：无第零条排查范围内的前科记录；均为持续净回购方（payout 为正），无高频摊薄、无私有化清场、无信息披露诚信处罚。</li>
+<li><strong>GOOGL / AMZN</strong>：无前科；双层股权（超级投票权）按 2026-12-08 口径记为<strong>结构性观察项而非前科</strong>——控制权与现金流权分离是持续观察点，不触发第零条。</li>
+<li><strong>KO</strong>：无治理前科；其财务数据源级缺失属数据质量问题，另行跟踪，与本条无关。</li>
+</ul>
+<hr />
+<h2 id="_4">四、对存量持仓的影响</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>持仓</th>
+<th>影响</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>MCO（持仓）</td>
+<td>存量仓位不动（第零条不追溯）；未来加仓默认裁决封顶灰色，需显著大于常规的安全边际才可讨论价格带</td>
+</tr>
+<tr>
+<td>META（未持仓，池内 2 黄信号）</td>
+<td>灰色结论叠加既有黄信号；任何买入触发先报用户裁定</td>
+</tr>
+<tr>
+<td>其余</td>
+<td>无影响</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="_5">五、后续</h2>
+<ol>
+<li>META $25B 上诉进展纳入监控（上诉周期可能数年）；</li>
+<li>候补池 18 只如需升入主池，同样先过第零条；</li>
+<li>本排查不改池成员资格；如用户对灰色档有进一步裁定（如移出主池），另行留痕。</li>
+</ol></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20%E7%BE%8E%E8%82%A1%E4%B8%BB%E6%B1%A0%2012%20%E5%8F%AA%20%C2%B7%20%E9%A2%84%E7%AD%9B%E9%97%B8%E7%AC%AC%E9%9B%B6%E6%9D%A1%E6%B2%BB%E7%90%86%E6%8E%92%E6%9F%A5&amp;ticker=&amp;source=reports%2F%E7%BE%8E%E8%82%A1%E4%B8%BB%E6%B1%A0%E7%AC%AC%E9%9B%B6%E6%9D%A1%E6%B2%BB%E7%90%86%E6%8E%92%E6%9F%A5-20261208.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2F1cd93370a0fa.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/05d9b0332f04.html">快手与 MiniMax：护城河与五年盈利推演</a><div class="meta">2026-09-22 · 研究</div></li><li><a href="../r/9afae466678c.html">六家公司研究与持仓判断</a><div class="meta">2026-09-06 · 研究</div></li><li><a href="../r/692147003320.html">技术分析冲力系统实证检验：三万次事件的证伪记录</a><div class="meta">2026-09-04 · 研究</div></li><li><a href="../r/3fffde9e8894.html">九公司凯利赔率横评：上行、下行与仓位框架</a><div class="meta">2026-09-03 · 横评对比</div></li><li><a href="../r/6a076e0af7bb.html">破净与净现金股全球筛选：美股、港股、A股</a><div class="meta">2026-08-27 · 筛选</div></li><li><a href="../r/13793d9c42cd.html">12 家公司 10 年后利润结局推演（2036 年视角）</a><div class="meta">2026-08-27 · 研究</div></li><li><a href="../r/be601dae083d.html">七公司十年横评：谁值得重仓，谁应该规避</a><div class="meta">2026-08-14 · 横评对比</div></li><li><a href="../r/8395b6213382.html">BNP Paribas — Income Investment</a><div class="meta">2026-07-15 · 研究</div></li><li><a href="../r/33abba7475bb.html">九方智投控股（9636.HK）研究报告</a><div class="meta">2026-06-30 · 研究</div></li><li><a href="../r/abcc410a7ac5.html">美光与SK海力士护城河利润预测对比-20260628</a><div class="meta">2026-06-28 · 横评对比</div></li><li><a href="../r/07a07e9c09fd.html">全球AI赛道10家核心标的筛选-20260628</a><div class="meta">2026-06-28 · 筛选</div></li><li><a href="../r/c1cce460175b.html">A股AI强势股研究报告-20260627</a><div class="meta">2026-06-27 · 研究</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#_1">一、结论总表</a></li>
+<li><a href="#_2">二、灰色标的证据与理由</a><ul>
+<li><a href="#meta">META —— 灰色</a></li>
+<li><a href="#mco">MCO —— 灰色</a></li>
+</ul>
+</li>
+<li><a href="#_3">三、干净标的排查说明</a></li>
+<li><a href="#_4">四、对存量持仓的影响</a></li>
+<li><a href="#_5">五、后续</a></li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-12-08 08:34 UTC</footer></body></html>
