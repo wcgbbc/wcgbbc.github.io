@@ -1,0 +1,1651 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#fbfbf9"><title>巴菲特买入前 Checklist：英伟达（NVDA） · AI Berkshire 研究阅读</title><link rel="stylesheet" href="../style.css"><link rel="alternate" type="application/rss+xml" title="AI Berkshire 研究阅读" href="../feed.xml"><script>
+(function(){var h=document.documentElement,g=function(k){try{return localStorage.getItem(k)}catch(e){return null}};
+var t=g('aib-theme'),s=g('aib-size');
+if(t&&t!=='auto')h.setAttribute('data-theme',t);if(s)h.setAttribute('data-size',s);
+var sz=['s1','','s3','s4'];
+window.aibSize=function(d){var c=h.getAttribute('data-size')||'',i=sz.indexOf(c);i=Math.max(0,Math.min(3,i+d));
+if(sz[i])h.setAttribute('data-size',sz[i]);else h.removeAttribute('data-size');try{localStorage.setItem('aib-size',sz[i])}catch(e){}};
+window.aibTheme=function(v){if(v==='auto')h.removeAttribute('data-theme');else h.setAttribute('data-theme',v);
+try{localStorage.setItem('aib-theme',v)}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var sel=document.getElementById('theme');
+if(sel)sel.value=h.getAttribute('data-theme')||'auto';var bar=document.querySelector('.progress');
+if(bar){var f=function(){var d=document.documentElement,m=d.scrollHeight-d.clientHeight;bar.style.width=(m>0?d.scrollTop/m*100:0)+'%'};
+addEventListener('scroll',f,{passive:true});f()}});})();
+
+(function(){var K='aib-read',get=function(){try{return JSON.parse(localStorage.getItem(K)||'{}')}catch(e){return{}}},
+put=function(d){try{localStorage.setItem(K,JSON.stringify(d))}catch(e){}};
+document.addEventListener('DOMContentLoaded',function(){var b=document.body,root=b.getAttribute('data-root')||'',page=b.getAttribute('data-page');
+var d=get();
+if(page){var rec=d[page]||{p:0},el=document.documentElement;
+ if(rec.p>0.05&&rec.p<0.95){var n=document.createElement('div');n.className='resume';
+  n.innerHTML='上次读到 '+Math.round(rec.p*100)+'% <button>继续阅读</button><span class="x">×</span>';
+  n.querySelector('button').onclick=function(){scrollTo(0,rec.p*(el.scrollHeight-el.clientHeight));n.remove()};
+  n.querySelector('.x').onclick=function(){n.remove()};document.body.appendChild(n);setTimeout(function(){n.remove()},15000)}
+ var t=null;addEventListener('scroll',function(){clearTimeout(t);t=setTimeout(function(){var m=el.scrollHeight-el.clientHeight;
+  var p=m>0?el.scrollTop/m:1,cur=get();var r=cur[page]||{};r.p=p;r.t=Date.now();r.title=b.getAttribute('data-title');
+  if(p>0.9)r.done=1;cur[page]=r;put(cur)},400)},{passive:true});
+ var r0=d[page]||{};r0.t=Date.now();r0.title=b.getAttribute('data-title');if(r0.p==null)r0.p=0;d[page]=r0;put(d)}
+var links=document.querySelectorAll('ul.list li>a');for(var i=0;i<links.length;i++){var h=links[i].getAttribute('href')||'';
+ var key=h.replace(/^(\.\.\/)+/,'');var r=d[key];if(r){var m=links[i].parentNode.querySelector('.meta');
+ if(m){m.insertAdjacentHTML('beforeend',' · <span class="rd">'+(r.done?'已读':'读到 '+Math.round((r.p||0)*100)+'%')+'</span>')}
+ if(r.done)links[i].parentNode.classList.add('done')}}
+var box=document.getElementById('recent-read');if(box){var arr=Object.keys(d).map(function(k){return{k:k,r:d[k]}})
+ .filter(function(x){return x.r.title}).sort(function(a,b){return b.r.t-a.r.t}).slice(0,6);
+ if(arr.length){box.innerHTML='<h2>最近读过</h2><ul class="list">'+arr.map(function(x){var e=document.createElement('a');e.textContent=x.r.title;
+  return '<li><a href="'+root+x.k+'">'+e.innerHTML+'</a><div class="meta">'+(x.r.done?'已读完':'读到 '+Math.round((x.r.p||0)*100)+'%')+'</div></li>'}).join('')+'</ul>'}}
+});})();
+</script><script>(function(){var skip=false;try{if(location.hash==='#notrack'){localStorage.setItem('skipgc','1');alert('本设备的访问将不再计入统计')}if(location.hash==='#track'){localStorage.removeItem('skipgc')}skip=!!localStorage.getItem('skipgc')}catch(e){}if(skip)return;window._hmt=window._hmt||[];var b=document.createElement('script');b.async=true;b.src='https://hm.baidu.com/hm.js?fb8b18770c2f12915beaa9539754eb5c';document.head.appendChild(b);})();</script></head><body data-root="../" data-page="r/30de021c572d.html" data-title="巴菲特买入前 Checklist：英伟达（NVDA）"><div class="progress"></div><header class="top"><div class="bar"><a class="brand" href="../index.html">AI Berkshire</a><nav class="main"><a href="../index.html">首页</a><a href="../companies/index.html">公司</a><a href="../topics/index.html">专题</a><a href="../dates/index.html">时间</a><a href="../types/index.html">类型</a><a href="../wechat/index.html">公众号</a><a href="../search.html">搜索</a><a href="../about.html">关于</a></nav><div class="tools"><button onclick="aibSize(-1)" title="缩小字号">A−</button><button onclick="aibSize(1)" title="放大字号">A+</button><select id="theme" onchange="aibTheme(this.value)" title="外观"><option value="auto">自动</option><option value="light">浅色</option><option value="dark">深色</option></select></div></div></header><aside class="memorial" id="buffett-memorial" aria-label="悼念沃伦·巴菲特" hidden><strong>悼念沃伦·巴菲特</strong><p>感谢你用一生证明，理性、正直与长期主义能够穿越周期；感谢你留下的思想、文字与榜样。</p><span>AI Berkshire 因你的理念而受益，谨致哀思与谢意。 · 悼念周：2026年12月2日至12月8日</span></aside><script>
+(function(){var n=document.getElementById('buffett-memorial');if(!n)return;
+var now=Date.now(),start=Date.parse('2026-12-02T00:00:00+08:00'),end=Date.parse('2026-12-09T00:00:00+08:00');
+if(now>=start&&now<end)n.hidden=false;else n.remove()})();
+</script><main class="doc"><div class="crumb"><a href="../index.html">首页</a> › <a href="../companies/英伟达/index.html">英伟达</a></div><div class="layout"><div><h1>巴菲特买入前 Checklist：英伟达（NVDA）</h1><div class="meta"><a href="../companies/英伟达/index.html">英伟达</a> ｜ 2026-11-21 · 研究 ｜ <a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E8%8B%B1%E4%BC%9F%E8%BE%BE/%E5%B7%B4%E8%8F%B2%E7%89%B9Checklist-%E8%8B%B1%E4%BC%9F%E8%BE%BE-20261121.md">GitHub 原文</a></div><details class="toc"><summary>目录</summary><div class="toc">
+<ul>
+<li><a href="#_1">结论先行</a></li>
+<li><a href="#_2">第一步：解析输入与研究偏见预警</a><ul>
+<li><a href="#a">信息丰富度评级：A 级</a></li>
+</ul>
+</li>
+<li><a href="#_3">第二步：核心数据底稿</a><ul>
+<li><a href="#21-gaapsec-xbrl-companyfacts-10-k">2.1 五年财务（GAAP，一手：SEC XBRL companyfacts + 各年 10-K）</a></li>
+<li><a href="#22">2.2 现金流与资本配置</a></li>
+<li><a href="#23-fy2027-2026-10-25">2.3 FY2027 第三财季（截至 2026-10-25）与下一季指引</a></li>
+<li><a href="#24">2.4 三处必须扣掉的"水分"</a></li>
+<li><a href="#25">2.5 表外规模：这家公司已经不只是卖芯片的</a></li>
+<li><a href="#26">2.6 循环融资：这是英伟达自己写进文件里的机制</a></li>
+<li><a href="#27">2.7 客户集中度</a></li>
+<li><a href="#28-11-20">2.8 11 月 20 日这一跌，到底是什么在跌</a></li>
+<li><a href="#29-ai">2.9 AI 资本开支见顶了吗：把四家云厂商的指引摊开看</a></li>
+</ul>
+</li>
+<li><a href="#checklist">第三步：六关 Checklist</a><ul>
+<li><a href="#_4">第一关：我能理解这门生意吗 ★★★★☆</a></li>
+<li><a href="#_5">第二关：这是一门好生意吗 ★★★★★</a></li>
+<li><a href="#_6">第三关：护城河够不够深 ★★★★☆</a></li>
+<li><a href="#_7">第四关：管理层是否值得信任 ★★☆☆☆</a></li>
+<li><a href="#_8">第五关：价格是否足够便宜 ★★★☆☆</a></li>
+<li><a href="#_9">第六关：仓位与决策纪律</a></li>
+</ul>
+</li>
+<li><a href="#_10">第四步：镜子测试</a><ul>
+<li><a href="#_11">镜子测试判定：❌ 未通过</a></li>
+</ul>
+</li>
+<li><a href="#_12">第五步：快速否决清单</a><ul>
+<li><a href="#checklist_1">附：这份 CheckList 自己推翻的九条看空论点</a></li>
+</ul>
+</li>
+<li><a href="#_13">第六步：总览对比表</a></li>
+<li><a href="#_14">第七步：最终结论与决策条件</a><ul>
+<li><a href="#_15">❓ 灰色地带 —— 关键争议点</a></li>
+</ul>
+</li>
+<li><a href="#_16">关键风险（按对结论的杀伤力排序）</a></li>
+<li><a href="#_17">数据来源与口径说明</a></li>
+<li><a href="#_18">结语</a></li>
+</ul>
+</div>
+</details><article><p>研究日与信息截止日：2026-11-21。价格基准：2026-11-20（周五）收盘 125.53 美元。财务基准：FY2027 第三财季（截至 2026-10-25），业绩于 2026-11-17 发布。金额除另注明外均为美元。</p>
+<h2 id="_1">结论先行</h2>
+<p><strong>❓ 灰色地带。六关得分 4.5/6，不是通过，也不是否决。</strong></p>
+<p>生意本身是本清单能给出的最高评价：★★★★★。但<strong>第四关（管理层 ★★☆☆☆）明确失分</strong>，<strong>第五关（安全边际 ★★★☆☆）的内在价值无法定值</strong>，<strong>镜子测试第 4、5 句写不完整</strong>。</p>
+<p>最要紧的不是估值，是<strong>四个同时悬在头上的监管程序</strong>：董事会独立调查（公司自己在 11 月 17 日财报里书面披露）、SEC 会计调查（WSJ 11-17 首报，Reuters 11-20 转向会计处理）、加州总检察长调查传票（11-19）、DOJ 与商务部对 Megaspeed 的刑事调查 + 对 129 亿 Hugging Face 收购的反垄断审查。另加 11-10 立案的股东集体诉讼和 12 月密集的国会作证排期。<strong>这些不是"市场担忧"，是监管程序。</strong></p>
+<p><strong>这家公司现在便宜得反常（PE(TTM) 13.4 倍、PS 8.4 倍、PB 11.4 倍，三个倍数同时是近十年最低，5 年日线分位 0.1%），同时又危险得反常（创始人突然走了，监管在查账）。</strong> 这两件事同时成立，就是灰色地带的定义。</p>
+<p><strong>而且这 44% 的跌不是"AI 见顶"跌的。</strong> 11-02 至 11-20，SOX 指数跌 18.6% 但<strong>年内仍为正 +17.3%</strong>，英伟达跌 37.9%，而三大云厂商分别只跌 4.9%、4.5% 和涨 0.5%。<strong>如果真是资本开支见顶，云厂商该跌最狠——实际相反。</strong> 四大云厂商最新指引全部向上，高盛共识 2027 年资本开支刚被上修 1,750 亿美元至 1.104 万亿美元。市场在杀的是治理折价和估值，不是需求。</p>
+<p><strong>但这一轮研究也挖出三条真正扎手的证据，不写出来就是失职：</strong></p>
+<ol>
+<li><strong>账期放宽到 12 个月，坏账准备三年零计提</strong>（Schedule II：期初期末均 400 万美元，Additions 0、Deductions 0）。而且公司自己在 Q1 预告"DSO 会回落到正常水平"，随后连续两季反向恶化（45→60→64 天）。</li>
+<li><strong>董事 Mark A. Stevens 在 8 月底到 9 月 18 日无 10b5-1 交易计划地卖出 423.7 万股、约 9.46 亿美元</strong>，价格 219–234 美元——全部远高于事件后 178.67 美元的收盘价。卖出终点距事件曝光约 7 周。</li>
+<li><strong>MLPerf Inference v6.1 官方数据：AMD MI355X 在英伟达自己主导的基准上反超了英伟达自家提交的 B300 DGX 系统</strong>（Offline +14.2%、Server +12.5%）。但 MI355X 仍落后 GB300 机架级系统 7.9%–11.6%——<strong>英伟达的护城河在"系统"，不在"芯片"。</strong></li>
+</ol>
+<p><strong>还有一个更要紧的发现，是这次才拼出来的：所谓"循环融资"不是空方的指控，是英伟达自己的文件里写着的东西。</strong> 8-K 残值担保（OpenAI 关联公司 20 年租约）、5,000 亿美元第三方资本平台（官方原话"NVIDIA compute is an investable asset"）、已到位 300 亿美元 OpenAI 投资承诺、20 亿 CoreWeave 股权加 63 亿云服务订单（容量由英伟达兜底至 2032）、20 亿 xAI 股权（SPV 收购的正是英伟达 GPU）、客户预付款从 1.60 亿跳到 28 亿、延长账期 90 天到 1 年。摩根大通算出来：<strong>近三个季度 58% 的经营现金流被股权投资与并购吃掉。</strong> 这些交易在商业上成立，在会计上大多也成立——但<strong>它们不是第三方客户用自己的钱买的</strong>。这正是 SEC 11-20 把调查重点转向"会计处理"的原因。</p>
+<p><strong>Checklist 的目的是排除坏选择。排除不了的东西，就该排除。</strong></p>
+<hr />
+<h2 id="_2">第一步：解析输入与研究偏见预警</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>公司全称</td>
+<td>NVIDIA Corporation（英伟达）</td>
+</tr>
+<tr>
+<td>代码 / 交易所</td>
+<td>NVDA / 纳斯达克（普通股一股一票，无不同投票权架构）</td>
+</tr>
+<tr>
+<td>财年</td>
+<td>截至每年 1 月底。FY2027 = 截至 2027 年 1 月</td>
+</tr>
+<tr>
+<td>行业</td>
+<td>加速计算（AI 数据中心 GPU、系统、网络、软件）</td>
+</tr>
+<tr>
+<td>上市</td>
+<td>1999 年，上市 27 年</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="a">信息丰富度评级：A 级</h3>
+<p>财务与治理事实全部可回溯到 SEC 一手原件（10-K、10-Q、8-K 及其 EX-99 附件），第三方榜单与行情数据可复核。</p>
+<p><strong>但 A 级恰恰是本次最容易翻车的地方。</strong> 巴菲特最贵的一课不是看不懂公司，是看懂了全部指标之后仍然判断错。英伟达当前的状态是：</p>
+<ul>
+<li><strong>所有财务指标都在历史最好区间</strong>：毛利率 74.8%、营业利润率 66.9%、ROE 84.8%、自由现金流 TTM 1,487 亿美元（FY2022 的 8 倍以上）。</li>
+<li><strong>同时</strong>：7 连阴、周跌 46%、从 10 月 6 日收盘高点 239.24 回撤 47.5%、创 2008 年以来最长周连跌；创始人 10 天前辞任；SEC 在查它的账。</li>
+</ul>
+<p>指标越干净，越容易让人以为看懂了这门生意。<strong>看不懂的那部分不在表里</strong>：一个用"客户总部地址"而不是"账单地址"披露地域收入的、给客户垫资 1,180 亿担保的、单一园区单一承租方 1,050 亿担保的公司，它的利润质量有多少？</p>
+<p><strong>本报告立场：</strong> 事实只用一手原件，判断明确标注为判断。仓库既往研究只是观点，不作证据引用；所有数字本次独立从 SEC XBRL / 8-K / 10-K 重新取数并复算。</p>
+<hr />
+<h2 id="_3">第二步：核心数据底稿</h2>
+<h3 id="21-gaapsec-xbrl-companyfacts-10-k">2.1 五年财务（GAAP，一手：SEC XBRL companyfacts + 各年 10-K）</h3>
+<p>单位：百万美元</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>财年</th>
+<th style="text-align: right;">收入</th>
+<th style="text-align: right;">毛利率</th>
+<th style="text-align: right;">营业利润</th>
+<th style="text-align: right;">营业利润率</th>
+<th style="text-align: right;">净利润</th>
+<th style="text-align: right;">净利率</th>
+<th style="text-align: right;">期末权益</th>
+<th style="text-align: right;">ROE</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FY2022</td>
+<td style="text-align: right;">26,914</td>
+<td style="text-align: right;">64.9%</td>
+<td style="text-align: right;">10,041</td>
+<td style="text-align: right;">37.3%</td>
+<td style="text-align: right;">9,752</td>
+<td style="text-align: right;">36.2%</td>
+<td style="text-align: right;">26,612</td>
+<td style="text-align: right;">36.6%</td>
+</tr>
+<tr>
+<td>FY2023</td>
+<td style="text-align: right;">26,974</td>
+<td style="text-align: right;">56.9%</td>
+<td style="text-align: right;">4,224</td>
+<td style="text-align: right;">15.7%</td>
+<td style="text-align: right;">4,368</td>
+<td style="text-align: right;">16.2%</td>
+<td style="text-align: right;">22,101</td>
+<td style="text-align: right;">19.8%</td>
+</tr>
+<tr>
+<td>FY2024</td>
+<td style="text-align: right;">60,922</td>
+<td style="text-align: right;">72.7%</td>
+<td style="text-align: right;">32,972</td>
+<td style="text-align: right;">54.1%</td>
+<td style="text-align: right;">29,760</td>
+<td style="text-align: right;">48.8%</td>
+<td style="text-align: right;">42,978</td>
+<td style="text-align: right;">69.2%</td>
+</tr>
+<tr>
+<td>FY2025</td>
+<td style="text-align: right;">130,497</td>
+<td style="text-align: right;">75.0%</td>
+<td style="text-align: right;">81,453</td>
+<td style="text-align: right;">62.4%</td>
+<td style="text-align: right;">72,880</td>
+<td style="text-align: right;">55.8%</td>
+<td style="text-align: right;">79,327</td>
+<td style="text-align: right;">91.9%</td>
+</tr>
+<tr>
+<td>FY2026</td>
+<td style="text-align: right;">215,938</td>
+<td style="text-align: right;">71.1%</td>
+<td style="text-align: right;">130,387</td>
+<td style="text-align: right;">60.4%</td>
+<td style="text-align: right;">120,067</td>
+<td style="text-align: right;">55.6%</td>
+<td style="text-align: right;">157,293</td>
+<td style="text-align: right;">76.3%</td>
+</tr>
+<tr>
+<td><strong>TTM 至 Q3 FY27</strong></td>
+<td style="text-align: right;"><strong>361,808</strong></td>
+<td style="text-align: right;"><strong>74.9%</strong></td>
+<td style="text-align: right;"><strong>239,090</strong></td>
+<td style="text-align: right;"><strong>66.1%</strong></td>
+<td style="text-align: right;"><strong>226,257</strong></td>
+<td style="text-align: right;"><strong>62.5%</strong></td>
+<td style="text-align: right;"><strong>266,666</strong></td>
+<td style="text-align: right;"><strong>84.8%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>ROE 用期末权益口径会低估真实回报（权益还在增长）。按期初期末平均权益，FY2025 约 120%、FY2026 约 101.5%。高企的另一原因是净利里含权益证券未实现收益（见 2.4）。</p>
+</blockquote>
+<h3 id="22">2.2 现金流与资本配置</h3>
+<p>单位：百万美元</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>财年</th>
+<th style="text-align: right;">经营现金流</th>
+<th style="text-align: right;">资本开支</th>
+<th style="text-align: right;">自由现金流</th>
+<th style="text-align: right;">FCF/净利</th>
+<th style="text-align: right;">回购</th>
+<th style="text-align: right;">股息</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FY2022</td>
+<td style="text-align: right;">9,108</td>
+<td style="text-align: right;">976</td>
+<td style="text-align: right;">8,132</td>
+<td style="text-align: right;">83%</td>
+<td style="text-align: right;">0</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>FY2023</td>
+<td style="text-align: right;">5,641</td>
+<td style="text-align: right;">1,833</td>
+<td style="text-align: right;">3,808</td>
+<td style="text-align: right;">87%</td>
+<td style="text-align: right;">10,039</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>FY2024</td>
+<td style="text-align: right;">28,090</td>
+<td style="text-align: right;">1,069</td>
+<td style="text-align: right;">27,021</td>
+<td style="text-align: right;">91%</td>
+<td style="text-align: right;">9,533</td>
+<td style="text-align: right;">0</td>
+</tr>
+<tr>
+<td>FY2025</td>
+<td style="text-align: right;">64,089</td>
+<td style="text-align: right;">3,236</td>
+<td style="text-align: right;">60,853</td>
+<td style="text-align: right;">83%</td>
+<td style="text-align: right;">33,706</td>
+<td style="text-align: right;">834</td>
+</tr>
+<tr>
+<td>FY2026</td>
+<td style="text-align: right;">102,718</td>
+<td style="text-align: right;">6,042</td>
+<td style="text-align: right;">96,676</td>
+<td style="text-align: right;">81%</td>
+<td style="text-align: right;">40,086</td>
+<td style="text-align: right;">974</td>
+</tr>
+<tr>
+<td>9M FY2027</td>
+<td style="text-align: right;">122,675</td>
+<td style="text-align: right;">8,856</td>
+<td style="text-align: right;">113,819</td>
+<td style="text-align: right;">62%</td>
+<td style="text-align: right;">61,166</td>
+<td style="text-align: right;">12,316</td>
+</tr>
+<tr>
+<td><strong>TTM</strong></td>
+<td style="text-align: right;"><strong>158,863</strong></td>
+<td style="text-align: right;"><strong>10,140</strong></td>
+<td style="text-align: right;"><strong>148,723</strong></td>
+<td style="text-align: right;"><strong>65.7%</strong></td>
+<td style="text-align: right;"><strong>64,981</strong></td>
+<td style="text-align: right;"><strong>12,558</strong></td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>FCF 口径 = 经营现金流 − 购置 PP&amp;E 及无形资产。NVIDIA 官方口径另外扣 PP&amp;E 本金支付（每年 0.1–0.15 十亿），差异可忽略。</p>
+<p><strong>资本开支强度</strong>：FY2026 资本开支占收入 2.8%，TTM 仍是 2.8%。即便自建数据中心，英伟达的重资产程度依然极低。</p>
+<p><strong>股东回报强度</strong>：TTM 回购 + 股息 775 亿美元 = TTM 自由现金流的 52%。回购授权余额 2,273 亿美元（计划用至 FY2028）。</p>
+</blockquote>
+<h3 id="23-fy2027-2026-10-25">2.3 FY2027 第三财季（截至 2026-10-25）与下一季指引</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th style="text-align: right;">数值</th>
+<th>备注</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>收入</td>
+<td style="text-align: right;">115,844</td>
+<td>环比 +20%，同比 +103%，公司明文 "record"</td>
+</tr>
+<tr>
+<td>GAAP 毛利率</td>
+<td style="text-align: right;">74.8%</td>
+<td>上季 75.0%，同比 73.4%</td>
+</tr>
+<tr>
+<td>GAAP 营业利润</td>
+<td style="text-align: right;">77,520</td>
+<td>营业利润率 66.9%</td>
+</tr>
+<tr>
+<td>GAAP 净利润</td>
+<td style="text-align: right;">65,287</td>
+<td>净利率 56.4%</td>
+</tr>
+<tr>
+<td>摊薄 EPS</td>
+<td style="text-align: right;">2.70</td>
+<td>non-GAAP 2.68</td>
+</tr>
+<tr>
+<td>经营现金流 / FCF</td>
+<td style="text-align: right;">48,253 / 43,777</td>
+<td></td>
+</tr>
+<tr>
+<td>Data Center</td>
+<td style="text-align: right;">107,600</td>
+<td>同比 +110%</td>
+</tr>
+<tr>
+<td>├ Hyperscale</td>
+<td style="text-align: right;">60,100</td>
+<td>同比 +71%</td>
+</tr>
+<tr>
+<td>└ AI Clouds, Industrial &amp; Enterprise</td>
+<td style="text-align: right;">47,500</td>
+<td><strong>同比 +195%</strong></td>
+</tr>
+<tr>
+<td>Edge Computing</td>
+<td style="text-align: right;">8,200</td>
+<td>同比 +42%</td>
+</tr>
+<tr>
+<td>应收账款</td>
+<td style="text-align: right;">81,033</td>
+<td><strong>周转 64 天</strong>（上季 60 天）</td>
+</tr>
+<tr>
+<td>存货</td>
+<td style="text-align: right;">39,724</td>
+<td>上季 31,600；FY2025 末 10,080</td>
+</tr>
+<tr>
+<td>现金及等价物</td>
+<td style="text-align: right;">29,089</td>
+<td>另有可交易债券 24,423、可交易股权 44,219</td>
+</tr>
+<tr>
+<td>有息负债</td>
+<td style="text-align: right;">32,371</td>
+<td>短期 0</td>
+</tr>
+<tr>
+<td>股东权益</td>
+<td style="text-align: right;">266,666</td>
+<td>总资产 372,188，总负债 105,522</td>
+</tr>
+<tr>
+<td>商誉</td>
+<td style="text-align: right;">26,451</td>
+<td>较 FY2025 末 5,188 增长约 5 倍</td>
+</tr>
+<tr>
+<td><strong>Q4 FY2027 指引</strong></td>
+<td style="text-align: right;"><strong>收入 130,000 ±3%；GAAP 毛利率 71.0%–72.0%；GAAP 费用约 11,000；全年税率 16%–18%；本季 14 周</strong></td>
+<td><strong>不含任何中国数据中心计算收入</strong></td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="24">2.4 三处必须扣掉的"水分"</h3>
+<p><strong>(a) 净利里的非现金权益证券收益。</strong> 9M FY2027 净利 1,833 亿中含权益证券净收益 254.7 亿；Q3 单季 18 亿（公开证券 +28 亿，非公开 −10 亿，含 18 亿减值）。剔除后经营口径净利率约 55%–56%，而不是 62.5%。<strong>这一项在 11 月 20 日的 SEC 调查语境下不是小事。</strong></p>
+<p><strong>(b) FCF/净利比率从 91% 掉到 62%。</strong> 原因不是盈利能力下降，是应收和存货吃现金：9M FY2027 存货占用 184 亿、应收占用 426 亿。<strong>公司自己给的解释是"给投资级大客户延长了账期"。</strong></p>
+<p><strong>(c) 收入地域口径。</strong> Q3 收入地域表按<strong>直接客户总部所在地</strong>划分，并附有公司自己的警示："最终客户与发货地可能与直接客户总部所在地不同"（Revenue by geographic region is designated based on the location of the headquarters of direct customers / The end customer and shipping location may be different from our direct customers' headquarters location）。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>直接客户总部所在地</th>
+<th style="text-align: right;">Q3 FY2027</th>
+<th style="text-align: right;">Q3 FY2026</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>美国</td>
+<td style="text-align: right;">72,899</td>
+<td style="text-align: right;">39,177</td>
+</tr>
+<tr>
+<td>台湾</td>
+<td style="text-align: right;">30,295</td>
+<td style="text-align: right;">13,751</td>
+</tr>
+<tr>
+<td>中国（含香港）</td>
+<td style="text-align: right;">11,050</td>
+<td style="text-align: right;">2,973</td>
+</tr>
+<tr>
+<td>其他</td>
+<td style="text-align: right;">1,600</td>
+<td style="text-align: right;">1,105</td>
+</tr>
+<tr>
+<td>合计</td>
+<td style="text-align: right;">115,844</td>
+<td style="text-align: right;">57,006</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>这是 SEC 会计调查最可能指向的第一个位置。</strong> 据《金融时报》引述公司账目，新加坡销售额已升至接近全球收入的一半，而新加坡与东南亚正是 AI 芯片转运至中国的重要通道。公司已把新加坡从地域披露中移除。</p>
+<h3 id="25">2.5 表外规模：这家公司已经不只是卖芯片的</h3>
+<p><strong>未来承诺（截至 2026-10-25，单位：十亿美元）</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th style="text-align: right;">FY27 剩余</th>
+<th style="text-align: right;">2028</th>
+<th style="text-align: right;">2029</th>
+<th style="text-align: right;">2030</th>
+<th style="text-align: right;">2031</th>
+<th style="text-align: right;">2032+</th>
+<th style="text-align: right;">合计</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>供应与产能</td>
+<td style="text-align: right;">69</td>
+<td style="text-align: right;">203</td>
+<td style="text-align: right;">92</td>
+<td style="text-align: right;">10</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;">8</td>
+<td style="text-align: right;"><strong>390</strong></td>
+</tr>
+<tr>
+<td>云服务协议</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">7</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">28</td>
+</tr>
+<tr>
+<td>未起租数据中心租约</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">1</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">4</td>
+<td style="text-align: right;">63</td>
+<td style="text-align: right;">74</td>
+</tr>
+<tr>
+<td>股权投资</td>
+<td style="text-align: right;">5</td>
+<td style="text-align: right;">11</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">2</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">20</td>
+</tr>
+<tr>
+<td>资本开支</td>
+<td style="text-align: right;">6</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">—</td>
+<td style="text-align: right;">6</td>
+</tr>
+<tr>
+<td><strong>合计</strong></td>
+<td style="text-align: right;"><strong>82</strong></td>
+<td style="text-align: right;"><strong>222</strong></td>
+<td style="text-align: right;"><strong>103</strong></td>
+<td style="text-align: right;"><strong>22</strong></td>
+<td style="text-align: right;"><strong>16</strong></td>
+<td style="text-align: right;"><strong>73</strong></td>
+<td style="text-align: right;"><strong>518</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>另有条件性"新云协议"承诺 320 亿美元（仅在新云公司完成融资、部署基础设施、投入运行并被英伟达验收时生效）。</p>
+<p>供应与产能承诺的爬升轨迹：FY2026 末 952 亿 → FY2027Q1 1,190 亿 → Q2 2,790 亿 → <strong>Q3 3,900 亿</strong>（主要是多年期存储采购）。<strong>一个季度增加 1,110 亿美元。</strong></p>
+<p><strong>担保最大毛敞口：1,180 亿美元</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>担保项目</th>
+<th style="text-align: right;">金额</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>SB Energy Corp. 信用支持担保</td>
+<td style="text-align: right;">1,050</td>
+</tr>
+<tr>
+<td>土地、电力与外壳担保</td>
+<td style="text-align: right;">35</td>
+</tr>
+<tr>
+<td>电力与系统信用支持担保</td>
+<td style="text-align: right;">95</td>
+</tr>
+<tr>
+<td><strong>合计</strong></td>
+<td style="text-align: right;"><strong>1,180</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>SB Energy 细节（2026-08-17 8-K 一手）：俄亥俄州 PORTS-Pike 科技园区，约 4.25 GW IT 负载，<strong>承租方是 OpenAI 的关联实体</strong>，20 年租约。英伟达提供的是<strong>剩余价值担保</strong>——OpenAI 破产或违约时，英伟达须补足租赁担保最低价值与转租/出售回收之间的差额，上限累计 1,050 亿美元；另有约 3.8 GW 的额外支持选择权由英伟达自行决定是否行使。<strong>首笔担保预计 FY2029 生效</strong>（园区 ready-for-service 条件预计 2028 年起满足）。公司明确："To date, we have not made any payments related to our guarantees."</p>
+<p><strong>1,180 亿担保 + 5,180 亿承诺 + 320 亿条件性承诺 = 6,680 亿美元，相当于当前市值（3.03 万亿）的 22.0%。</strong></p>
+<h3 id="26">2.6 循环融资：这是英伟达自己写进文件里的机制</h3>
+<p>这一节单独列，因为<strong>它不是空方的指控，是英伟达自己的 8-K、自己的官方稿、自己的 10-K 里写着的东西</strong>。把它们拼起来，机制就完整了。</p>
+<p><strong>(a) 英伟达给客户做信用支持</strong>
+- 2026-08-17 8-K：与 SB Energy 签残值担保，对应俄亥俄 PORTS 园区约 4.25 GW、9 栋楼、20 年租约，<strong>承租人是 OpenAI 的一家关联公司</strong>。触发条件是 OpenAI 破产或欠租，英伟达须补足"担保最低租赁价值与转租/出售回收额"的缺口。
+- 2026-08-10 <strong>官方稿</strong>：与 Apollo、BlackRock、Blackstone、Brookfield、高盛、KKR 共建 AI 算力融资平台，<strong>目标动员 5,000 亿美元第三方资本</strong>，原话——<strong>"NVIDIA compute is an investable asset"</strong>（英伟达算力是一种可投资资产）。
+- 财报电话会：neocloud 承诺仅在客户<strong>自行拿到融资</strong>、部署上线并被英伟达验收后才生效；英伟达确认基础设施前期销售收入，条件满足还可分得 neocloud 对第三方客户的收入。</p>
+<p><strong>(b) 英伟达直接投资客户</strong>
+| 标的 | 规模 | 一手出处 |
+|---|---:|---|
+| <strong>OpenAI</strong> | LOI 拟投<strong>至多 1,000 亿美元</strong>（2025-09-22，随每个 GW 上线分期出资，部署至少 10GW）；<strong>已到位约 300 亿美元</strong> | OpenAI 2026-02-27 官方稿："NVIDIA $30B"，对应 1,100 亿融资轮、投前估值 7,300 亿 |
+| <strong>CoreWeave</strong> | 2026-01 认购 2,300 万股 A 类股 @ 87.20 美元 = <strong>20 亿美元</strong>；2025-09-15 另下达 <strong>63 亿美元</strong>云服务订单，<strong>未售出容量由英伟达兜底至 2032</strong> | CoreWeave 10-Q + 英伟达官方稿 |
+| <strong>xAI</strong> | <strong>20 亿美元</strong>股权出资，SPV 收购的正是英伟达 GPU（孟菲斯 Colossus 2） | 二手转述 Bloomberg/PitchBook |
+| 非上市股权证券（账面） | <strong>655.28 亿美元</strong>（年初 222.51 亿），<strong>九个月净新增 464.36 亿</strong> | Q3 补充资料 |
+| FY2026 10-K 自述 | "已向私营公司和基础设施基金投资 <strong>175 亿美元</strong>，包括<strong>直接或通过 CSP 采购我们产品的 AI 模型公司</strong>" | 10-K |
+| Q3 补充资料 | 非上市股权证券本季<strong>减值及未实现损失 −18.46 亿</strong> | Q3 补充资料 |</p>
+<p><strong>(c) 客户拿英伟达的钱买英伟达的东西</strong>：客户预付款/递延收入从 2026-01-25 的 <strong>1.60 亿美元</strong>跳到 2026-07-26 的 <strong>28 亿美元（约 18 倍）</strong>，Q3 数待 10-Q。</p>
+<p><strong>(d) 账期</strong>：Q2 FY27 10-Q 明文——"对投资级客户采购，我们已经并可能继续提供 <strong>90 天至 1 年</strong>的延长账期"；并新增风险因素"<strong>与某些投资级客户的融资安排，包括大额多季度协议下的延长账期，将继续影响我们经营现金流的时点</strong>"。</p>
+<p><strong>(e) 第三方机构已经给出量化定性</strong>
+- <strong>摩根大通《The Icarus Files》（2026-11-14）</strong>：近三个季度英伟达将 <strong>58% 的经营现金流用于股权投资与并购</strong>；表外长期债务+租赁负债从 2026Q1 的 2,140 亿升至 2026Q2 的 <strong>4,220 亿</strong>（计入土地/电力/外壳担保后 5,300 亿）。该报告直接描述英伟达的兜底机制："sells GPUs to neoclouds at full margin on day one, puts a floor under the buyer's revenue, and guarantees the buyer's lease or signs the lease itself so that operators without an investment-grade rating can still borrow at investment-grade pricing"（第一天就以全利润率把 GPU 卖给新云，给买家收入设下限，担保买家的租约或直接签下租约，让没有投资级评级的运营商仍能按投资级价格融资）。并引 BIS 2026-10 专题报告：2021–2025 年 AI 公司投资中，<strong>循环交易与其他 AI-to-AI 交易合计超 50%（循环占 26%）</strong>。
+- <strong>IMF《GFSR》（2026-10）</strong>：14 笔 AI 交易合计约 3,000 亿股权 + 6,500 亿债务 + <strong>1.4 万亿美元未来收入承诺</strong>，定性为 "wrong-way risk"。
+- <strong>SEC 副首席会计师 Sheri York（2026-05）</strong>：对 AI 资本循环，<strong>重点是披露而非禁止</strong>。这解释了 SEC 为什么先查会计而不是先查行为。
+- <strong>黄仁勋自己的回应（2026-09，高盛会议）</strong>：被问"英伟达投资 OpenAI 让其买英伟达芯片是否算循环"，答："<strong>Is that circular? If that is, let's do more of that</strong>"、"We put in one and 100 comes back in"。</p>
+<p><strong>这一节对 CheckList 的意义：英伟达的分母不是一个普通公司的分母。</strong> 2,263 亿 TTM 净利里，254 亿是非现金证券收益；同时 464 亿现金流在九个月里流向了被投企业；这些企业再用其中的钱买英伟达的芯片、租英伟达担保的园区、拿英伟达的 90 天到 1 年延长账期。<strong>这些交易在会计上大多成立，在商业上也成立，但它们不是第三方客户用自己的钱买的。</strong> 这正是 SEC 11-20 转向"会计处理"的原因。</p>
+<h3 id="27">2.7 客户集中度</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>项目</th>
+<th>Q3 FY2027</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>直接客户收入占比</td>
+<td><strong>三个直接客户分别占 14%、11%、11%，合计 36%</strong></td>
+</tr>
+<tr>
+<td>应收账款集中度</td>
+<td><strong>两个直接客户占 18% 和 17%，合计 35%</strong></td>
+</tr>
+<tr>
+<td>中国出货</td>
+<td>本季向中国出货 Hopper 产品 24 亿美元</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="28-11-20">2.8 11 月 20 日这一跌，到底是什么在跌</h3>
+<p>这一节是为了防止把"股价跌了 44%"误读成"AI 需求见顶"。四条独立证据都指向另一个方向。</p>
+<p><strong>(a) 板块跌幅结构：是英伟达的集中度损伤，不是板块性需求下调。</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>11-02 → 11-20</th>
+<th style="text-align: right;">涨跌</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>费城半导体指数 SOX</strong></td>
+<td style="text-align: right;"><strong>−18.6%</strong>（但 <strong>2026 年 YTD 仍为 +17.3%</strong>）</td>
+</tr>
+<tr>
+<td><strong>英伟达</strong></td>
+<td style="text-align: right;"><strong>−37.9%</strong></td>
+</tr>
+<tr>
+<td>存储 MU / 代工 TSM / Oracle</td>
+<td style="text-align: right;">−28.7% / −20.1% / −15.1%</td>
+</tr>
+<tr>
+<td>半导体 ETF SMH</td>
+<td style="text-align: right;">−21.3%</td>
+</tr>
+<tr>
+<td>硬件 AMD / AVGO / Arista</td>
+<td style="text-align: right;">−9.1% / −5.5% / <strong>+2.1%</strong></td>
+</tr>
+<tr>
+<td><strong>三大云厂商 GOOGL / MSFT / AMZN</strong></td>
+<td style="text-align: right;"><strong>−4.9% / −4.5% / +0.5%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>如果真是 hyperscaler 削减资本开支，股价应该跌得最狠的是云厂商——实际相反，云厂商是全场跌幅最小的。</strong> 而且 SOX 的 52 周高点在 <strong>2026-06-22</strong>（收 14,634.72），比英伟达 10-06 的收盘高点早了三个半月，指数 YTD 至今仍为正。<strong>英伟达才是拖累项，而指数口径系统性低估了集中度损伤。</strong></p>
+<p><strong>(b) 空头不是叙事。</strong> 最新 FINRA 报告日（2026-10-30）做空 2.796 亿股，占流通股 <strong>1.21%</strong>，回补天数 2.80 天（历史中位附近）；<strong>且连续两期下降</strong>（10/30 较 10/15 −7.3%，10/15 较 9/30 −3.1%）。<strong>11/20 暴跌前空头在减仓，不是加仓。</strong></p>
+<p><strong>(c) 期权结构是恐慌对冲，不是系统性清算。</strong> 30 日 IV 从暴跌前一日的 53.65% 跳到 <strong>79.58%</strong>（+25.9 个百分点）；Put/Call 成交比从 0.306 跳到 <strong>0.731</strong>（+139%）；当周到期合约成交 P/C 1.139（净买 put），<strong>但全链未平仓 P/C 仍是 0.46</strong>。当日到期的合约 IV 达 76.9%–84.7%，而 12/18 到期只有 50.6%——<strong>波动率全部堆在最短期，这是典型的事件恐慌形态，不是仓位清算。</strong></p>
+<p><strong>(d) 机构与内部人。</strong>
+- <strong>11 月初流传的"机构家数骤降 46%"是假的</strong>——那是 BlackRock 的 8 个申报实体与 Vanguard 在 Q2/Q3 改用 <strong>13F-NT 豁免通知</strong>（不披露明细）造成的口径变化，不是持仓撤离。底层持仓实际在<strong>增加</strong>：增持 3,340 家/6.33 亿股 vs 减持 2,650 家/3.93 亿股，<strong>净增持约 2.41 亿股</strong>。前十大机构里 <strong>FMR/Fidelity 减仓 9,324 万股（−9.09%）</strong> 是唯一大幅减仓，Capital World −18.61%；而 UBS AM +15.18%、高盛 +27.95M、Jane Street +12.02M、Tepper/Appaloosa +31.1%、Tiger Global +7.2%。
+- <strong>内部人卖出在 9 月后基本停止</strong>：2026 年至今代码 S/F 卖出 134 笔、879 万股、<strong>18.53 亿美元</strong>（董事 Mark A. Stevens 一个人 13.92 亿，Ajay Puri 2.03 亿，黄仁勋 0.99 亿，Kress 0.67 亿）；<strong>按月看 9 月单月 10.02 亿，10 月 0、11 月 0</strong>。11 月唯一一份 Form 4 是董事 Coxe Tench 的 50 万股<strong>赠与</strong>（$0 计价），总法律顾问 Teter 11-19 提交的 Form 144 只是 3 万股（约占其持仓 1.1%）的拟售通知，不是成交。
+- 股价 11-20 盘后反弹至 130.03（+3.58%）。</p>
+<p><strong>(e) 那 44% 到底被什么打掉的？</strong> 排序是：<strong>创始人辞职 + 董事会调查 + SEC 会计探针 + 加州 AG 传票 + 12 月国会作证排期 → AI 板块整体杀估值 → 情绪踩踏</strong>。Anthropic 11-19 上市首日收涨 17.07%（定价 83.00，收 97.17），<strong>11-20 自己又跌 8.50% 至 88.91，日内最低 83.05 几乎触发行价</strong>——首日大涨仍没托住板块，这是情绪读数，不是基本面读数。<br><strong>但必须加一层：11-20 当天是全市场回调，不是英伟达独跌。</strong> 标普 500 与道指较高点回落逾 10%（双双进入技术性修正），纳指单周跌约 10% 为 <strong>2020 年 3 月以来最差</strong>，纳指 100 盘中一度进入熊市。<strong>Reuters 的 SEC 会计调查独家是叠加因素，不宜单独归因。</strong> 芒格那个反面推理在这里仍然成立，只是别把"市场整体在跌"算成"英伟达的基本面在崩"。</p>
+<h3 id="29-ai">2.9 AI 资本开支见顶了吗：把四家云厂商的指引摊开看</h3>
+<p><strong>证据上不成立。而且这一点必须写进 CheckList，否则会把股价下跌错记成需求见顶。</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>公司</th>
+<th style="text-align: right;">最近季资本开支</th>
+<th style="text-align: right;">同比</th>
+<th>管理层指引原话</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>微软 FY27Q1</td>
+<td style="text-align: right;">452 亿（管理层口径 +29.5%）</td>
+<td style="text-align: right;">—</td>
+<td>CFO Amy Hood（10-28）："Q2 资本开支将<strong>超过 500 亿美元</strong>……<strong>日历年约 1,700 亿美元</strong>"；下半年资本开支将<strong>加速</strong></td>
+</tr>
+<tr>
+<td>Alphabet Q3'26</td>
+<td style="text-align: right;">513.55 亿</td>
+<td style="text-align: right;"><strong>+114.4%</strong></td>
+<td>CFO Anat Ashkenazi："2026 全年 1,950–2,050 亿美元指引区间<strong>维持不变</strong>"，"<strong>2027 年资本开支将继续显著增加</strong>"</td>
+</tr>
+<tr>
+<td>Amazon Q3'26</td>
+<td style="text-align: right;">759 亿</td>
+<td style="text-align: right;"><strong>+121.7%</strong></td>
+<td>Jassy / CFO Olsavsky："2026 年现金资本开支约 <strong>2,200 亿美元</strong>"，2027 年"<strong>支出将明显更多</strong>"</td>
+</tr>
+<tr>
+<td>Meta Q3'26</td>
+<td style="text-align: right;">339.42 亿</td>
+<td style="text-align: right;"><strong>+80.3%</strong></td>
+<td>CFO Susan Li：2026 年 <strong>1,350–1,450 亿美元</strong>；2027 年"继续积极投资"</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>⚠️ <strong>微软有一个口径陷阱</strong>：现金口径同比 +103% 是融资租赁结构变化放大的（融资租赁从 111 亿降到 74 亿），管理层可比口径只有 +29.5%。<strong>选错口径会严重误导。</strong></p>
+</blockquote>
+<ul>
+<li><strong>高盛共识（2026-09-24）</strong>：五大超大规模厂商合计资本开支 2025 年 4,120 亿 → 2026 年共识 <strong>8,060 亿（+96%）</strong> → 2027 年共识 <strong>11,040 亿（+37%）</strong>；原话："<strong>Consensus 2027 capex estimates have been revised higher by $175 billion since the start of the Q2 earnings season.</strong>"</li>
+<li><strong>唯一公开的"见顶"措辞来自高盛</strong>，指的是<strong>增速</strong>见顶而非总额见顶（Peter Oppenheimer 团队 2026-11-15《Finding Value in Growth》）："2027 年名义 GDP 增速放缓，<strong>随着 AI 投资热潮见顶</strong>"；超大规模厂商 AI 资本开支对标普 500 EPS 增速的贡献 2026 年 12pp → 2027 年 9pp → <strong>2028 年转为 −5pp 的拖累</strong>。</li>
+<li><strong>摩根士丹利《Buy the Drop》（2026-11-08）</strong>：八家合计 2027 年 1.641 万亿 → 2028 年 1.760 万亿，<strong>美元总额仍在涨</strong>；结构性风险是<strong>项目滑期而非总量收缩</strong>——2028 年美国新增关键 IT 容量 19.9GW 比 2027 年下降 4%，约 20% 的 2028 年 pipeline 可能滑到 2029 年。</li>
+<li><strong>唯一一条具体的负面信号</strong>：郭明錤（2026-11-20）调研显示 <strong>Google 削减了 2027 年 Broadcom 设计 TPU 8i 系列出货约 20%（约 100 万台）</strong>，主因是算力可得性与前沿模型优先，<strong>未涉及资本开支削减</strong>——是产品组合调整，单一分析师调研。</li>
+<li><strong>公司自己的前瞻</strong>：CFO Commentary 写客户需求"expanding faster than their financial resources and credit profiles could support"（扩张速度超过其财务资源与信用档案的支撑能力）；同时云行业 backlog <strong>2.5 万亿美元</strong>（三个月前是 2 万亿）。</li>
+</ul>
+<p><strong>结论：拐点方向可预测（增速会放缓），拐点时点不可预测——但"已经见顶"在今天的证据上是错的。</strong> 这也解释了为什么英伟达跌 37.9% 而云厂商只跌几个点：<strong>市场在杀估值和治理折价，不是在杀需求。</strong></p>
+<p><strong>但"需求没见顶"不等于"投入划算"。这一层必须分开算。</strong></p>
+<p><strong>(a) 一手证据：Anthropic 的招股书（Form S-1/A，2026-11-02 申报）</strong>
+- 算力/基础设施支出：FY2023 <strong>4.33 亿</strong> → FY2024 <strong>25.22 亿</strong> → FY2025 <strong>73.26 亿</strong> → <strong>2026Q3 单季 98.63 亿</strong>（年化 394.5 亿），<strong>同比约 4 倍/年</strong>。
+- <strong>但与付费客户相关的算力占比从 FY2025 的 38% 降到 2026 年 1–9 月的 26%——即 74% 的算力用于内部研发，不是卖给付费客户。</strong>
+- 已披露的未来算力承诺 <strong>4,475 亿美元</strong>（2026-09 至 2030-12，约 1,000 亿/年）。
+- 2026Q3 向 SpaceX 支付约 <strong>50 亿美元</strong>，占其当季算力支出约一半。
+- <strong>OpenAI 2026 年算力支出预计 500 亿美元</strong>（Brockman 2026-05 国会作证），但<strong>其 2026 年年化收入找不到可核实数字</strong>——最新可核实的公开收入口径仍停留在 2024 年中的 34 亿美元。<strong>算力/收入比算不出来，这是本报告明确标注的数据缺口。</strong></p>
+<p><strong>(b) 降价速度：单位智能降得比单位算力快一个量级</strong>
+- Epoch AI：固定性能水平的估计成本 <strong>每季度下降 47.0%，即每年约 13 倍</strong>；对照历史——算力价格 1940–2001 年 1.51×/年、DNA 测序 1.84×/年、锂电池 1.16×/年、电力 1.05×/年。<strong>"单位智能"降价速度是"单位算力"的约 8.6 倍。</strong>
+- <strong>英伟达自己承认</strong>："Token prices have fallen nearly 60% since May, accelerating token usage and demand for compute"（Kress，11-17）。
+- Epoch AI 另一侧：单卡推理容量 H200→GB300 提升 <strong>8×</strong>，但 GB300→Rubin VR200 只提升 <strong>2.2×</strong>；全球算力新增量年增速从 2023 年的约 6× 降到 <strong>2.5×</strong>，季度新增同比从 2.8× 降到 2.2×（回归斜率从 32%/季 降到 19%/季，<strong>p=0.26 不显著</strong>）。<strong>收敛是真的，但目前还不构成趋势反转的证据。</strong></p>
+<p><strong>(c) 卖方与监管口径（都指向 2027–2028）</strong>
+- <strong>UBS</strong>：2026 年 6,730 亿 → 2027 年约 8,410 亿（<strong>+25%</strong>）→ <strong>2028 年仅 +6%</strong>。这是公开卖方里最明确的"2027 后减速"数字。
+- <strong>高盛</strong>：五家美国超大规模厂商 2026 年约 8,000 亿 → 2027 年 <strong>1.2 万亿（+50%）</strong> → 2028 年 <strong>1.4 万亿</strong>（原文未取得，二手转述）。
+- <strong>BIS 官方风险通报 Bulletin 140（2026-10-27，一手）</strong>："AI-infrastructure capital spending is rising quickly, with a growing proportion financed using <strong>long-term debt and complex off-balance-sheet arrangements</strong>"。<strong>监管机构自己把"表外安排"写进了风险通报——这与英伟达 1,180 亿担保是同一个问题，只是措辞不同。</strong>
+- <strong>SemiAnalysis（2026-10-19）</strong>：2027 年全球数据中心新增容量约 <strong>50GW</strong>（相当于 2024 年前全球累计保有量），在建 60GW；2026 年至今签署租赁合同 <strong>1.3 万亿美元</strong>，租期 15–20 年，每 GW 合同价值 300–500 亿；文中引 Brad Gerstner 称 43GW "too aggressive"，实际 2027 年只完成约 <strong>25GW</strong>。<strong>这是公开可查的最明确的"产能不达预期"第三方阈值。</strong>
+- <strong>SemiAnalysis 政治风险模型（2026-11-01）</strong>：2028 年美国净新增容量预测 62.2GW，<strong>13 个州占 43.5GW（70%）</strong>；20 位州长候选人中 9 位支持暂停新建数据中心，涉及约 30GW；德州 9/21 冻结 TCEQ 许可。
+- <strong>neocloud 信用已经定价恶化</strong>：CoreWeave 五年期 CDS <strong>1,145bp</strong>（2026 年 10 月股价跌超 30%）；Meta 五年期 CDS 因 8,250 亿表外承诺披露走阔至 <strong>114.79bp</strong>（纪录）；Gartner 预计 <strong>2030 年前 80% 的 neocloud 不再独立运营</strong>。</p>
+<p><strong>(d) 一个必须澄清的看空论点（方向被误读）</strong>：Michael Burry 和 Reuters Breakingviews 都在攻击 AI 硬件折旧年限（若按 2–3 年折旧，2026–2028 累计低估折旧约 1,760 亿；折旧年限每缩短一年，四大厂 2027 年合计净利润减少约 360 亿、约合 8,000 亿市值）。<strong>但攻击对象是云厂商，不是英伟达——英伟达自己账上 compute hardware 的有用年限是 2 至 7 年，下限就是 2 年</strong>，与云厂商假设的 5–6 年不同。<strong>这条打的是折旧假设，不是英伟达的账。</strong></p>
+<p><strong>(e) 英伟达自己的需求可见性数字</strong>：Kress 11-17 说 "Cloud industry backlog now sits at <strong>$2.5 trillion</strong>, up from $2 trillion just 3 months ago"；同时她说 "<strong>We expect the major frontier labs to contribute approximately 15% of our Data Center revenue this year</strong>"——按 FY2027 数据中心收入约 4,530 亿推算，<strong>约 680 亿来自 OpenAI + Anthropic 两家</strong>。<strong>这两句话放在一起看最清楚：行业订单簿在膨胀，但其中一块是靠英伟达自己的钱和担保撑起来的。</strong></p>
+<hr />
+<h2 id="checklist">第三步：六关 Checklist</h2>
+<h3 id="_4">第一关：我能理解这门生意吗 ★★★★☆</h3>
+<p><strong>一句话说清怎么赚钱：</strong> 英伟达卖的不是芯片，是<strong>让客户用更少工程时间完成训练和推理的总成本优势</strong>。客户付钱买的是"GPU + 互联 + 整机系统 + CUDA 软件栈"这一整套能在几周内上线并跑出稳定吞吐的算力工厂，利润来自客户省下的工程时间和总拥有成本。</p>
+<p><strong>10 年后大概率还在做什么：</strong> 同一件事。卖加速计算系统，外加软件与网络。数据中心占收入 92.4%，这个结构 10 年内大概率仍是主体。</p>
+<p><strong>决定成败的关键变量（六条，重要性排序）：</strong></p>
+<ol>
+<li>大客户自研 ASIC（Google TPU、AWS Trainium、Microsoft Maia、Meta MTIA）的替代速度</li>
+<li>AI 资本开支周期的位置，以及客户从这些投入里拿到的回报率</li>
+<li>台海供应链（台积电 CoWoS、HBM、封装）</li>
+<li>出口管制与中国市场</li>
+<li>定价权与毛利率能否守住 70% 以上</li>
+<li>创始人离任后的研发节奏与组织稳定性</li>
+</ol>
+<p><strong>认知来源：</strong> 一手 SEC 文件 + 第三方账单 + 公司电话会原文。不是道听途说。</p>
+<p><strong>为什么不是 ★★★★★：</strong> 段永平说"看不懂"有两种，一种是生意太复杂，一种是还没花时间去看。<strong>这门生意我看得懂，但它 10 年后的样子我预测不了</strong>——上面六条变量里，第一条和第二条在能力圈之外。所以给 ★★★★☆：模式清晰度够满分，10 年确定性不够。</p>
+<h3 id="_5">第二关：这是一门好生意吗 ★★★★★</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th>数值</th>
+<th>参考标准</th>
+<th>判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ROE</td>
+<td>FY2022–FY2026：36.6% / 19.8% / 69.2% / 91.9% / 76.3%；TTM 84.8%</td>
+<td>&gt;15% 优秀，&gt;20% 卓越</td>
+<td>✅ 卓越</td>
+</tr>
+<tr>
+<td>毛利率</td>
+<td>74.8%（峰值 FY2025 75.0%）</td>
+<td>&gt;40% 暗示定价权</td>
+<td>✅ 极强</td>
+</tr>
+<tr>
+<td>自由现金流</td>
+<td>TTM 1,487 亿美元，连续为正，FCF/净利 65.7%</td>
+<td>持续为正、≈净利润</td>
+<td>✅</td>
+</tr>
+<tr>
+<td>资本开支强度</td>
+<td>2.8%（占总收入），TTM 仍 2.8%</td>
+<td>轻资产优于重资产</td>
+<td>✅ 极轻</td>
+</tr>
+<tr>
+<td>有息负债</td>
+<td>323.7 亿；有息负债/净利润 = 0.14 年；净现金 211 亿</td>
+<td>有息负债/净利润 &lt; 3 年</td>
+<td>✅ 几乎无杠杆</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>五项全部达标 → ★★★★★。</strong> 芒格说的"用合理价格买优秀公司"里的"优秀公司"，在数据上就是这个样子。</p>
+<p><strong>但"好生意"这一关必须把三条暗面写出来，否则这一关就是假的：</strong></p>
+<p><strong>暗面一：定价权有过台阶式下滑的先例。</strong> 毛利率 FY2025 峰值 75.0% → FY2026 <strong>71.1%</strong>（H20 出口管制引发的 45 亿过剩存货与采购承诺一次性计提，拖累毛利率 2.6 个百分点）。Q4 FY2027 指引 71%–72%，是<strong>同一个季度级别的第二次台阶</strong>。<strong>英伟达的毛利率不是一条线，是一个有台阶的函数。</strong> 台阶的成因分别是：政策（出口管制）和竞争（Rubin 爬坡 + 存储涨价）。第三个台阶如果来自竞争，性质完全不同。<br><strong>反向的正面证据也要摆上：管理层给的 FY2028 毛利率指引是 72%–73%</strong>（Q4 的 71%–72% 被定性为"底线"），<strong>FY2028 收入增速指引从 70% 上调至约 75%</strong>。也就是说，英伟达自己承诺的是"毛利率先掉到 71–72%，再回到 72–73%，收入增速往上修"。<strong>这是可被下季财报直接证伪的具体承诺——把这句话记住，下一份 10-Q 和 Q4 财报就能验。</strong></p>
+<p><strong>暗面二：净利里有一块不是经营赚来的——但只有两个季度是这样。</strong> 9M FY2027 的 1,833 亿净利含 254.7 亿权益证券净收益（非现金），<strong>占 9M 税前利润的 11.6%</strong>；最极端的是 <strong>Q1 FY27 单季其他收入净额 163.67 亿，占当季税前利润 23.4%</strong>（主要是对 Intel 普通股的投资浮盈）。<strong>但最新一季（Q3 FY27）结论相反</strong>：其他收入净额仅 14.97 亿、<strong>占税前利润 1.9%（五个季度最低）</strong>，营业利润占税前 <strong>98.1%</strong>，而且 <strong>GAAP 净利 652.87 亿 &gt; Non-GAAP 净利 648.70 亿</strong>——因为 Non-GAAP 剔掉的是赚钱的股权收益、留下了亏钱的减值。<strong>最新一季的利润质量是近五个季度最好的。</strong> 利息收入约 5–6 亿，占净利润不足 1%。<br><strong>不过有一条持续性的压力值得记：有效税率在往上走。</strong> 13.3%（FY2025）→ 15.1%（FY2026）→ 16.6% / 16.5% / <strong>17.4%</strong>（FY2027 Q1/Q2/Q3），FY2027 指引 16%–18%。原因是 SBC 税收超额扣除从 FY2025 的 −2.5pp 缩到 FY2026 的 −1.0pp——<strong>这一项与股价挂钩，股价跌则抵税利益同步缩水</strong>。10-K 风险因素已明写："If U.S. tax rates increase or the FDDEI deduction is reduced, our provision for income taxes, results of operations, net income, and cash flows would be adversely affected."</p>
+<p><strong>暗面三：资产负债表已经从"轻资产"变成"信用支持方"。</strong> 这才是最重要的暗面。一家 26% 资本开支强度、零净负债的公司，同时背着 1,180 亿担保和 6,500 亿承诺，<strong>它的风险形态已经变了</strong>。英伟达不再只是卖硬件的公司，它开始为客户的信用和项目的存续担保。这既是护城河的延伸（绑定客户），也是全新的风险类别（信用风险）。<strong>而且第三方口径比公司口径大得多</strong>：SemiAnalysis 测算英伟达"gross off-balance-sheet guarantees"约 <strong>5,300 亿美元</strong>（上一季 1,840 亿），另含 <strong>360 亿 neocloud take-or-pay 下限</strong>——<strong>公司口径 1,180 亿 vs 第三方口径 5,300 亿，这个 4.5 倍的差异需要解释。</strong></p>
+<p><strong>暗面四：账期放宽到一年，而坏账准备三年零计提。</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>期间</th>
+<th style="text-align: right;">应收账款</th>
+<th style="text-align: right;">DSO（公司口径）</th>
+<th style="text-align: right;">存货</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FY2027 Q1</td>
+<td style="text-align: right;">407.10 亿</td>
+<td style="text-align: right;"><strong>45 天</strong></td>
+<td style="text-align: right;">257.97 亿</td>
+</tr>
+<tr>
+<td>FY2027 Q2</td>
+<td style="text-align: right;">630.59 亿</td>
+<td style="text-align: right;"><strong>60 天</strong></td>
+<td style="text-align: right;">315.75 亿</td>
+</tr>
+<tr>
+<td><strong>FY2027 Q3</strong></td>
+<td style="text-align: right;"><strong>810.33 亿</strong></td>
+<td style="text-align: right;"><strong>64 天</strong></td>
+<td style="text-align: right;"><strong>397.24 亿</strong></td>
+</tr>
+</tbody>
+</table></div>
+<ul>
+<li><strong>公司预告过要回落，然后连续两季反向恶化</strong>：Q1 FY27 CFO Commentary 原话 "<strong>We expect our DSO to return to more normal levels next quarter</strong>"，结果 Q2 升 15 天、Q3 再升 4 天。</li>
+<li><strong>账期上限长达一年</strong>：10-Q 原文 "for investment-grade customer purchases, we have and may in the future provide longer payment terms <strong>ranging from 90 days up to one year</strong>"。</li>
+<li><strong>坏账准备三年零计提</strong>：Schedule II 显示 Allowance for doubtful accounts 期初期末均为 <strong>400 万美元，Additions 0、Deductions 0</strong>（FY2024/25/26 全部如此）。<strong>在账期拉长到 12 个月的同时，坏账准备没有增加一分钱。</strong> 10-K 风险因素自己把 "customer bad debt write-offs" 列了进去。</li>
+<li><strong>但要两面写</strong>：横向看，NVIDIA DSO 63.7 天 vs AMD 62.6 天 vs Broadcom 42.2 天——<strong>与 AMD 只差约 1 天，行业性回款周期拉长是共同现象</strong>。真正异常的不是水平，是<strong>斜率</strong>：营收 +103% 的同时 DSO 从 53 天升到 64 天。<strong>这一条无法被"行业性"解释掉。</strong></li>
+</ul>
+<h3 id="_6">第三关：护城河够不够深 ★★★★☆</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>护城河类型</th>
+<th>是否具备</th>
+<th>具体证据</th>
+<th>变宽还是变窄</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>品牌 / 定价权</td>
+<td>有</td>
+<td>毛利率 74.8%，营业利润率 66.9%</td>
+<td><strong>略微变窄</strong>：75.0%→74.8%→指引 71%–72%</td>
+</tr>
+<tr>
+<td>转换成本</td>
+<td>极强</td>
+<td>CUDA 代码库 + NCCL 集合通信 + 客户已调优的算子 + 已建成的工程师团队 + 已上架机架。换卡不是换卡，是重写训练栈</td>
+<td>稳定</td>
+</tr>
+<tr>
+<td>网络效应</td>
+<td>中等</td>
+<td>开发者生态有正反馈，但不是赢家通吃</td>
+<td>稳定</td>
+</tr>
+<tr>
+<td>成本 / 规模优势</td>
+<td>强</td>
+<td>采购规模、CoWoS 产能优先权、HBM 议价、整机系统（HGX / GB200 / Vera Rubin）自研</td>
+<td>稳定</td>
+</tr>
+<tr>
+<td>技术 / 专利壁垒</td>
+<td>强但半衰期短</td>
+<td>每代架构都要重新证明自己（Hopper→Blackwell→Blackwell Ultra→Rubin）</td>
+<td>每代重置一次</td>
+</tr>
+<tr>
+<td>第二条护城河：网络 + 系统 + 软件</td>
+<td>正在成形</td>
+<td>Compute &amp; Networking 分部 1,060 亿；网络不再单独披露；"AI Clouds, Industrial &amp; Enterprise" 475 亿、同比 +195%，这是系统与软件能力的变现</td>
+<td><strong>变宽</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>追加检验：给竞争对手 100 亿美元，能不能复制这门生意？</strong></p>
+<p><strong>不能靠钱复制。</strong> 100 亿买不到：CUDA 二十年积累的库与工具链（不能用钱直接买）、台积电 CoWoS 的产能优先级、HBM 的供货份额、客户机房里已经跑着客户模型的那一整堆系统、以及客户三年积累的调优经验。</p>
+<p><strong>但也不需要 100 亿。</strong> 需要的是<strong>一个有云规模的客户愿意花 5 年时间和几十亿研发去容忍重复投资</strong>。这条路已经有硬证据：</p>
+<ul>
+<li><strong>AWS</strong>：自研芯片业务同比三位数增长；<strong>Trainium 收入承诺同比增长 20 倍以上</strong>；仅 Q3 一个季度，客户使用自研芯片就省下 <strong>20 亿美元</strong>；已把 TorchNeuron 开源，开发者可以不重写 PyTorch 代码就跑在 Trainium 上；计划 2027 年底把 Trainium 卖到 AWS 之外。<strong>推理已占 AWS AI 收入的一半以上。</strong></li>
+<li><strong>Google</strong>：TPU（Ironwood）多代迭代并对外出租。</li>
+<li><strong>微软、Meta、OpenAI</strong>：均在推进自研加速器。</li>
+<li><strong>AMD</strong>：Q3 2026（截至 2026-09-26）总营收 133.77 亿（同比 +44.7%），<strong>Data Center 分部 85.46 亿（同比 +96.8%，去年同期 43.41 亿）</strong>。增速接近英伟达（英伟达同期 Data Center +110%），但规模只有英伟达的约 8%。<strong>目前看不到份额流失，看到的是英伟达在跑道上跑得更快。</strong></li>
+</ul>
+<p><strong>还有一条护城河的第二条腿的实况，需要单独记：网络业务正在"不讲"了。</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>时点</th>
+<th>口径</th>
+<th>事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>FY2027 Q1（2026-05-20 电话会）</td>
+<td><strong>单列</strong></td>
+<td>Spectrum-X "is now larger than all ethernet network peers combined"；InfiniBand "growing more than <strong>4x</strong> year-over-year"；数据中心网络收入 <strong>150 亿</strong>（近三倍）</td>
+</tr>
+<tr>
+<td>IDC 2Q26（2026-09-11）</td>
+<td>第三方</td>
+<td>数据中心以太网交换市场 123 亿，<strong>英伟达收入 25 亿、同比 +181.1%、份额 20.4% 居第一</strong></td>
+</tr>
+<tr>
+<td>Dell'Oro（2026-06-02）</td>
+<td>第三方</td>
+<td>2026Q1 以太网约占 AI 集群数据中心交换销量的 <strong>三分之二</strong>；厂商排名 Celestica、NVIDIA、Arista、Cisco</td>
+</tr>
+<tr>
+<td><strong>FY2027 Q2 起</strong></td>
+<td><strong>停止单列</strong></td>
+<td>CFO 评论不再单列网络收入</td>
+</tr>
+<tr>
+<td><strong>FY2027 Q3（2026-11-17）</strong></td>
+<td><strong>品牌名都不提</strong></td>
+<td>Q3 电话会逐字稿里 "Spectrum-X"、"InfiniBand"、"Ethernet" <strong>一次都没出现</strong>，只有一句 "networking revenue exceeding <strong>$21 billion</strong>"</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>这是口径变化，不是业务出问题</strong>——按 150 亿 → 210 亿推算网络收入仍在高速增长。<strong>但一家把网络当成"第二条护城河"的公司不再单列披露它，这件事本身值得记一笔：它要么是分部复杂度到了必须简化的地步，要么是不想让市场把这块拆开看。</strong> 加上友商视角更直接：<strong>戴尔'Oro 2026-09-03 记录 2Q26 AI 后端交换销售额首次超过前端（从出现到超越仅三年），市场将"供给受限而非需求受限"的状态持续至少 1–2 年。</strong></p>
+<p><strong>但真正的竞争机制，比"份额被侵蚀"这条复杂得多，也锋利得多——这是本次 CheckList 最该写出来的一条：</strong></p>
+<p><strong>英伟达自己说"缺货到 FY2028 底"，同时被内存涨价打掉 3 个百分点的毛利率。</strong></p>
+<p>Kress 在 FY2027 Q2 电话会（2026-08-26）原话：</p>
+<blockquote>
+<p>"Although we will work to close the supply-demand gap, <strong>we expect supply to remain a bottleneck at least through the end of fiscal year 2028</strong>."
+"we are experiencing <strong>extreme pricing conditions in memory</strong>. The magnitude of the price increase has exceeded our prior expectations and are headed even higher into next year. As a result, we are <strong>resetting expectations</strong> today."</p>
+</blockquote>
+<p><strong>所以 2026 年的真实处境不是"份额被侵蚀"，而是"供不应求到 FY2028 底 + 毛利率被内存吃掉"。</strong> 英伟达用稀缺性换来了收入，用内存长约的涨价交出了毛利率——而<strong>拥有自研芯片的客户（Google TPU、AWS Trainium、Meta MTIA）恰恰绕开了这个排队</strong>。</p>
+<p><strong>这就把 ASIC 竞争的传导链改写了：不是"英伟达芯片不好"，而是"自研芯片能保证拿到货 + 内存成本可控"。</strong> 任何只写"英伟达份额在降"的报告都会错过这一层——<strong>在供不应求的市场里，缺货本身就是竞争武器。</strong></p>
+<p><strong>供给侧的三条硬约束（三家口径一致）：</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>来源</th>
+<th>关键事实</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>SK 海力士</strong>（Q3 2026，2026-10-28）</td>
+<td>"our DRAM and HBM volumes for the next 3 years <strong>through 2029 are effectively sold out</strong>"；"customers' volume requirement is <strong>more than double</strong> that of what we can supply today"；LTA 已覆盖 2027–2028 产量 50% 以上、已签 14 家客户；供需缺口持续到 2030</td>
+</tr>
+<tr>
+<td><strong>三星</strong>（Q3 2026，2026-10-29）</td>
+<td>HBM4 销售额环比增 3 倍以上、已占 HBM 总销售 60%；<strong>2027 年 HBM 供应量已按目标价售罄</strong>，客户仍在追加要量；存储紧张持续到 2028</td>
+</tr>
+<tr>
+<td><strong>美光</strong>（FQ4 FY26，2026-09-30）</td>
+<td>"We have completed agreements for the vast majority of our calendar 2027 HBM bit supply <strong>with significant price increases</strong> year-over-year"；"we <strong>do not have line of sight to when supply and demand will return to balance</strong>"</td>
+</tr>
+</tbody>
+</table></div>
+<p>TrendForce（2026-09-29）：<strong>HBM 混合 ASP 2027 年同比 +121%</strong>，且 GPU 与 ASIC 厂商正考虑<strong>削减单台设备的 HBM 容量</strong>。</p>
+<p><strong>结论：英伟达未来两年的出货上限由别人决定（内存、CoWoS、电力），不由自己的需求决定。</strong> 这是多头和空头都容易忽略的一点。</p>
+<blockquote>
+<p>⚠️ <strong>一个必须防的引用错误</strong>：台积电 CoWoS 的"月产能 8 万片/16 万片"<strong>从来没有出现在台积电任何一次法说会</strong>——魏哲家在 2025-10-16 被直接追问时明确拒绝回答（"The real number, we probably update you next year"），五次法说会逐字稿检索 "wafers per month" 零命中。可用的只有第三方序列（TrendForce 转述）：2024 年底约 4 万 → 2025 年底约 7.25 万片/月 → 2026 年底 12–14 万片/月，供需缺口 2026 年中约 20%、年底收窄到约 10%，机构估 2027 年缺口约 70 万片（&gt;30%）。台积电 3Q26 一手：营收 467.2 亿（+41.2%）、毛利率 66.4%、HPC 占营收 68%、AI 加速器 2024–2029 复合增速"mid to high 50s"；Morgan Stanley 估英伟达已锁定 2026 年约 60% 的 CoWoS 产能。</p>
+</blockquote>
+<p><strong>份额本身并没有崩</strong>（Epoch 口径）：69.2%（2024Q1）→ <strong>62.5%（2026Q2）</strong>，横盘偏下，而绝对出货量 +30%。<strong>这是"涨得慢"，不是"被抢走"。</strong></p>
+<p><strong>结论：英伟达的护城河不是被钱攻破的，是被"客户愿意忍受重复投资"攻破的。</strong> 而这个变量在英伟达自己的收入表里已经可见——<strong>"AI Clouds, Industrial &amp; Enterprise" 这块（475 亿，+195%，占数据中心 44%）正是最依赖融资的付费群体</strong>，也是循环融资质疑指向的地方。</p>
+<p><strong>护城河的形状正在迁移</strong>：从"英伟达的芯片"迁移到"机架标准 + 互联 + 迁移成本 + 全栈变现（每 GW 400 亿美元）"。英伟达自己在用 NVLink Fusion 接纳定制 XPU、用 170 亿买 Groq 的 LPU——<strong>它可能不需要赢下每一颗加速器，只需要赢下每一个机架。</strong> 这句话既是防守策略，也是这份 CheckList 里对护城河最有建设性的判断。</p>
+<p><strong>另外必须记一笔英伟达为护城河花的钱——它买的是漏斗，不是收费站：</strong>
+- <strong>Hugging Face（119 亿美元 + 最多 10 亿留任股权）</strong>：买的是整个开源模型与工具链的中枢门户，<strong>同时公开承诺"保持 Hugging Face 平台开放"、继续支持其他芯片厂商</strong>。买入口、不堵入口——这与当年 Google 买 Android 后不做封闭应用商店是同一种策略。
+- <strong>Groq（170 亿美元总对价，非独家许可 + 团队引进）</strong>：买的是推理速度（LPU 架构），而推理正是 AWS 自研芯片渗透最快的地方。</p>
+<p><strong>这两笔加起来 289 亿美元，全部在监管审查与反垄断视野里。</strong> 英伟达一边说"竞争是好事"，一边把别人做的东西买下来——<strong>这条一致性能不能维持，是判断护城河方向的关键观察项。</strong></p>
+<p><strong>追加检验：给竞争对手 100 亿美元，能不能复制这门生意？</strong></p>
+<p>这一问不能只靠推理回答——<strong>MLCommons 的 MLPerf Inference v6.1 官方汇总数据是可以直接下载复核的原始数据</strong>，我把同一模型（gpt-oss-120b）、同一场景（8 卡系统、每卡吞吐）、同口径（closed division）拉出来对齐：</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>提交方</th>
+<th>加速器</th>
+<th style="text-align: right;">Offline (tok/s)</th>
+<th style="text-align: right;">Server (tok/s)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nebius</td>
+<td>NVIDIA GB300</td>
+<td style="text-align: right;"><strong>132,236</strong></td>
+<td style="text-align: right;">—</td>
+</tr>
+<tr>
+<td>NVIDIA</td>
+<td>NVIDIA GB300</td>
+<td style="text-align: right;">131,619</td>
+<td style="text-align: right;"><strong>128,173</strong></td>
+</tr>
+<tr>
+<td><strong>AMD</strong></td>
+<td><strong>AMD MI355X</strong></td>
+<td style="text-align: right;"><strong>121,818</strong></td>
+<td style="text-align: right;"><strong>113,241</strong></td>
+</tr>
+<tr>
+<td>NVIDIA</td>
+<td>NVIDIA B300 (DGX)</td>
+<td style="text-align: right;"><strong>106,637</strong></td>
+<td style="text-align: right;"><strong>100,630</strong></td>
+</tr>
+<tr>
+<td>CoreWeave</td>
+<td>NVIDIA B200</td>
+<td style="text-align: right;">91,487</td>
+<td style="text-align: right;">90,205</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>三条可直接引用的结论：</strong></p>
+<ol>
+<li><strong>AMD MI355X 打败了英伟达自己提交的 B300 DGX 系统</strong>：Offline <strong>+14.2%</strong>、Server <strong>+12.5%</strong>。<strong>英伟达自家旗舰推理 SKU 相对 AMD 的优势，在英伟达自己主导的基准上被第三方提交的系统反超。</strong></li>
+<li><strong>但 MI355X 落后于 GB300 机架级系统 7.9%（Offline）～11.6%（Server）</strong>；72 卡扩展下 MI355X 单卡 14,443 tok/s 高于 GB200 的 12,661（+14.1%），却低于 GB300 的 16,635（−13.2%）。<strong>AMD 追平的是单卡/节点代差，没有追平 GB300 的系统级优势——英伟达的护城河在"系统"，不在"芯片"。</strong> 这是本次 CheckList 里最硬的一条第三方证据，因为它不是厂商宣传口径，是可复核的原始数据。</li>
+<li><strong>ROCm 的追赶速度</strong>：同一 MI355X 硬件在 v6.0→v6.1 之间 GPT-OSS-120B 吞吐提升 <strong>up to 38%</strong>，ROCm 已转为固定 6 周发布节奏。<strong>另外，AMD 唯一赢的场景是 Interactive（低延迟单流，llama3.1-8b：MI355X 136,999 vs B300 129,168，+6.1%）——那正是英伟达单位价值最高的实时交互场景。</strong></li>
+<li><strong>TPU 在 MLPerf v6.1 榜单中完全没有出现</strong>（加速器名单只有 NVIDIA 全系、AMD Instinct 全系、Intel Arc B70、Radeon）。<strong>"TPU 已替代英伟达"目前没有第三方独立实测支撑。</strong></li>
+</ol>
+<p><strong>所以答案是：不能靠钱复制，但也不需要 100 亿。</strong> 100 亿买不到 CUDA 二十年的库与工具链、CoWoS 产能、HBM 供货、客户机房里已经跑着客户模型的那一整堆系统。<strong>需要的是"一个有云规模的客户愿意花 5 年时间和几十亿研发去容忍重复投资"</strong>——而 AMD 已经证明，<strong>在芯片这一层，重复投资是有回报的</strong>；只是在系统这一层，还没追上。</p>
+<p><strong>英伟达自己的 10-K 把六家最大客户列为竞争者</strong>：Item 1 竞争段落自列的名单里，<strong>Alibaba、Alphabet、Amazon、Baidu、Huawei、Microsoft</strong> 都属于"有内部团队自研 AI 硬件的云厂"。<strong>这家公司自己认为，它最大的客户同时是它最大的竞争对手。</strong></p>
+<p><strong>英伟达自己在被威胁时给出的折扣</strong>：SemiAnalysis 测算，OpenAI 在部署任何 TPU 之前，仅靠"切换威胁"就拿到约 <strong>30% 的车队级英伟达降价</strong>。<strong>护城河是定价权的来源，但客户拿它当筹码来压价。</strong></p>
+<p><strong>但也要把护城河仍在变宽的证据摆上桌，否则这一关就变成了偏见：</strong>
+- <strong>Rubin 首个生产季度收入近 200 亿美元</strong>，公司称"英伟达史上最快的产品爬坡"；"<strong>Vera Rubin delivered 10x more tokens per watt over GB300</strong>"——每瓦算力产出提升一个数量级，<strong>这是定价权的直接体现</strong>。
+- <strong>单位算力年收入锚点逐代抬升</strong>：Hopper 约 180 亿美元/GW → Blackwell 约 250 亿美元/GW → <strong>Rubin 约 400 亿美元/GW</strong>（黄仁勋原话："Vera Rubin is $40 billion, and after that it is going to be higher"）。<strong>同样的土地和电力，英伟达能收的租正在翻倍——护城河在变宽的最硬的一条证据。</strong>
+- 整场 Q3 电话会<strong>没有任何 Rubin 延迟、延期、客户等待、交付推迟的表述</strong>；GTC 台北 2026-05-31 已宣布"ramping into full production"，8 月提前开始生产发货。
+- <strong>CPU 是进展最快的第二增长曲线</strong>：自研 Vera CPU（88 核 Olympus）已向 OCI、SpaceX AI、AWS 出货，CoreWeave、Meta、Nscale、OpenAI 已采用；公司预计 <strong>FY2028 CPU 收入翻倍以上</strong>；Dell/HPE/Lenovo/Supermicro 的 Vera CPU 机架预计 2027 年初上市。
+- Vera Rubin Ultra 明年（2027）发布、Feynman 2028——路线图节奏没乱。</p>
+<p><strong>评分 ★★★★☆</strong>（至少一条强护城河且存量稳定，但增量方向在变窄，且护城河的第二条腿正在被人为拆解）。</p>
+<h3 id="_7">第四关：管理层是否值得信任 ★★☆☆☆</h3>
+<p><strong>这一关是本次扣分最多的一关，也是决定结论的一关。</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>检查项</th>
+<th>评估</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>诚实度（承诺 vs 交付）</strong></td>
+<td><strong>历史上很好，近期被监管质疑。</strong> 抽查 FY2022 Q4：2021-11-17 指引收入 74.0 亿 ±2%，实际 76.43 亿，<strong>超指引</strong>——英伟达的指引命中率长期很高，没有"连续说错"的记录。<strong>但 11 月 17 日财报的前瞻性声明安全港里，公司自己白纸黑字写进了"the ongoing investigation by an independent committee of NVIDIA's board of directors and related matters"——公司书面承认董事会的独立调查在进行中。</strong></td>
+</tr>
+<tr>
+<td><strong>资本配置能力</strong></td>
+<td><strong>优秀，但流传的那条"崩盘年回购"叙事是错的，必须改过来。</strong> ①<strong>真实记录是"停回购、留现金备并购"，不是恐慌回购</strong>：FY2019（加密崩盘季）回购 15.8 亿，<strong>随后 FY2020、FY2021 两个完整财年回购金额为零</strong>——10-K 原文："We did not repurchase any shares during fiscal year 2020. We intend to return to repurchasing shares after closing the acquisition of Mellanox."，FY2021 同样为零；<strong>FY2022 也是零</strong>（SEC XBRL 独立复核）。回购直到 FY2023 才重启并放大到 100.4 亿（FY2024 95.3 亿 → FY2025 337.1 亿 → FY2026 400.9 亿，TTM 650 亿）。②<strong>2026-05-18 股息从每股 0.01 美元/季提到 0.25 美元/季，25 倍</strong>，年化 1.00 美元，股息率 0.80%。③回购授权余额 2,273 亿，计划用至 FY2028。④<strong>两次"买能力"都不买故事，但性质要分清</strong>：<strong>Groq 不是收购</strong>——是 2025-12 的<strong>非独家 LPU 技术许可 + 雇佣部分 Groq 员工</strong>，总对价 170 亿（交割付 130 亿 + 一年内付 40 亿含推算利息），<strong>没有买股权、没有买客户合同、没有买现有产品</strong>，却确认了 <strong>144 亿商誉 + 25 亿已开发技术无形资产</strong>（FY2026 商誉因此从 51.9 亿暴增到 208.3 亿）。<strong>Hugging Face</strong> 是真收购：约 <strong>119 亿美元</strong>股权购买价 + 最多 10 亿员工留任股权，预计 2027 上半年交割，需监管批准；英伟达同时承诺"保持 Hugging Face 平台开放"、继续支持其他芯片厂商。⑤<strong>审计师 PwC 长期连任、内控有效、无财报重述历史</strong>；关键审计事项<strong>只有一项</strong>——存货跌价与过剩采购承诺的估值，恰好是今天被监管盯上的那块。</td>
+</tr>
+<tr>
+<td><strong>股东利益导向</strong></td>
+<td>黄仁勋 2026 年代理文件披露 3 月 23 日实益持股 3.58%（约 8.70 亿股，含信托与基金会）；<strong>普通股一股一票，无双重股权</strong>。<strong>2018–2026 财年累计薪酬 2.229 亿美元，其中股票奖励 1.750 亿</strong>，相对公司体量极其克制；<strong>CEO 期权为零，100% 股权为 PSU</strong>（单年 PSU 考核非 GAAP 营业利润，多年 PSU 考核 3 年相对标普 500 的 TSR，年度现金计划考核营收）。FY2026 三项考核全部超过 stretch 上限，2026 年 say-on-pay 反对率 6.38%（2025 年 8.19%），<strong>股东没有发起治理 revolt</strong>。FY2026 末员工约 42,000 人，31,000 人在研发。</td>
+</tr>
+<tr>
+<td><strong>所有者心态</strong></td>
+<td><strong>创始人已离任。</strong> 2026-11-11 8-K：<strong>Jen-Hsun Huang 辞去总裁、CEO 及董事职务，立即生效</strong>；<strong>Colette M. Kress 出任临时 CEO</strong>（同时继续担任自 2013 年起未变的 EVP 兼 CFO）；<strong>Harvey C. Jones 出任首任董事长</strong>（此前公司不设董事长，只设 Lead Director）；董事会启动永久 CEO 遴选（内部 + 外部），<strong>未披露任何候选人</strong>。<strong>辞任理由未披露，无过渡期安排，无顾问角色，黄仁勋此后无任何公开声明。</strong><br><strong>董事长的定性（2026-11-18 电话会，Harvey C. Jones）</strong>："Jensen Huang <strong>voluntarily resigned</strong>"、"does not intend to reinstate Jensen as CEO"，原因系"<strong>disclosure of personal behavior inconsistent with the company's code of conduct</strong>"。黄仁勋 11-17 的书面声明："I did not live up to the standards expected of everyone at NVIDIA, and I have made serious mistakes in my personal life"，并表示若董事会决定回归对股东有利愿回任。<strong>Kress 与 Jones 在电话会上拒绝就辞职原因与调查范围接受提问</strong>——信息不对称本身就是折价来源。董事会独立调查由 <strong>Wachtell Lipton</strong> 承接，<strong>范围与时间表未披露</strong>。<br><strong>更关键的一条结构性事实：英伟达从未有过成文的 CEO 继任计划。</strong> 2026 年代理文件全文检索 "succession" <strong>零命中</strong>；10-K 里唯一相关的风险因素是通用的高管保留风险。<br><strong>而且 2026 年是英伟达关键人流失的密集年</strong>：董事 Persis Drell 辞任（01-20）、首席会计官 Donald Robertson 退休（04-24）、EVP 全球现场运营 Ajay Puri 退休（06-28，前微软 EVP/CBO 接任）、<strong>黄仁勋辞职（11-11）</strong>——<strong>一年内四名关键人离开</strong>，紧接着 CEO 换人。<br>10-K 还写明黄仁勋本人是 ASC 280 下的<strong>首席经营决策者（CODM）</strong>，继任 CEO 需重新确定这一角色并承接分部业绩评估职责。<br>11-17 董事会新设<strong>常设国家安全与出口管制监督委员会</strong>（主席 Suzanne Nora Johnson），至少每季度开会，向临时 CEO 汇报的合规团队做监督——<strong>这是换帅后第一个明确的治理动作，方向正确</strong>。</td>
+</tr>
+<tr>
+<td><strong>公司治理</strong></td>
+<td><strong>四个监管程序同时悬着：</strong><br>①<strong>董事会独立调查</strong>——公司自己在 11-17 财报披露<br>②<strong>SEC 会计调查</strong>——WSJ 11-17 首报 SEC 在调查英伟达披露是否误导投资者；<strong>Reuters 11-20 引述两名知情人士称 SEC 执法部门正在审查"潜在会计问题"</strong>，可能指向收入地域口径变更与客户融资/担保相关。<strong>SEC 拒绝置评，英伟达未回应。Reuters 自己写明"调查不等于不当行为，很多以不起诉告终"。SEC 副首席会计师 2026-05 已定调"重点是披露而非禁止"。</strong><br>③<strong>DOJ + 商务部对 Megaspeed 启动刑事调查</strong>（11-16，DOJ 主查）；<strong>DOJ 另在审查 129 亿 Hugging Face 收购并做更广泛反垄断审查</strong><br>④<strong>加州总检察长 Bonta 2026-11-19 向英伟达发出调查传票</strong>（一手为加州总检察长办公室新闻稿）：芯片与机密信息是否流向中国、是否误导投资者与公众、是否违反加州法<br>⑤<strong>国会排期</strong>：12-01 众议院三个委员会闭门笔录、12-02 总法律顾问 Tim Teter 作证、12-03 参议院银行委员会要求黄仁勋自愿出席、12-10 商务部部长 Lutnick 作证；众议院筹款委员会与参议院财政委员会已就"25% 关税实为对华销售抽成"去函要求调查（少数党指控，非既认定事实）<br>⑥<strong>11-10 新的股东集体诉讼已立案</strong><br>⑦<strong>客户集中度（这一条要两面写，因为方向相反）</strong>：Q3 三个直接客户占 36% 收入、两个占 35% 应收；<strong>FY2026 单一直接客户占全年收入 22%、另一家 14%</strong>；10-K 明写"one AI research and deployment company contributed to a meaningful amount of our revenue"（一家 AI 研究与部署公司对收入有实质性贡献）<br>· <strong>收入端在分散（正面）</strong>：最大单一直接客户占比从 FY2026 的 22% 降到 Q3 FY27 的 <strong>14%</strong>；客户家数在增加（FY2025 三家各 12/11/11 → FY2026 两家 22/14 → FY2027Q2 披露 8 家各 ≥10%（最高 23%）→ Q3 三家 14/11/11）<br>· <strong>应收端在集中（负面）</strong>：集中度从 2026-01-25 的<strong>三家占 56%</strong>（25/18/13）恶化到 2026-07-26 的<strong>五家占 70%</strong>（22/14/13/11/10）<br><strong>收入分散而应收集中，风险就从"谁在买"移到了"谁在欠钱"。</strong><br>⑧<strong>10-K 里的一处自相矛盾值得单独记一笔</strong>：投资风险因素下写"We have not entered into any financing arrangements"，而"Commercial arrangements expose us to counterparty risks"风险因素下写，公司"have been asked to offer financing arrangements to support our customers' and partners' buildout of datacenter infrastructure"、"long-term capacity purchase obligations and financial guarantees"。<strong>这两句话之间的张力，正是 SEC 执法部门会问的问题：这些安排在会计上到底算不算融资。</strong></td>
+</tr>
+<tr>
+<td><strong>CEO 离开后能否照常运转</strong></td>
+<td><strong>不确定，而且情况比大多数创始人离开更糟。</strong> 这次是<strong>突发辞职、即刻生效、无过渡安排、无继任者</strong>，同时公司正被 SEC 和 DOJ 调查，且面临史上最大规模的客户融资与担保敞口。苹果 2011 年交接有明确接班计划，英伟达这次什么都没有。<br><strong>英伟达自己 10-K 风险因素里写着："A significant amount of our revenue stems from a limited number of partners and distributors"，以及"Some of our customers have in-house expertise and internal development capabilities similar to some of ours... and can use or develop their own solutions to replace those we are providing."</strong><br><strong>10-K 里还有一条几乎是为今天量身定做的风险因素</strong>："If we are unable to attract, retain and motivate our executives and key employees, our business may be harmed"——"we are highly dependent on the services of our longstanding executive team"、"Failure to ensure effective succession planning, transfer of knowledge, and smooth transitions"。**公司自己把"继任规划与平稳过渡失败"列为风险，然后发生了没有继任规划、没有过渡的换帅。</td>
+</tr>
+<tr>
+<td><strong>诉讼记录</strong></td>
+<td><strong>旧的干净，新的不干净。</strong> 2018–2019 年加密矿卡期间的证券集体诉讼（In re NVIDIA Corporation Securities Litigation）已于 2021-03 被法院驳回且不予修改；四起派生诉讼全部处于中止状态，<strong>10-K（2026-02-25 提交）未计提任何或有负债</strong>。审计师 PwC 长期连任、<strong>内控被认定有效、无重大缺陷、无财报重述历史</strong>；say-on-pay 反对率 6.38%（2025 年 8.19%），<strong>2026 年股东以简单多数废除了超级多数表决条款</strong>。<br><strong>但 2026-11-10 Rosen Law Firm 已在加州圣何塞联邦法院提起新的股东集体诉讼</strong>（指控隐瞒与疑似中国情报资产的关系）。<strong>这一点是我在读 FY2026 10-K 时会漏掉的——10-K 是二月底提交的，覆盖不到十一月。</strong> 另有司法部长 Todd Blanche 称 DOJ 对英伟达尚无结论；财长 Bessent 要求新 CEO 从外部选。</td>
+</tr>
+<tr>
+<td><strong>内部人交易</strong></td>
+<td><strong>两面都要写，而且要写清楚哪一面更扎手。</strong><br><strong>（一）2026 年至今代码 S/F 卖出 134 笔、879 万股、18.53 亿美元</strong>（董事 Mark A. Stevens 一个人 23 笔 13.92 亿，Ajay Puri 2.03 亿，黄仁勋 0.99 亿，Kress 66 笔 0.67 亿）；按月看 <strong>9 月单月 10.02 亿，10 月和 11 月都是零</strong>；11 月唯一一份 Form 4 是董事 Coxe Tench 的 50 万股<strong>赠与</strong>（$0 计价），总法律顾问 Teter 11-19 的 Form 144 只是 3 万股（约占其持仓 1.1%）的拟售通知，不是成交。<br><strong>（二）但把 9 月那笔拆开看，性质完全不同：董事 Mark A. Stevens 在 2026-08-31 至 09-18 的三份 Form 4 中累计卖出 4,236,740 股、约 9.46 亿美元，价格区间 219.40–234.00 美元，且三份 Form 4 的 "Rule 10b5-1 indicator" 全部为 0——即不是按交易计划申报的卖出。</strong> 卖出终点是 9-18，而董事会启动调查与媒体曝光都在 11-08 之后，<strong>时点距事件曝光约 7 周，但已处在公司内部合规动作（2025-06 将 Megaspeed 列入禁售名单）之后的敏感期。</strong> 三次卖出的价格都远高于 11-09 事件后的收盘价 178.67 美元。<br><strong>（三）另一个值得盯的安排</strong>：10-K Item 408 披露 FY2026Q4 内只有两位内部人有 10b5-1 计划，其中 <strong>Kress 500,000 股</strong>（采纳日 2025-12-18，到期 2027-03-23）——<strong>Kress 既是现在的临时 CEO 又是 CFO，她的这份计划是当前最值得关注的治理安排。</strong><br><strong>（四）还有一条不能忽略</strong>：英伟达在 FY2026 10-K 里<strong>新增</strong>了一条风险因子——Groq 的知识产权许可 "required significant, <strong>nonrefundable</strong> payments"，"we may be unable to recover the associated costs or realize an adequate return on this spend"。<strong>1,700 亿不可退的钱，公司自己写明可能收不回。</strong></td>
+</tr>
+<tr>
+<td><strong>机构持仓</strong></td>
+<td><strong>11 月初流传的"机构家数骤降 46%"是口径变化，不是撤离。</strong> BlackRock 的 8 个申报实体与 Vanguard 在 2026 Q2/Q3 均提交 <strong>13F-NT 豁免通知</strong>（不披露明细）。底层持仓实际在<strong>增加</strong>：增持 3,340 家/6.33 亿股 vs 减持 2,650 家/3.93 亿股，<strong>净增持约 2.41 亿股</strong>。前十大机构中 <strong>FMR/Fidelity 减仓 9,324 万股（−9.09%）</strong> 是唯一大幅减仓，Capital World −18.61%；增持方有 UBS AM +15.18%、高盛 +27.95M、DekaBank +20.80M、Jane Street +12.02M、Barclays +12.60M、Tepper/Appaloosa +31.1%、Tiger Global +7.2%。<br><strong>空头同样不是叙事</strong>：做空 2.796 亿股占流通股 1.21%，回补 2.80 天，且连续两期下降——<strong>11/20 暴跌前空头在减仓。</strong></td>
+</tr>
+<tr>
+<td><strong>循环融资自证</strong></td>
+<td>临时 CEO Kress 在电话会上说，未来对 AI 行业融资交易会"far more selective"（挑剔得多）。<strong>这句话本身就是承认以前不够挑剔。</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>评分 ★★☆☆☆（有治理问题）。</strong></p>
+<p>不给 ★☆☆☆☆ 的理由：没有已证实的诚信污点。SEC 的调查是<strong>调查不是定性</strong>；指引记录历史上可靠（连续六季超指引）；审计师长期连任、内控有效、无财报重述、旧集体诉讼已驳回；治理结构在 2026 年反而由股东做了一次改善（废除超级多数表决条款）；创始人的个人行为问题（不当关系）与公司经营是两条线，本报告不做道德裁决。<strong>11-10 的新集体诉讼与 11-19 的加州 AG 传票是"程序已启动"，不是"已认定违规"。</strong></p>
+<p><strong>也必须把这条记下来：流传的"英伟达在加密崩盘年照常大额回购"是错的。</strong> 真实记录是它<strong>停了两个完整财年</strong>（FY2020、FY2021 回购为零，FY2022 也是零），现金留着买 Mellanox，FY2023 才恢复回购并放大到 100 亿。这是一段"留现金备并购"的记录，不是"别人恐惧我贪婪"的记录——<strong>两种叙事都会让人高估它，都不对。</strong></p>
+<p>给不到 ★★★☆☆ 的理由：<strong>四项监管程序 + 创始人真空 + 从无成文继任计划 + 客户融资敞口 + 收入地域口径变更 + 36% 客户集中度，同时发生。</strong> 这已经超出"管理层合格但有治理隐患"。</p>
+<h3 id="_8">第五关：价格是否足够便宜 ★★★☆☆</h3>
+<p><strong>当前价格（2026-11-20 收盘 125.53 美元，当日 −14.01%，成交 6.26 亿股，盘中 124.50 创 52 周新低）</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>指标</th>
+<th style="text-align: right;">数值</th>
+<th>判断</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>市值</td>
+<td style="text-align: right;">3.03 万亿美元</td>
+<td>工具验算偏差 0.01%</td>
+</tr>
+<tr>
+<td>PE (TTM)</td>
+<td style="text-align: right;"><strong>13.45 倍</strong></td>
+<td>盈利收益率 7.43%</td>
+</tr>
+<tr>
+<td>前瞻 PE（FY2027 一致预期 EPS 9.67）</td>
+<td style="text-align: right;">12.98 倍</td>
+<td>49 位分析师，<strong>该一致预期是 Q3 财报前的旧值</strong>（隐含 Q4 EPS 2.12，低于 Q3 实际 2.70）</td>
+</tr>
+<tr>
+<td>前瞻 PE（FY2027E EPS 10.39，<strong>我的推演</strong>）</td>
+<td style="text-align: right;"><strong>12.08 倍</strong></td>
+<td>推演：9M 实际净利 1,833 亿 + Q4 按指引中值 1,300 亿收入、71.5% 毛利率、110 亿费用、17% 税率推算 680 亿</td>
+</tr>
+<tr>
+<td>前瞻 PE（FY2028E EPS 16.83，<strong>我的推演</strong>）</td>
+<td style="text-align: right;"><strong>7.46 倍</strong></td>
+<td>推演：收入按管理层指引 +75% 至 7,416 亿、毛利率 72.5%、费用 550 亿、税率 17%、股数 238 亿</td>
+</tr>
+<tr>
+<td>分析师目标价</td>
+<td style="text-align: right;">均值 244.18（stockanalysis，63 家）／232.59（TipRanks，44 家）／246.67（Investing.com，62 家），全部为 11-19 口径</td>
+<td><strong>全部锚定暴跌前价格，没有一家把目标价拉到 125 附近</strong>；63 家平均目标价隐含 <strong>+94.5%</strong>，评级分布 34 强买/11 买/16 持有/0 卖出/2 强卖</td>
+</tr>
+<tr>
+<td>FactSet 前瞻 P/E</td>
+<td style="text-align: right;">10.84 倍</td>
+<td>CNBC 引述；AMD 为 30.4 倍</td>
+</tr>
+<tr>
+<td>TTM Non-GAAP PE</td>
+<td style="text-align: right;">15.02 倍</td>
+<td>口径提示见下</td>
+</tr>
+<tr>
+<td>EV/Sales · EV/EBITDA · EV/EBIT</td>
+<td style="text-align: right;">8.20x · 12.25x · 12.41x</td>
+<td>EV 2,966 亿（扣净现金）</td>
+</tr>
+<tr>
+<td>盘后（11-20）</td>
+<td style="text-align: right;">130.03（+3.58%）</td>
+<td>事件恐慌后的第一笔回补</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>一致预期的一个漂亮校验</strong>：FY2027 一致预期收入 423.75 亿美元，而把公司自己的指引拼出来是 Q1 实际 81.6 + Q2 实际 96.2 + Q3 实际 115.8 + Q4 指引 130.0 = <strong>423.68 亿，误差 −0.02%</strong>。<strong>这说明市场没有在指引之上再加任何假设——一致预期基本等于公司指引。</strong> FY2028 一致预期收入 725.52 亿、EPS 16.61（区间 12.27–18.78，两个独立来源交叉确认），按公司自己的 FY2028 增速指引 +75% 推算的 741.6 亿落在区间内。
+| PS (TTM) | 8.39 倍 | |
+| PB | 11.37 倍 | ROE 84.8% 下的 PB |
+| FCF Yield | <strong>4.89%</strong> | |
+| 股息率 | 0.80% | 年化 1.00 美元 |
+| EV/TTM 营业利润 | 12.6 倍 | EV = 3,010 亿（扣净现金 211 亿） |</p>
+<p><strong>历史分位（自建日线序列，每个时点只用当时已披露的财报，无前视偏差）</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>窗口</th>
+<th style="text-align: right;">样本</th>
+<th style="text-align: right;">PE 分位</th>
+<th style="text-align: right;">PS 分位</th>
+<th style="text-align: right;">PB 分位</th>
+<th style="text-align: right;">PE 中位</th>
+<th style="text-align: right;">PS 中位</th>
+<th style="text-align: right;">PB 中位</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>5 年（2021-11-22 起）</td>
+<td style="text-align: right;">1,255 个交易日</td>
+<td style="text-align: right;"><strong>0.1%</strong></td>
+<td style="text-align: right;"><strong>0.1%</strong></td>
+<td style="text-align: right;"><strong>0.1%</strong></td>
+<td style="text-align: right;">55.1</td>
+<td style="text-align: right;">25.1</td>
+<td style="text-align: right;">34.5</td>
+</tr>
+<tr>
+<td>10 年（2016-12 起）</td>
+<td style="text-align: right;">120 个月</td>
+<td style="text-align: right;"><strong>0.0%</strong></td>
+<td style="text-align: right;"><strong>4.2%</strong></td>
+<td style="text-align: right;"><strong>12.5%</strong></td>
+<td style="text-align: right;">52.3</td>
+<td style="text-align: right;">19.9</td>
+<td style="text-align: right;">21.8</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>PE、PS、PB 三个倍数同时是近十年最低。</strong> 按月收盘 + 实际披露日对齐的粗口径（49 个月度样本）算出来是 PE 2.0% 分位；换成日线是 0.1% 分位。<strong>方向一致，量级是"历史地板"。</strong></p>
+<p><strong>三个必须说清的口径坑：</strong>
+① <strong>低分位里有一部分是分母在暴涨</strong>——TTM 净利润同比 +128%，所以低倍数是"盈利跑到了前面"的结果，不是单纯价格便宜。FCF 收益率 4.91% 高于历史上任何一个财年末（最高的 FY2026 才 2.12%），这是真的便宜，也是真的只有一年。
+② <strong>市值峰值口径</strong>：2026-10-06 收盘 239.24 美元对应市值约 <strong>5.77 万亿美元</strong>（不是某些年度表给出的 2025 年末 4.638 万亿——年度表不含年内峰值）。当前回撤 -47.4%。
+③ <strong>GAAP 与 Non-GAAP 差 11%</strong>：TTM GAAP 摊薄 EPS 9.31 美元、Non-GAAP 8.36 美元，差额来自 2026Q1 计入的 132 亿美元股权投资公允价值收益。<strong>PE(TTM) 用 GAAP 是 13.40 倍，用 Non-GAAP 是 15.02 倍。</strong> 想做同业比较时，两个口径不能混用。</p>
+</blockquote>
+<p><strong>英伟达历史 PE 峰值是 244.8 倍（2023-07-18），不是 2021 年的 90–100 倍。</strong> 2021-11-22 收盘最高 31.956 美元（拆股前）对应 PE 97.3 倍、PS 32.9 倍；而 2023 年那波 244.8 倍是<strong>"利润塌陷型高 PE"</strong>（FY2023 Q2/Q3 存货减值与计提约 49 亿美元把 TTM 利润压到极低，股价还在高位）。<strong>同样是高倍数，含义完全相反——2021 年是"预期拉起"，2023 年是"利润塌了"。今天这个 13.4 倍是第三种：利润在高位、倍数在地板。</strong></p>
+<p><strong>三情景估值（<code>financial_rigor.py three-scenario</code>）</strong></p>
+<p>基数：EPS 10.39 美元（<strong>推演</strong>：9M FY2027 实际净利 1,833 亿 + Q4 按指引中值 1,300 亿收入、71.5% 毛利率、约 110 亿费用、17% 税率推算 680 亿，全年 2,513 亿，按 241.86 亿股摊薄）。预测期 3 年（至 FY2030）。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>情景</th>
+<th style="text-align: right;">EPS 年增速</th>
+<th style="text-align: right;">退出 PE</th>
+<th style="text-align: right;">3 年后 EPS</th>
+<th style="text-align: right;">3 年后股价</th>
+<th style="text-align: right;">相对现价</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>乐观</td>
+<td style="text-align: right;">+40%</td>
+<td style="text-align: right;">24 倍</td>
+<td style="text-align: right;">28.51</td>
+<td style="text-align: right;">684.2</td>
+<td style="text-align: right;">+445.1%</td>
+</tr>
+<tr>
+<td>中性</td>
+<td style="text-align: right;">+22%</td>
+<td style="text-align: right;">17 倍</td>
+<td style="text-align: right;">18.87</td>
+<td style="text-align: right;">320.7</td>
+<td style="text-align: right;">+155.5%</td>
+</tr>
+<tr>
+<td><strong>悲观</strong></td>
+<td style="text-align: right;"><strong>−15%</strong></td>
+<td style="text-align: right;"><strong>12 倍</strong></td>
+<td style="text-align: right;"><strong>6.38</strong></td>
+<td style="text-align: right;"><strong>76.6</strong></td>
+<td style="text-align: right;"><strong>−39.0%</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>悲观情景加上三年累计股息约 3.7 美元，总回报约 −36%。</p>
+<p><strong>反向计算：125.53 美元买入，要挣到 10%/年（三年，不含股息）需要什么？</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th style="text-align: right;">三年后市场给的 PE</th>
+<th style="text-align: right;">需要的 EPS 年复合增速</th>
+<th style="text-align: right;">对应 3 年后 EPS</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: right;">12 倍</td>
+<td style="text-align: right;">+10.25%</td>
+<td style="text-align: right;">13.92</td>
+</tr>
+<tr>
+<td style="text-align: right;">15 倍</td>
+<td style="text-align: right;"><strong>+2.35%</strong></td>
+<td style="text-align: right;">11.14</td>
+</tr>
+<tr>
+<td style="text-align: right;">20 倍</td>
+<td style="text-align: right;">−7.01%</td>
+<td style="text-align: right;">8.35</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>这张表说明的不是"英伟达便宜"。它说明的是：如果三年后市场还愿意给 15 倍 PE（对一家 55% 净利率、还在以 75% 增速扩张的公司，这是荒谬的低倍数），今天这个价几乎不要求任何增长。</strong></p>
+<p><strong>所以风险不在"贵"，在"分母会不会被重述"。</strong> 13.45 倍 PE 的分母是 2,263 亿 TTM 净利，其中：254.7 亿（9M）是非现金权益证券收益；810 亿应收和 397 亿存货的付款人集中在 36% 的收入和 35% 的应收上；1,180 亿担保指向单一园区单一承租方。<strong>分母的三个部分都正在被监管审视。</strong></p>
+<p><strong>"股价腰斩你敢加仓吗？"</strong> —— 这个问题今天无法回答，因为答案取决于 SEC 调查的结论：</p>
+<ul>
+<li>若调查无正式指控、无收入重述、无担保会计调整 → 跌到 63 美元是荒谬的便宜（PE 6.7 倍），且 FCF 每年 1,500 亿，三年就能赚回一半市值。</li>
+<li>若 SEC 正式指控、要求重述收入口径、或认定担保与客户融资需要确认负债 → 63 美元可能一点都不便宜，因为分母本身作废。</li>
+</ul>
+<p><strong>同一支股票、同一个价格，两种完全相反的答案。这就是"内在价值无法定值"的准确含义。</strong></p>
+<p><strong>评分 ★★★☆☆</strong>（合理估值，安全边际一般——不给 ★★★★☆ 的原因不是价格，是估值分母待定；不给 ★★☆☆☆ 的原因也不是价格，是三个倍数已经同时打到近十年最低）。</p>
+<h3 id="_9">第六关：仓位与决策纪律</h3>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>检查</th>
+<th>回答</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>是否因为 FOMO 想买？</strong></td>
+<td><strong>部分是，而且是最容易犯的那一种。</strong> 11 月 20 日单日 −14%，"跌了 44% 总该反弹了"是市场当前最泛滥的理由。但这是<strong>连续第 7 周下跌</strong>，是 2008 年以来最长周连跌。<strong>在一个监管调查未决的标的上，用"跌多了"做买入理由，是把止损当成计划。</strong></td>
+</tr>
+<tr>
+<td><strong>是否因为别人推荐才想买？</strong></td>
+<td>不完全是。但"英伟达是 AI 时代的核心资产"是被极度广泛持有的共识——<strong>芒格教的第一件事是反过来想：这个位置上谁是那个没被别人持有的判断？</strong> 现在的共识是"跌了 47.5% 太便宜了"。</td>
+</tr>
+<tr>
+<td><strong>如果停牌 5 年你能接受吗？</strong></td>
+<td>英伟达不会停牌。但等价的问题更狠：<strong>如果 SEC 的调查导致财务报表被重述，或美国进一步限制中国业务（Q4 指引已经不含任何中国数据中心计算收入），你能持有五年不动吗？</strong> 你需要先回答这个问题，再谈仓位。</td>
+</tr>
+<tr>
+<td><strong>买入论述能否用 200 字以内写清楚？</strong></td>
+<td><strong>能，但写完会暴露尴尬。</strong> 论述里必须包含一句"我认为 SEC 的调查不会导致重大重述"——<strong>这是一句关于概率的判断，不是关于生意的事实。</strong> 价值投资者可以接受自己判断错概率，但要知道自己在判断什么。</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>本关结论：不构成否决项，但要求仓位必须是"能承受调查结论为坏的"的小仓位，而不是"跌了 44% 所以抄底"的仓位。</strong> 本报告不指定个人总资产仓位（未掌握完整组合、流动性需求与最大可承受损失）。</p>
+<hr />
+<h2 id="_10">第四步：镜子测试</h2>
+<blockquote>
+<p>我以 <strong>125.53 美元</strong>买入 <strong>英伟达</strong>，因为：</p>
+<ol>
+<li><strong>这门生意的本质</strong>是卖加速计算系统，让客户用更少的工程时间完成训练和推理，从客户省下的时间和总拥有成本里赚钱；<strong>我理解它</strong>。</li>
+<li><strong>它的护城河</strong>是 CUDA 软件栈 + 集群互联 + 装机量与工程人才网络 + 供应链规模；<strong>存量很宽，增量在变窄</strong>——AWS Trainium 收入承诺同比 20 倍，TorchNeuron 已开源，客户用自研芯片单季省下 20 亿美元。</li>
+<li><strong>管理层</strong>资本配置优秀（回购授权 2,273 亿、股息一年提 25 倍、两次买能力——但真实记录是"崩盘期停回购留现金备并购"，不是"别人恐惧我贪婪"），<strong>不值得完全信赖</strong>——创始人突然离任、公司从来没有成文的继任计划、董事会独立调查进行中、SEC 在查会计、加州总检察长已发传票、DOJ 在查 129 亿收购与 Megaspeed 刑事案。</li>
+<li><strong>当前价格相当于内在价值的 ____ 折</strong> —— <strong>写不出来。</strong> 内在价值取决于 SEC 调查结论，而这个结论不可预判；我能算的只有"若分母成立，13.4 倍 PE 已是近十年最低"和"若分母不成立，任何倍数都是假的"。</li>
+<li><strong>即使我错了，下行风险不可控</strong>，因为分母（2,263 亿 TTM 净利）里含 254 亿非现金证券收益，810 亿应收与 397 亿存货的付款人集中在 36% 的收入与 35% 的应收上，而 1,050 亿担保指向单一承租方 OpenAI。</li>
+</ol>
+</blockquote>
+<h3 id="_11"><strong>镜子测试判定：❌ 未通过</strong></h3>
+<p>第 4、5 句写不完整。<strong>5 句话说不完整 = 不买。</strong> 这不是可以商量的程序。</p>
+<hr />
+<h2 id="_12">第五步：快速否决清单</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>否决项</th>
+<th>判定</th>
+<th>依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>说不清楚这家公司怎么赚钱</td>
+<td>✅ 不触发</td>
+<td>一句话说清，见第一关</td>
+</tr>
+<tr>
+<td>连续 3 年自由现金流为负</td>
+<td>✅ 不触发</td>
+<td>FCF 连续为正，FY2026 967 亿、TTM 1,487 亿</td>
+</tr>
+<tr>
+<td><strong>管理层有诚信污点</strong></td>
+<td>⚠️ <strong>最接近触发，但尚未触发</strong></td>
+<td>一手证据里<strong>没有</strong>已证实的违规：指引记录历史上可靠（连续六季超指引，抽查 FY2022 Q4 指引 74.0 亿 ±2%、实际 76.43 亿）；审计师 PwC 长期连任、内控被认定有效、<strong>无财报重述历史</strong>；2018–2019 年旧案 2021 年已被驳回且未计提或有负债；say-on-pay 反对率 6.38%，股东无治理 revolt。<strong>但 2026-11-10 已有新的股东集体诉讼立案，2026-11-19 加州总检察长发出调查传票</strong>——这两条是"程序已启动"，不是"已认定违规"。SEC 的调查是<strong>调查不是定性</strong>——Reuters 自己写明"调查不等于不当行为，很多以不起诉告终"，SEC 副首席会计师 5 月已定调"重点是披露而非禁止"，公司未承认任何违规。<strong>在 SEC 给出结论前，这一条既不能判定通过，也不能判定否决</strong>——这是本次结论停在灰色的直接原因。</td>
+</tr>
+<tr>
+<td>竞争优势正在被不可逆侵蚀</td>
+<td>✅ 不触发</td>
+<td>尚未发生：份额与毛利率仍在历史高位；ASIC 侵蚀的是<strong>增量</strong>（ACIE 段 +195% 是英伟达自己的账）</td>
+</tr>
+<tr>
+<td>需要靠"下一个接盘者出更高价"来赚钱（博傻）</td>
+<td>✅ 不触发</td>
+<td>现金流生意</td>
+</tr>
+<tr>
+<td>无法承受这笔投资归零</td>
+<td>⚠️ 需自答</td>
+<td>本报告不代替回答</td>
+</tr>
+<tr>
+<td>买入理由主要是"别人都在买"或"最近跌得多"</td>
+<td>✅ 不触发</td>
+<td>若理由是"跌了 44%"则触发</td>
+</tr>
+<tr>
+<td>无法用 200 字以内写清楚买入理由</td>
+<td>✅ 不触发</td>
+<td>能写清，但如上文所述，写清后第 4 句是空的</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>八条硬否决：零条明确触发，一条（诚信污点）处于未决状态。</strong></p>
+<h3 id="checklist_1">附：这份 CheckList 自己推翻的九条看空论点</h3>
+<p>一份诚实的 CheckList 必须交代它<strong>没有</strong>被什么吓到。以下九条是本轮研究用一手证据逐条证伪的看空说法，写在这里是为了防止读者只记住结论、忘了反面。</p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>看空说法</th>
+<th>判决</th>
+<th>一手证据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>"英伟达靠股份支付粉饰利润、股权在被稀释"</td>
+<td><strong>证伪</strong></td>
+<td>稀释股数从 Q3 FY26 的 24,483M 降到 Q3 FY27 的 <strong>24,186M（−1.21%）</strong>；稀释率从 FY2024 的 1.01% 降到 <strong>0.33%</strong>；9M 回购 611.66 亿 = SBC 的 10.1 倍。SBC 占营收 1.80%，是 Broadcom（11.85%）的五分之一、Alphabet（6.76%）的四分之一。<strong>但反向风险在于：这是用 600 亿现金买来的，激励成本本身没有消失</strong></td>
+</tr>
+<tr>
+<td>"净利润靠投资收益虚增"</td>
+<td><strong>对最新一季证伪</strong></td>
+<td>Q3 FY27 其他收入净额仅占税前 <strong>1.9%</strong>（五个季度最低），营业利润占税前 98.1%，且 <strong>GAAP 净利 &gt; Non-GAAP 净利</strong>（Non-GAAP 剔掉的是赚钱的股权收益、留下了亏钱的减值）。<strong>只有 Q1 FY27（23.4%）和 9M 累计（11.6%）这一段成立</strong></td>
+</tr>
+<tr>
+<td>"客户集中度在恶化"</td>
+<td><strong>方向相反</strong></td>
+<td>收入端：最大单一直接客户从 FY2026 的 22% 降到 Q3 的 <strong>14%</strong>，客户家数在增加。<strong>只有应收端在恶化</strong>（3 家 56% → 5 家 70%）</td>
+</tr>
+<tr>
+<td>"DSO 高得离谱、收入确认激进"</td>
+<td><strong>水平证伪，斜率存疑</strong></td>
+<td>NVIDIA 63.7 天 vs AMD 62.6 天 vs Broadcom 42.2 天——与 AMD 只差 1 天。<strong>但趋势确实反向</strong>：营收 +103% 同时 DSO 从 53 天升到 64 天，且公司预告"会回落"后连续两季恶化、坏账准备三年零计提。<strong>这两点无法证伪</strong></td>
+</tr>
+<tr>
+<td>"黄仁勋超大持股 + 超级投票权"</td>
+<td><strong>前提错误</strong></td>
+<td>单一类别股票、一股一票；黄持股 3.58%，董事与高管合计 3.94%。<strong>不存在双类别结构</strong>。他的权力来自个人关系与议程设置能力——而他已离任</td>
+</tr>
+<tr>
+<td>"中国收入已归零"</td>
+<td><strong>部分证伪</strong></td>
+<td>FY2027 前三季度中国收入 <strong>234.80 亿 vs 上年 166.17 亿（上升）</strong>，Q3 单季 110.50 亿 vs 29.73 亿。<strong>成立的是前瞻部分</strong>：Q4 指引不含任何中国数据中心算力收入</td>
+</tr>
+<tr>
+<td>"TPU / Trainium / MTIA 已替代英伟达"</td>
+<td><strong>证据不足</strong></td>
+<td>谷歌从未披露自有负载迁移比例；AWS 官方从未给出"Trainium 便宜 X%"的单一数字；Meta 10-Q 全文无 MTIA 字样；<strong>TPU 在 MLPerf v6.1 榜单中完全没出现</strong>。现实是谷歌自己在用第三方"过桥算力"</td>
+</tr>
+<tr>
+<td>"AI 资本开支已见顶"</td>
+<td><strong>证伪</strong></td>
+<td>四家 2027 措辞全是"增加"：微软 accelerate、谷歌 increase significantly、亚马逊 meaningfully more、Meta aggressively。<strong>唯一减速证据是微软 Q1 实际 452 亿低于"超过 500 亿"的指引</strong>（第三方产能延迟）</td>
+</tr>
+<tr>
+<td>"英伟达被存储厂挤压毛利率"</td>
+<td><strong>证伪</strong></td>
+<td>SK 海力士 2027 HBM4 对英伟达报价 <strong>3.0–3.3/Gb</strong>，对其他一线客户 <strong>3.7–4.1/Gb</strong>——<strong>英伟达拿到的是行业最优价格</strong>。真正的毛利率压力来自自家新世代爬坡与降价，不是存储成本</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>另外一条方向被误读的</strong>：Michael Burry 和 Reuters Breakingviews 攻击的 AI 硬件折旧年限（若按 2–3 年折旧，2026–2028 累计低估折旧约 1,760 亿），<strong>攻击对象是云厂商，不是英伟达——英伟达自己账上 compute hardware 的有用年限是 2 至 7 年，下限就是 2 年</strong>。</p>
+<p><strong>还有一条流传很广的数据在 SEC 全文检索中找不到，请勿引用</strong>：2025 年报道的所谓英伟达"十年股东协议"（赋予黄仁勋额外董事提名权或关键人事否决权）——<strong>在 2025 与 2026 两份 DEF 14A 及 EDGAR 全文检索中均零命中</strong>。</p>
+<hr />
+<h2 id="_13">第六步：总览对比表</h2>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>公司</th>
+<th>Checklist 通过？</th>
+<th>能力圈</th>
+<th>好生意</th>
+<th>护城河</th>
+<th>管理层</th>
+<th>安全边际</th>
+<th>核心结论</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>英伟达 NVDA</td>
+<td><strong>❓ 灰色地带（4.5/6）</strong></td>
+<td>★★★★☆</td>
+<td>★★★★★</td>
+<td>★★★★☆</td>
+<td>★★☆☆☆</td>
+<td>★★★☆☆</td>
+<td>生意优秀到极致，治理与会计调查风险同时压顶；三个估值倍数同时打到近十年最低，但内在价值无法定值；镜子测试未通过</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2 id="_14">第七步：最终结论与决策条件</h2>
+<h3 id="_15">❓ 灰色地带 —— 关键争议点</h3>
+<p><strong>为什么不是"通过 Checklist"：</strong></p>
+<ol>
+<li><strong>第四关 ★★☆☆☆</strong>：四个监管程序同时进行（董事会独立调查 / SEC 会计调查 / 加州总检察长调查传票 / DOJ 与商务部刑事调查及反垄断审查），加上 11-10 立案的股东集体诉讼与 12 月国会作证排期；创始人突发离任无过渡安排，公司从来没有过成文的继任计划；1,180 亿担保 + 6,500 亿承诺的表外敞口叠加在收入与应收高度集中的客户结构上。</li>
+<li><strong>第五关 ★★★☆☆</strong>：不是价格不够便宜，是<strong>估值分母本身待定</strong>。13.45 倍 PE 的分母里有 254 亿非现金证券收益、有 36% 收入与 35% 应收的集中度、有一个正在被审查的地域收入口径——<strong>而 FY2027Q3 的 10-Q 至今没有提交</strong>（公司说"未来数周内"），Q3 的客户预付款、间接客户 10% 口径、承诺附注、风险因素新增措辞全部未定论。<strong>分母所在的季度，附注还没交。</strong></li>
+<li><strong>镜子测试第 4、5 句写不完整</strong>——按巴菲特的规矩，这就是不买。</li>
+</ol>
+<p><strong>为什么不是"未通过 Checklist"：</strong></p>
+<ol>
+<li><strong>生意本身没有触发任何一条硬否决</strong>：好生意五项指标全达标（★★★★★），自由现金流连续为正且创纪录，指引记录历史上可靠，资本配置记录优秀。</li>
+<li><strong>SEC 的调查是调查不是定性。</strong> Reuters 明确写"调查不等于不当行为，很多以不起诉告终"；SEC 拒绝置评；公司未承认任何违规。<strong>在结论出来之前就按"有污点"处理，和按"没问题"处理，都是偷懒。</strong></li>
+<li><strong>价格已经打到自己历史上的低位</strong>：PE(TTM) 13.40 倍、PS 8.38 倍、PB 11.37 倍，<strong>三个倍数同时是近十年最低</strong>（5 年日线分位 0.1%）；FCF 收益率 4.91%，高于历史上任何一个财年末。</li>
+</ol>
+<p><strong>需要自己判断的两件事（不可预判，只能等）：</strong></p>
+<ol>
+<li><strong>SEC 调查的性质</strong>：是否会导致收入重述、担保与客户融资的会计调整、或正式指控。这决定分母，也决定价格。</li>
+<li><strong>AI 资本开支周期的位置</strong>：<strong>拐点方向可预测（增速会放缓），拐点时点不可预测——但"已经见顶"在今天的证据上是错的</strong>（见 2.9：四大云厂商指引全部向上，高盛共识 2027 年资本开支刚被上修 1,750 亿至 1.104 万亿美元，唯一说"见顶"的高盛指的是<strong>增速</strong>见顶）。同时也要看到另一面：云行业 backlog 2.5 万亿美元，但 CFO Commentary 明写客户"expanding faster than their financial resources and credit profiles could support"——<strong>需求是真的，付款能力是另一回事</strong>。这个斜率什么时候 flatten，只有资本开支委员会知道。</li>
+</ol>
+<p><strong>可执行的条件（价格 + 事实双条件，缺一不可）：</strong></p>
+<div class="table-wrap"><table>
+<thead>
+<tr>
+<th>条件</th>
+<th>内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>价格档</strong></td>
+<td>100–110 美元区间（对应 PE(TTM) 约 10.7–11.8 倍）。<strong>注意：125.53 已经在我上个月给出的"100–120 美元条件性关注区间"内。价格条件已满足。</strong></td>
+</tr>
+<tr>
+<td><strong>事实档（必须全部满足）</strong></td>
+<td>① SEC 调查无正式指控、无收入重述；② Q4 指引（1,300 亿收入、71%–72% 毛利率）被 Q1 实际兑现；③ 正式 CEO 已确定且技术决策权责明确；④ 核心技术与客户团队无连续离职</td>
+</tr>
+<tr>
+<td><strong>满足后</strong></td>
+<td>可考虑分批建立<strong>小仓位</strong>（不是核心仓位），因为第四节反向计算显示：只要三年后市场还认 15 倍 PE，现在的价几乎不要求增长</td>
+</tr>
+<tr>
+<td><strong>若 SEC 正式指控或财务报表被重述</strong></td>
+<td><strong>重做模型，估值分母作废，任何价格档位都不成立</strong>。这是唯一需要推翻上面全部结论的情形</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>如果是已经持有的人：</strong> 不要因为 11 月 20 日的 −14% 机械清仓，也不要因为"跌了 44%"机械加仓。先做一个动作——<strong>把你当初买入的理由重新写一遍，如果里面有一句依赖"黄仁勋还在"，那你现在持的就不是英伟达，是一段记忆。</strong></p>
+<hr />
+<h2 id="_16">关键风险（按对结论的杀伤力排序）</h2>
+<ol>
+<li><strong>SEC 会计调查升级（杀伤力最大）</strong>。可能指向收入地域口径、客户融资与担保确认、<strong>以及并购的会计处理</strong>。三个具体的抓手：①<strong>收入地域口径</strong>——公司自己披露"Revenue by geographic region is designated based on the location of the headquarters of direct customers"并加了"最终客户与发货地可能与直接客户总部所在地不同"的警示；②<strong>10-K 里"我们没有进入任何融资安排"与"我们被要求提供融资安排以支持客户和合作伙伴建设数据中心"两句话之间的张力</strong>，以及 1,180 亿担保是否应确认负债；③<strong>Groq 交易确认了 144 亿商誉 + 25 亿已开发技术无形资产，却只买到非独家许可和一部分员工</strong>——一笔许可加团队引进产生 169 亿美元商誉与无形资产的会计依据，是执法审查最典型的落点。后果不是罚款，是<strong>分母作废</strong>——TTM 2,263 亿净利里有 254 亿非现金证券收益，且 36% 的收入与 35% 的应收集中在 3 个和 2 个直接客户身上。</li>
+<li><strong>表外信用敞口</strong>。1,180 亿担保，其中 1,050 亿集中在俄亥俄州一个园区、单一承租方（OpenAI）、20 年租约，首笔 FY2029 生效。承诺表 5,180 亿（供应与产能 3,900 亿，且一个季度增加 1,110 亿），加 320 亿条件性新云承诺。公司称迄今未支付任何担保款项。</li>
+<li><strong>循环融资与客户集中</strong>。这是本次最被低估的一条，因为<strong>证据全部来自英伟达自己的文件</strong>（见 2.6）：8-K 残值担保（OpenAI 关联公司 20 年租约）+ 5,000 亿美元第三方资本平台（"NVIDIA compute is an investable asset"）+ 已到位 300 亿 OpenAI 投资承诺 + 20 亿 CoreWeave 股权（另 63 亿美元云服务订单、容量由英伟达兜底至 2032）+ 20 亿 xAI 股权（SPV 收购的正是英伟达 GPU）+ 655 亿非上市股权证券（九个月净增 464 亿）+ 客户预付款从 1.60 亿跳到 28 亿。<br><strong>后果是可以量化的：摩根大通口径，近三个季度 58% 的经营现金流被股权投资与并购吃掉。</strong> 客户侧：Q3 三个直接客户占 36% 收入、两个占 35% 应收；DSO 从 60 天升到 64 天，账期最长给到 1 年；Data Center 里 "AI Clouds, Industrial &amp; Enterprise" 475 亿、同比 +195%（占数据中心 44%），是最依赖融资的付费群体。<br><strong>正面的一点也要写：英伟达 11-19 已被报道对 neocloud 循环融资实行 "strict review"，Kress 说以后对 AI 行业融资"far more selective"。公司自己踩了刹车——这是本次观察清单里最值得盯的正面信号。</strong></li>
+<li><strong>AI 投入的回报率，而不是需求本身</strong>（这一条比"capex 见顶"更值得盯）。<strong>先记住一句被误读的话：财报里的 2.5 万亿是"云行业积压"（Cloud industry backlog），不是英伟达自己的订单积压——英伟达从不披露自己的 backlog，可用的替代口径只有采购承诺 3,900 亿 + 云服务与租约 1,020 亿 + 新云承诺 320 亿 = 5,180 亿。</strong> 一手证据：<strong>Anthropic 招股书披露算力支出从 FY2023 的 4.33 亿涨到 2026Q3 单季 98.63 亿（年化 394.5 亿），但与付费客户相关的算力占比从 38% 降到 26%——74% 的算力用于内部研发</strong>，未来算力承诺 4,475 亿；OpenAI 2026 年算力支出预计 500 亿，但<strong>其年化收入找不到可核实数字</strong>，算力/收入比算不出来。<strong>"单位智能"成本每季度下降 47%（年约 13 倍），是"单位算力"降价速度的约 8.6 倍</strong>；英伟达自己承认"Token prices have fallen nearly 60% since May"。<strong>卖方最明确的减速数字是 UBS：2028 年仅 +6%。</strong>
+   <strong>另一条容量侧的硬阈值</strong>：SemiAnalysis 测算 2027 年全球数据中心新增容量约 50GW、在建 60GW，但 2027 实际只完成约 25GW；政治侧 2028 年美国新增容量的 70% 集中在 13 个州，20 位州长候选人中 9 位支持暂停新建数据中心；CoreWeave 五年期 CDS 已到 1,145bp，Meta 五年期 CDS 因 8,250 亿表外承诺走阔至 114.79bp。
+   <strong>对英伟达的直接含义：如果客户的产能计划滑期，超出计划的那部分算力采购不会消失，但会推迟到更晚、价格更低的时点。</strong></li>
+<li><strong>大客户自研替代</strong>。AWS Trainium 收入承诺同比 +20 倍、单季帮客户省 20 亿美元、TorchNeuron 已开源降低迁移成本、计划 2027 年底出 AWS；Google TPU 多代迭代对外出租；微软、Meta、OpenAI 均自研。侵蚀的是<strong>增量利润</strong>——行业继续增长，但英伟达拿到的份额和毛利率下降。</li>
+<li><strong>中国与出口管制</strong>。Q4 指引已明确<strong>不含任何中国数据中心计算收入</strong>；本季对华 Hopper 出货 24 亿（占总收入 2.1%，金额不大但符号意义大），<strong>11-18 起停止对华发运</strong>；出口管制已造成 FY2026 45 亿过剩存货一次性计提；台积电 CoWoS 与 HBM 供应集中于台海。<strong>英伟达自己在 10-K 里承认了这条风险的长期代价</strong>："we were effectively foreclosed from competing in China's data center computing/compute market"，以及更狠的一句——"our effective foreclosure from the China market helped our competitors build larger developer and customer ecosystems"。<strong>被挤出市场反而帮竞争对手养大了生态——这是英伟达自己写下的判断，不是空方的说法。</strong><br><strong>两个新变化：</strong><br>①<strong>BIS 2026-11-16《Addressing Remote Access to Advanced Semiconductors》（11-19 生效）</strong>：巴西、印尼、马来西亚、新加坡、泰国被列为先进计算芯片需许可目的地；更关键是<strong>全球范围新增"远程接入"终端用途管制</strong>——单一或关联数据中心向澳门及 D:5（白俄、中国含香港、俄罗斯）总部/最终母公司属该地的公司提供<strong>超过 1,200 万 aggregate TPP</strong> 即需许可，既有安排须在<strong>生效后 90 天内</strong>取得授权。<strong>这条直接打到英伟达的新云业务线，90 天窗口落在 2027 年初。</strong><br>②<strong>中国市场份额（IDC，2026 上半年）</strong>：英伟达在中国数据中心 AI 芯片出货约 67.8 万颗、<strong>份额 34%、同比 −44%</strong>；华为昇腾 57.2 万颗、<strong>份额 28%、同比近翻倍</strong>。华为路线图（960DT 2027Q1、960PR 2027Q3、970→2028、980→2029）落后约两年但年度迭代节奏明确。另有一层按用途豁免、不按所有权豁免的 25% 关税（Section 232，2026-01-15 生效），被少数党定性为"进口税伪装成出口抽成"，已去函要求调查。</li>
+<li><strong>组织真空与监管叠加</strong>。正式 CEO 未定（聘 Heidrick &amp; Struggles 搜寻，Ian Buck 为候选之一）、独立调查进行中、SEC 会计调查 + 加州 AG 传票 + DOJ/商务部刑事调查 + 12 月密集的国会作证排期、11-10 股东集体诉讼，同时公司进入史上最大规模的客户融资与担保阶段。<strong>英伟达自己 10-K 风险因素明写客户可"develop their own solutions to replace those we are providing"。</strong></li>
+<li><strong>卖方已经开始下调，且还没下够</strong>。Morgan Stanley 下调 CY2027/28 数据中心销售预估约 10%；Mizuho 目标价 250→220（理由是"换帅带来 6–7 个月管理悬置"）；<strong>Moody's 展望由正面下调至稳定</strong>；FactSet 前瞻 P/E 降至 10.84 倍（AMD 为 30.4 倍）；20+ 分析师在九个交易日内下调目标价。<strong>但分析师一致目标价均值仍在 244 美元（63 家评级"买入"），最低目标价 130 美元——比现价还高 3.6%。当卖方的最低目标价高于现价，说明卖方模型里还没放最坏情况。</strong></li>
+<li><strong>一个正在恶化的量化指标：保修准备金使用额</strong>。| 期间 | 计提 | 使用 | 期末（百万美元） |｜FY2025 | 1,203 | (219) | 1,290 |｜FY2026 | 2,474 | <strong>(957)</strong> | 2,807 |｜FY27H1 | 720 | <strong>(589)</strong> | 2,938 |｜FY2026Q2 单季 | 391 | <strong>(401)</strong> | 2,938 |。<strong>FY2026 使用额是 FY2025 的 4.4 倍；FY2027 上半年使用额已达 FY2026 全年的 62%；2026Q2 单季使用额首次超过当期计提额。</strong>既可能是 Blackwell 大规模出货后的正常爬坡，也可能是早期机架问题的滞后兑现——<strong>英伟达不按产品拆分披露，无法判定。</strong> 反过来必须说清楚：<strong>公司层面零召回、零质量专项减值</strong>（EDGAR 全文检索 "overheating" 命中 0；官方 20 条已知问题里无一条是过热或冷却失效）；FY2026 那 72 亿存货与超额采购计提（其中 45 亿明确归因 H20）<strong>没有一笔被归因为 Blackwell</strong>；官方唯一点名的 Blackwell 质量问题是掩模变更带来的良率问题，不是过热。</li>
+</ol>
+<hr />
+<h2 id="_17">数据来源与口径说明</h2>
+<p><strong>一手原件（SEC）</strong>
+- <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27pr.htm">Q3 FY2027 财报新闻稿（8-K EX-99.1，2026-11-17）</a> — 利润表、资产负债表、现金流量表、Q4 指引、非 GAAP 调节、前瞻性声明（含独立调查表述）
+- <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/q3fy27cfocommentary.htm">Q3 FY2027 CFO Commentary（8-K EX-99.2）</a> — 承诺表 5,180 亿、担保表 1,180 亿、SB Energy 条款、分部收入、地域收入表、客户集中度
+- <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000088/supplementalfinancialinfor.htm">Q3 FY2027 补充财务信息（EX-99.3）</a> — 客户集中度与地域收入口径说明
+- <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvda-20261111.htm">CEO 变更 8-K（2026-11-11）</a>
+- <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/nvda-20260817.htm">SB Energy 担保 8-K（2026-08-17）</a> 与 <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000069/sbeoainvidia-portsrelease.htm">EX-99.1</a>
+- <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000078/nvda-20260902.htm">Hugging Face 收购 8-K（2026-09-02）</a>
+- <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000021/nvda-20260125.htm">FY2026 10-K</a>、<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000075/nvda-20260726.htm">Q2 FY2027 10-Q</a>、<a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000052/nvda-20260426.htm">Q1 FY2027 10-Q</a>
+- <a href="https://data.sec.gov/api/xbrl/companyfacts/CIK0001045810.json">SEC XBRL companyfacts（CIK 0001045810）</a> — 五年及季度财务、股本、现金流、承诺
+- <a href="https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-fourth-quarter-and-fiscal-2026">Q4 FY2026 财报</a> — FY2027 Q1 指引、税率指引、Groq 投资现金流
+- <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000036/nvda-20260512.htm">2026 年代理文件 DEF 14A（2026-05-12）</a> — 黄仁勋实益持股 3.58%、PSU 考核指标、董事会结构、薪酬表、<strong>"succession" 零命中</strong>
+- <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000082/nvidiaannouncesceotransiti.htm">CEO 过渡公告 8-K EX-99.1（2026-11-12）</a> — 辞任、临时 CEO、董事长
+- <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000056/nvda-20260624.htm">2026 年年会投票结果 8-K（2026-06-24）</a> — say-on-pay 反对率、董事选举、废除超级多数表决条款
+- <a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581019000023/nvda-2019x10k.htm">FY2019 / FY2020 10-K</a> — "We did not repurchase any shares during fiscal year 2020"（回购暂停的原文）
+- <a href="https://nvidianews.nvidia.com/news/nvidia-expands-commitments-with-supply-chain-partners-to-support-ai-infrastructure-buildout">英伟达扩大供应链伙伴承诺（2026-11-17）</a> — Kinsus、Samsung Electro-Mechanics、Amkor 等具名伙伴与预付款
+- <a href="https://nvidianews.nvidia.com/news/nvidia-board-of-directors-establishes-national-security-and-export-control-oversight-committee">董事会设立国家安全与出口管制监督委员会（2026-11-17）</a>
+- <a href="https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2022">Q3 FY2022 财报（2021-11-17）</a> — FY2022 Q4 指引原始口径（74.0 亿 ±2%）</p>
+<p><strong>二手（仅用于事件与市场反应，标注为二手）</strong>
+- <a href="https://finance.yahoo.com/technology/articles/nvidia-accounting-under-sec-investigation-193823505.html">Reuters（Yahoo 转载，2026-11-21）：SEC 执法部门审查英伟达潜在会计问题</a> — 两名知情人士口径；地域收入口径变更；Kress"far more selective"；DOJ 审查 Hugging Face 收购与更广泛反垄断
+- <a href="https://www.cnbc.com/2026/11/20/nvidias-7-week-losing-streak-is-longest-since-2008-financial-crisis.html">CNBC（2026-11-20）：7 周连跌，2008 年以来最长</a> — 单日 −14%、周跌 46%、市值蒸发 2.6 万亿、Kress 称 FY2028 增长约 75%、"customers aren't going anywhere"
+- <a href="https://www.fool.com/investing/2026/11/20/nvidia-stock-plunge-wipes-out-nearly-usd500-billion-in-one-day-as-sec-reportedly-probes-its-accounting/">Motley Fool（2026-11-20）：单日蒸发 4,910 亿美元</a> — 收盘 125.53、市值 3.52 → 3.03 万亿、10 月 6 日收盘高点 239.24
+- <a href="https://www.aboutamazon.com/news/company-news/amazon-custom-chips-demand-q3-2026-earnings">Amazon（2026-10-30）：自研芯片 Q3 需求</a> — Trainium 收入承诺同比 +20 倍、Q3 客户省 20 亿美元、TorchNeuron 开源、推理占 AWS AI 收入一半以上
+- <a href="https://www.sec.gov/Archives/edgar/data/2488/000000248826000191/amd-20260926.htm">AMD Q3 2026 10-Q（2026-11-04）</a> — 总营收 13,377 百万、Data Center 分部 8,546 百万（同比 +96.8%）
+- <a href="https://nvidianews.nvidia.com/news/nvidia-partners-with-apollo-blackrock-blackstone-brookfield-goldman-sachs-and-kkr-to-establish-ai-compute-infrastructure-financing-platforms-to-mobilize-over-500-billion-of-third-party-capital">英伟达与六大资管机构共建 AI 算力融资平台（2026-08-10）</a> — <strong>"NVIDIA compute is an investable asset"，目标动员 5,000 亿美元</strong>
+- <a href="https://nvidianews.nvidia.com/news/openai-and-nvidia-announce-strategic-partnership-to-deploy-10gw-of-nvidia-systems">英伟达与 OpenAI 战略合作（2025-09-22）</a> — 拟投至多 1,000 亿美元、部署至少 10GW
+- <a href="https://openai.com/index/scaling-ai-for-everyone/">OpenAI 融资公告（2026-02-27）</a> — 确认 "NVIDIA $30B"，1,100 亿融资轮、投前估值 7,300 亿
+- <a href="https://www.bis.gov/press-release/bis-issues-rule-addressing-remote-access-american-super-intelligence-technology">BIS：Addressing Remote Access to Advanced Semiconductors（2026-11-16）</a> — 东南亚许可名单 + 全球"远程接入"终端用途管制、90 天过渡期
+- <a href="https://oag.ca.gov/news/press-releases/attorney-general-bonta-serves-investigative-subpoena-nvidia">加州总检察长 Bonta 向英伟达发出调查传票（2026-11-19）</a>
+- <a href="https://www.wsj.com/business/sec-is-probing-nvidia-amid-departure-of-ceo-jensen-huang-ee7643f8">WSJ：SEC 正在调查英伟达（2026-11-17）</a>（付费墙，经 Reuters 二手引用；同一条路透原稿的<a href="https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47101M:0-us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say/">可读镜像</a>）
+- <a href="https://finance.yahoo.com/technology/articles/nvidia-accounting-under-sec-investigation-193823505.html">Reuters（Yahoo 转载，2026-11-21）：SEC 执法部门审查英伟达潜在会计问题</a> — 两名知情人士口径；地域收入口径变更；Kress"far more selective"；DOJ 审查 Hugging Face 收购与更广泛反垄断；调查与 OpenAI 投资的关系；<a href="https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47101M:0-us-sec-s-nvidia-probe-is-examining-potential-accounting-issues-sources-say/">路透原稿的可读镜像</a>
+- <a href="https://am.jpmorgan.com/content/dam/jpm-am-aem/global/en/insights/eye-on-the-market/the-icarus-files-amv.pdf">摩根大通《The Icarus Files》（2026-11-14）</a> — 58% 经营现金流用于股权投资与并购；表外债务 2,140→4,220 亿（含担保 5,300 亿）；英伟达兜底机制描述；引 BIS 2026-10《Circular Relationships Among AI Firms》
+- <a href="https://stockanalysis.com/stocks/nvda/forecast/">StockAnalysis：NVDA 一致预期与目标价</a> — FY2027 收入 423.8B / EPS 9.67（49 位分析师）；目标价均值 244.18、区间 130–425（63 家"买入"）；<a href="https://www.cnbc.com/2026/11/19/nvidia-amd-china-chip-sales-congress.html">CNBC：国会披露的对华 AI 芯片销售与 H200 申请</a>；<a href="https://www.cbsnews.com/news/nvidia-jensen-huang-shareholder-lawsuit-affair-chinese-spy/">CBS News：11-10 股东集体诉讼</a>
+- <a href="https://api.nasdaq.com/api/quote/NVDA/historical">Nasdaq API：NVDA 历史行情 / 空头 / 期权链</a> — 行情、空头余额、期权 IV 与 Put/Call（用于自建历史分位与情绪指标）
+- <a href="https://www.tipranks.com/stocks/nvda/forecast">TipRanks NVDA 预测</a> 与 <a href="https://finance.yahoo.com/quote/NVDA/analysis/">Yahoo Finance 分析页</a> — 一致预期双源交叉确认（FY2027 收入 423.75B、FY2028 收入 725.52B / EPS 16.61）
+- <a href="https://fintel.io/so/us/nvda">Fintel NVDA 机构持仓</a> — 机构持股家数与总量口径差异
+- <a href="https://www.sec.gov/Archives/edgar/data/1086364/000108636426000004/primary_doc.xml">BlackRock 13F-NT（2026-11-13）</a>｜<a href="https://www.sec.gov/Archives/edgar/data/102909/000010290926002727/primary_doc.xml">Vanguard 13F-NT</a> — 证明"机构家数骤降"是申报颗粒度变化
+- <a href="https://www.sec.gov/Archives/edgar/data/1045810/000192109426001223/primary_doc.xml">总法律顾问 Teter Form 144（2026-11-19）</a> — 拟售通知，非成交
+- 四家云厂商一手财报（资本开支与指引）：<a href="https://www.sec.gov/Archives/edgar/data/789019/000119312526436133/R6.htm">微软 10-Q R6</a>｜<a href="https://www.sec.gov/Archives/edgar/data/1652044/000165204426000080/googexhibit991q32026.htm">Alphabet EX-99.1</a>｜<a href="https://www.sec.gov/Archives/edgar/data/1018724/000101872426000038/amzn-20260930xex991.htm">Amazon EX-99.1</a>｜<a href="https://www.sec.gov/Archives/edgar/data/1326801/000162828026066700/meta-09302026xexhibit991.htm">Meta EX-99.1</a>
+- <a href="https://www.jpmorgan.com/insights/global-research/artificial-intelligence/ai-capex">J.P. Morgan：AI 资本开支研究页（含高盛共识转述）</a> — 五大厂商 2026 年 8,060 亿、2027 年 1.104 万亿美元共识，及"2027 年共识被上修 1,750 亿"；高盛《Finding Value in Growth》（2026-11-15）与摩根士丹利《Buy the Drop》（2026-11-08）原文在付费墙内，正文为二级转述
+- <a href="https://www.axios.com/2026/11/20/anthropic-ipo-nvidia-ai-tech-selloff">Axios：11-20 AI 板块抛售</a>｜<a href="https://www.cnbc.com/2026/11/19/anthropic-ipo-ant-live-updates.html">CNBC：Anthropic 上市首日</a>
+- <a href="https://www.macrotrends.net/stocks/charts/NVDA/nvidia/pe-ratio">Macrotrends PE</a>｜<a href="https://www.gurufocus.com/term/pettm/NVDA">GuruFocus PE</a>｜<a href="https://companiesmarketcap.com/nvidia/marketcap/">CompaniesMarketCap 市值</a> — 二手口径交叉验证（读数分散，且市值年度表不含年内峰值）
+- <a href="https://raw.githubusercontent.com/mlcommons/inference_results_v6.1/main/summary.csv">MLCommons MLPerf Inference v6.1 官方汇总数据（summary.csv, 492 行 closed division）</a> — <strong>本次第三关护城河结论的原始依据</strong>：AMD MI355X vs NVIDIA 自家 B300 DGX 提交的对齐对比
+- <a href="https://futurumgroup.com/insights/amd-mlperf-inference-61-results-show-rocm-gaining-38-on-the-same-mi355x-hardware/">Futurum：AMD MLPerf v6.1 结果与 ROCm 追赶速度（2026-09-16）</a> — 同硬件吞吐提升 up to 38%、6 周发布节奏
+- <a href="https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm">Anthropic Form S-1/A（2026-11-02）</a> — 算力支出 FY2023 4.33 亿 → 2026Q3 单季 98.63 亿；<strong>付费客户相关算力占比从 38% 降到 26%</strong>；未来算力承诺 4,475 亿
+- <a href="https://epoch.ai/publications/the-plunging-price-of-thought">Epoch AI：The Plunging Price of Thought（2026-09-22）</a> — 单位智能成本每季度 −47.0%（年约 13×）
+- <a href="https://epoch.ai/data-insights/ai-computing-capacity-additions-doubling">Epoch AI：AI 算力新增量收敛（2026-10-29）</a> — 年增速 6× → 2.5×，季度回归斜率 32% → 19%（p=0.26 不显著）
+- <a href="https://newsletter.semianalysis.com/p/anthropic-subscriptions-offer-5x">SemiAnalysis：Anthropic 订阅把毛利打成负数（2026-10-05）</a> — 订阅占收入 10%、耗 40%+ 推理算力
+- <a href="https://newsletter.semianalysis.com/p/tpuv7-google-takes-a-swing-at-the">SemiAnalysis：TPU v7 与 TPU 对英伟达的影响</a> — Ironwood 全成本比 GB200 低 44%、"切换威胁"换来 30% 车队降价、Anthropic 40 万机架直购 + 60 万租用
+- SemiAnalysis 通讯（2026-10-19《2027 全球数据中心容量》与 2026-11-01 政治风险模型原文在付费墙内，正文为转述）：2027 新增约 50GW、在建 60GW、租赁合同 1.3 万亿；2028 美国新增容量 70% 集中在 13 个州
+- <a href="https://www.bis.gov/">BIS Bulletin 140（2026-10-27）</a> — AI 基建资本开支"rising quickly, with a growing proportion financed using long-term debt and complex off-balance-sheet arrangements"
+- <a href="https://www.sec.gov/Archives/edgar/data/1045810/000119903926000016/wk-form4_1790110579.xml">董事 Mark A. Stevens Form 4 三批（2026-08-31 / 09-04 / 09-18）</a> — 合计 4,236,740 股 / 约 9.46 亿美元，<strong>10b5-1 indicator 全部为 0</strong>
+- <a href="https://www.prnewswire.com/">股东集体诉讼立案（PR Newswire，2026-11-19）</a> — 案号 5:26-cv-13448，类别期 2025-10-09 至 2026-11-08，首席原告截止 2027-01-08，<strong>诉状未指控收入确认、会计不实或渠道压货</strong>
+- <a href="https://fortune.com/2026/11/12/nvidia-changed-earnings-report-format-singapore-revenue-megaspeed-probe-colette-kress/">Fortune：英伟达变更地域收入披露口径与新加坡（2026-11-12）</a> — 会计学教授 Shiva Rajgopal 限定："These are just financial statements. Nothing is illegal. It's disclosed."
+- <a href="https://www.delloro.com/news/ethernet-extends-lead-in-ai-scale-out-networks-despite-strong-infiniband-rebound/">Dell'Oro：Ethernet Extends Lead in AI Scale-Out Networks（2026-06-02）</a> — 2026Q1 以太网约占 AI 集群数据中心交换销量三分之二
+- <a href="https://www.delloro.com/news/ai-back-end-networks-switch-sales-surpass-front-end-networks-for-the-first-time-in-2q2026/">Dell'Oro：AI 后端交换销售额首次超过前端（2026-09-03）</a> — "supply-constrained, rather than demand-constrained" 持续 1–2 年
+- <a href="https://www.idc.com/resource-center/blog/ethernet-switch-market-surges-43-4-to-18-9b-in-2q26-as-ai-infrastructure-demand-drives-record-datacenter-spending/">IDC：2Q26 数据中心以太网交换市场（2026-09-11）</a> — 市场 123 亿，英伟达 25 亿、+181.1%、份额 20.4% 第一
+- <a href="https://news.skhynix.com/">SK 海力士 Q3 2026 业绩</a> — "DRAM and HBM volumes for the next 3 years through 2029 are effectively sold out"
+- <a href="https://investors.micron.com/">美光 FQ4 FY2026 业绩</a> — 2027 日历年 HBM 位数供给"vast majority"签约且大幅涨价，"do not have line of sight to when supply and demand will return to balance"
+- <a href="https://investor.tsmc.com/">台积电 3Q26 法说会（2026-10-15）</a> — 营收 467.2 亿、毛利率 66.4%、HPC 占 68%、AI 加速器 2024–2029 CAGR "mid to high 50s"；<strong>CoWoS 月产能未披露</strong>
+- TrendForce（2026-09-29）：HBM 混合 ASP 2027 年同比 <strong>+121%</strong>，且 GPU 与 ASIC 厂商正考虑<strong>削减单台设备的 HBM 容量</strong>。〔TrendForce 新闻中心对非浏览器请求全量拦截，本链接无法在正文内挂出，读者可按日期与标题检索其新闻中心〕
+- 行情与历史分位：Yahoo Finance 日线/月线收盘价（2021-12 至 2026-11-20）</p>
+<p><strong>口径与复核</strong>
+- 市值验算：<code>financial_rigor.py verify-market-cap --price 125.53 --shares 24,147,000,000 --reported 3.03e12</code> → 偏差 0.01%，通过
+- 估值指标：<code>financial_rigor.py verify-valuation --price 125.53 --eps 9.33 --bvps 11.043 --fcf-per-share 6.143 --dividend 1.00</code>
+- 三情景：<code>financial_rigor.py three-scenario --price 125.53 --eps 10.39 --shares 241.47 --growth 0.40 0.22 -0.15 --pe 24 17 12 --years 3</code>
+- 历史分位为自算：月度收盘价 + 按各季<strong>实际披露日</strong>对齐的 TTM 盈利，非网站现成分位
+- <strong>口径变更提示</strong>：英伟达自 FY2027Q1 起停止使用 Data Center / Gaming / ProViz / Auto / OEM 五分法，改为 Data Center（内含 Hyperscale + ACIE）+ Edge Computing 两分法并重述可比期；同时 non-GAAP 自 FY2027Q1 起不再剔除股权激励，与 FY2026 及以前不可直接比较。<strong>本报告所有同比、环比均使用重述后口径。</strong>
+- <strong>未披露项</strong>：<strong>FY2027Q3 的 10-Q 尚未提交</strong>（CFO Commentary 原话 "We plan to file our 10-Q in the coming weeks. In the interim, we have provided a supplemental document"），Q3 存货明细、债务到期表、分部资产、承诺附注、Q3 客户预付款与递延收入、Q3 间接客户 10% 口径均无一手来源；Q3 商誉增加 53.26 亿的构成无一手来源；Run:ai 收购金额在 NVIDIA SEC 备案中零命中；英伟达对 OpenAI/CoreWeave/xAI 的<strong>分标的持仓公允价值</strong>不披露（只给合计数与类别）；与 TSMC、SK Hynix 的单笔长期供应协议金额不披露；Blackwell 专属返修率（RMA）公司不按产品拆分披露；FY2028 的一致预期数字未取得（付费墙）。
+- <strong>已核实但方向相反的事实</strong>（为免读者误读）：<strong>Blackwell 无召回、EDGAR 全文 "overheating" 命中 0、"黑火"这一术语不存在</strong>；FY2026 那 72 亿存货与超额采购计提中 45 亿明确归因 H20，<strong>没有一笔被归因为 Blackwell</strong>；Rubin 路线图未推迟且已超预期兑现。
+- <strong>口径冲突，不替任何一方背书</strong>：①<strong>Groq 交易金额</strong>——SEC 附注为 <strong>170 亿</strong>（交割付 130 亿 + 一年内应付 40 亿含推算利息），媒体普遍报道为 200 亿；②<strong>表外担保口径</strong>——公司披露最大毛敞口 <strong>1,180 亿</strong>，SemiAnalysis 测算 <strong>5,300 亿</strong>（含 360 亿 neocloud take-or-pay 下限），<strong>4.5 倍差异待解释</strong>；③<strong>Megaspeed 采购规模</strong>有四个互相矛盾的口径（46 亿 / 48 亿 / 至少 75 亿）；④<strong>新加坡收入</strong>——2025-07-27 季度为 101.56 亿、占总收入 22%、同比 +81%，随后从地域披露表中消失；⑤<strong>10-K 附注显示公司未计提任何与上述调查相关的或有负债</strong>。
+- <strong>明确不存在的东西</strong>：<strong>不存在"商务部/DOJ 传唤黄仁勋与 Kress"的程序</strong>——所有"传票"措辞都出自国会委员会，且是<strong>出席要求 + 条件性传票威胁</strong>（参院银行委员会信中原文："the Committee is prepared to use all tools at our disposal, including subpoenas"），不是已发出的传票；英伟达也就 CEO 变更<strong>未提交 Item 8.01 专项 8-K</strong>，只在 11-17 的 CFO Commentary 前瞻性声明中首次出现调查表述。
+- <strong>两个引用陷阱</strong>：①<strong>台积电 CoWoS 的"月产能 8 万/16 万片"从未出现在台积电任何一次法说会</strong>——魏哲家 2025-10-16 被直接追问时明确拒绝回答（"The real number, we probably update you next year"），五次法说会逐字稿检索 "wafers per month" 零命中。<strong>任何把该数字挂在台积电法说会名下的说法都是错的</strong>（第三方估算请注明来源）。②<strong>财报里的 2.5 万亿是"云行业积压"，不是英伟达自己的订单积压</strong>——英伟达从不披露自己的 backlog。
+- <strong>最大的信息缺口是披露真空</strong>：11-11 辞任、11-08 董事会调查、SEC 会计调查、加州诉讼、1,180 亿担保中未具名的 95 亿、Q3 FY27 10-Q 延迟提交（上年同期是 11-19 提交）——<strong>全部没有对应的专项 8-K</strong>。10-Q 一旦提交，诉讼、监管、担保、减值、递延收入与应收集中度的附注会一次性补齐大量空白。</p>
+<hr />
+<h2 id="_18">结语</h2>
+<p>巴菲特的第一条规则是不要亏损，第二条规则是别忘了第一条。</p>
+<p>这份 Checklist 给英伟达的是：<strong>生意本身满分，管理层这一关不通过，镜子测试不通过。</strong></p>
+<p>芒格在《穷查理宝典》里反复讲的那个反面推理，放在这里是最好用的一次——<strong>不要问"英伟达是不是好公司"，要问"在这个价格上，我是不是在做一件我无法证伪的事"。</strong> 而今天在 125.53 美元买入英伟达，本质上是在赌 SEC 的调查不会重述英伟达的分母，同时赌这轮循环融资不会塌（近三个季度 58% 的经营现金流流向了被投企业），同时赌 AI 资本开支不会在两年内见顶，同时赌一个刚上任的临时 CEO 能守住 74% 的毛利率，同时赌 1,050 亿担保的承租方（OpenAI）不会违约，同时赌 BIS 那条 90 天过渡期的新规不会切掉新云业务，同时赌账期拉到 12 个月之后那 810 亿应收不会变成坏账。</p>
+<p><strong>七个赌注叠在一起，每一个都不便宜。</strong></p>
+<p>同时我也不能装作看不到另一面：这门生意的财务表现是本清单能给出的最高评价，资本开支只占收入 2.8%，五年自由现金流从 81 亿涨到 1,487 亿，回购授权余额 2,273 亿，股息一年提了 25 倍，Rubin 首个生产季度近 200 亿收入、每瓦算力产出较 GB300 提升 10 倍、单位算力年收入从 Hopper 的 180 亿/GW 抬到 Rubin 的 400 亿/GW，稀释股数同比下降 1.21%，最新一季 GAAP 净利还高于 Non-GAAP，而 PE、PS、PB 三个倍数同时打到了近十年最低。<strong>如果调查干净地过去、CEO 顺利接任、Q4 指引兑现，这个价格是不讲道理的。</strong></p>
+<p>所以结论不是"买"或"不买"，是<strong>"等"。</strong></p>
+<p><strong>等调查有结论，等 FY2027Q3 的 10-Q 提交，等正式 CEO 到位，等价格再给出一点余地。</strong> 段永平的原话是"不为清单而买"——<strong>这一份清单现在给出的答案，恰恰是"还没到"。</strong></p>
+<p><em>本报告用于学习与决策讨论。数据验证只证明来源与算术，不证明未来预测或买入结论正确。</em></p></article><p class="wxline">精选研究与报告之外的判断，首发在公众号「复利炼丹炉」 · <a href="../about.html">扫码关注</a><span class="fix">发现数据错误？<a href="https://github.com/xbtlin/ai-berkshire/issues/new?template=data_error.yml&amp;title=%5BData%5D%20%E5%B7%B4%E8%8F%B2%E7%89%B9%E4%B9%B0%E5%85%A5%E5%89%8D%20Checklist%EF%BC%9A%E8%8B%B1%E4%BC%9F%E8%BE%BE%EF%BC%88NVDA%EF%BC%89&amp;ticker=%E8%8B%B1%E4%BC%9F%E8%BE%BE&amp;source=reports%2F%E8%8B%B1%E4%BC%9F%E8%BE%BE%2F%E5%B7%B4%E8%8F%B2%E7%89%B9Checklist-%E8%8B%B1%E4%BC%9F%E8%BE%BE-20261121.md%20%EF%BC%88%E9%98%85%E8%AF%BB%E7%AB%99%EF%BC%9Ahttps%3A%2F%2Fxbtlin.github.io%2Fai-berkshire%2Fr%2F30de021c572d.html%EF%BC%89" rel="nofollow">提交纠错</a>（需附正确值与来源）</span></p><h2>底稿与核验（GitHub）</h2><div class="meta">这些文件不在阅读站上展示，点开为 GitHub 原文。</div><ul class="list work"><li><a href="https://github.com/xbtlin/ai-berkshire/blob/main/reports/%E8%8B%B1%E4%BC%9F%E8%BE%BE/%E8%8B%B1%E4%BC%9F%E8%BE%BE%E5%8D%81%E5%B9%B4%E6%9C%80%E5%B7%AE%E6%83%85%E6%99%AF-20261121-%E5%BA%95%E7%A8%BF/README.md">底稿：英伟达十年最差情景（2026-11-21）</a><div class="meta">审计核验底稿 · 英伟达十年最差情景-20261121-底稿/README.md</div></li></ul><h2>同一专题的其他报告</h2><ul class="list"><li><a href="../r/f2e6b3ed6941.html">英伟达（NVDA）费雪寻找普通股15条原则深度分析</a><div class="meta">2026-12-03 · 研究</div></li><li><a href="../r/eb82c0af7db0.html">英伟达投资研究：利润在顶点，创始人离场，账本还没交</a><div class="meta">2026-11-22 · 研究</div></li><li><a href="../r/217ca3de74b3.html">英伟达十年后最差情景：路径、利润与检验指标</a><div class="meta">2026-11-21 · 研究</div></li><li><a href="../r/c0bbc62025d3.html">英伟达：黄仁勋事件、换帅风险与买入价格</a><div class="meta">2026-11-12 · 研究</div></li><li><a href="../r/5f2ae49af9a0.html">英伟达（NVDA）独立投资研究：英伟达仍拥有最强的AI计算系统优势之一，但不能再按完全不承担客户资本风险的供应商估值</a><div class="meta">2026-10-19 · 研究</div></li><li><a href="../r/ca12b2c8a684.html">英伟达（NVIDIA / NASDAQ: NVDA）独立投资研究报告</a><div class="meta">2026-10-19 · 研究</div></li><li><a href="../r/c01444c73652.html">英伟达（NVDA）商业模式与十年利润研究</a><div class="meta">2026-09-07 · 研究</div></li><li><a href="../r/916420ef6d36.html">英伟达这个季度扩张的资产，86.8% 没花在自己身上</a><div class="meta">2026-08-28 · 公众号</div></li><li><a href="../r/fc0dae7fdd42.html">英伟达 FY2027 Q2 三大报表解析：从 SEC 原件到逐项含义</a><div class="meta">2026-08-28 · 财报</div></li><li><a href="../r/40df7ec6911f.html">多少钱值得买，什么信号必须卖</a><div class="meta">2026-08-01 · 深度系列</div></li><li><a href="../r/ed43f9473e6b.html">财报与掌舵人——数字的成色和唯一的钥匙</a><div class="meta">2026-08-01 · 财报</div></li><li><a href="../r/dd1381dcbb5a.html">中央银行与思科之问——循环交易与资本开支周期</a><div class="meta">2026-08-01 · 深度系列</div></li></ul></div><aside class="side"><div class="toc"><div class="meta">本文目录</div><div class="toc">
+<ul>
+<li><a href="#_1">结论先行</a></li>
+<li><a href="#_2">第一步：解析输入与研究偏见预警</a><ul>
+<li><a href="#a">信息丰富度评级：A 级</a></li>
+</ul>
+</li>
+<li><a href="#_3">第二步：核心数据底稿</a><ul>
+<li><a href="#21-gaapsec-xbrl-companyfacts-10-k">2.1 五年财务（GAAP，一手：SEC XBRL companyfacts + 各年 10-K）</a></li>
+<li><a href="#22">2.2 现金流与资本配置</a></li>
+<li><a href="#23-fy2027-2026-10-25">2.3 FY2027 第三财季（截至 2026-10-25）与下一季指引</a></li>
+<li><a href="#24">2.4 三处必须扣掉的"水分"</a></li>
+<li><a href="#25">2.5 表外规模：这家公司已经不只是卖芯片的</a></li>
+<li><a href="#26">2.6 循环融资：这是英伟达自己写进文件里的机制</a></li>
+<li><a href="#27">2.7 客户集中度</a></li>
+<li><a href="#28-11-20">2.8 11 月 20 日这一跌，到底是什么在跌</a></li>
+<li><a href="#29-ai">2.9 AI 资本开支见顶了吗：把四家云厂商的指引摊开看</a></li>
+</ul>
+</li>
+<li><a href="#checklist">第三步：六关 Checklist</a><ul>
+<li><a href="#_4">第一关：我能理解这门生意吗 ★★★★☆</a></li>
+<li><a href="#_5">第二关：这是一门好生意吗 ★★★★★</a></li>
+<li><a href="#_6">第三关：护城河够不够深 ★★★★☆</a></li>
+<li><a href="#_7">第四关：管理层是否值得信任 ★★☆☆☆</a></li>
+<li><a href="#_8">第五关：价格是否足够便宜 ★★★☆☆</a></li>
+<li><a href="#_9">第六关：仓位与决策纪律</a></li>
+</ul>
+</li>
+<li><a href="#_10">第四步：镜子测试</a><ul>
+<li><a href="#_11">镜子测试判定：❌ 未通过</a></li>
+</ul>
+</li>
+<li><a href="#_12">第五步：快速否决清单</a><ul>
+<li><a href="#checklist_1">附：这份 CheckList 自己推翻的九条看空论点</a></li>
+</ul>
+</li>
+<li><a href="#_13">第六步：总览对比表</a></li>
+<li><a href="#_14">第七步：最终结论与决策条件</a><ul>
+<li><a href="#_15">❓ 灰色地带 —— 关键争议点</a></li>
+</ul>
+</li>
+<li><a href="#_16">关键风险（按对结论的杀伤力排序）</a></li>
+<li><a href="#_17">数据来源与口径说明</a></li>
+<li><a href="#_18">结语</a></li>
+</ul>
+</div>
+</div></aside></div></main><footer>AI Berkshire 研究阅读 ｜ <a href="../about.html">关于本站</a> ｜ 公众号「复利炼丹炉」 ｜ <a href="https://github.com/xbtlin/ai-berkshire">GitHub 仓库</a> ｜ <a href="../feed.xml">RSS 订阅</a> ｜ 生成于 2026-12-09 08:33 UTC</footer></body></html>

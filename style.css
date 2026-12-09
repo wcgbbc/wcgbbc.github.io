@@ -50,6 +50,7 @@ th,td{border-bottom:1px solid var(--line);padding:.45rem .7rem;vertical-align:to
 th{background:var(--th);font-weight:600;white-space:nowrap}
 tbody tr:nth-child(even){background:color-mix(in srgb,var(--th) 45%,transparent)}
 blockquote{border-left:3px solid var(--accent);margin:1.2rem 0;padding:.2rem 1rem;color:var(--muted);background:var(--card)}
+.math{overflow-x:auto;margin:1rem 0;padding:.6rem .9rem;background:var(--code);border-radius:8px;font-size:.95rem;text-align:center}
 pre{overflow-x:auto;background:var(--code);border-radius:8px;padding:.8rem;font-size:.82rem;line-height:1.5}
 code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.88em;background:var(--code);padding:.1em .3em;border-radius:4px}
 pre code{background:none;padding:0}
@@ -84,6 +85,10 @@ border:1px solid var(--line);border-radius:var(--radius)}.wx img{width:92px;heig
 .progress{position:fixed;top:0;left:0;height:3px;width:0;background:var(--accent);z-index:11}
 footer{max-width:72rem;margin:3rem auto 0;padding:1.2rem 1rem 2rem;border-top:1px solid var(--line);font-size:.82rem;color:var(--muted)}
 footer a{color:var(--muted);text-decoration:underline}
+.memorial{max-width:72rem;margin:1rem auto 0;padding:1rem 1.2rem;border-top:1px solid var(--line);
+border-bottom:1px solid var(--line);background:var(--card);text-align:center}
+.memorial strong{font-size:1.15rem;letter-spacing:.12em}.memorial p{max-width:46rem;margin:.35rem auto}
+.memorial span{font-size:.82rem;color:var(--muted)}
 input.q{font:inherit;font-size:1.05rem;width:100%;padding:.7rem 1rem;border:1px solid var(--line);border-radius:var(--radius);
 background:var(--card);color:var(--fg);outline:none}input.q:focus{border-color:var(--accent)}
 @media (max-width:640px){html{font-size:16px}h1{font-size:1.45rem}.bar{gap:.5rem;padding:0 .6rem}.brand{display:none}
